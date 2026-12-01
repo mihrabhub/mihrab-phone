@@ -267,6 +267,8 @@
   "confirm.deleteChannelButton": "Remove Channel",
   "about.desktopDescription": "Mihrab is a desktop app for organizing your time and preparing for prayer. It includes prayer times, adhan, a preparation screen, hadith, Quran routines and daily lessons. It provides a calm space for worship without ads or commercial services.",
   "about.quranSource": "Scholarly content from external encyclopedias and Mushaf partitions is not attributed to Mihrab's developers, nor do we claim official endorsement by their publishers. Script rendering may vary slightly across screens and devices; please report any issue via the feedback section so we can review and correct it.",
+  "about.licenses": "Licences",
+  "about.licensesText": "Licence texts of the libraries, fonts and data used in Mihrab",
   "about.terms": "The project's terms apply to the original code owned by its developers. All rights to external libraries, fonts, and sources remain with their respective owners, and their licenses and notices must be respected.",
   "settings.saveNotice": "Save changes to notifications, storage and data, performance or automation before leaving. Appearance changes apply immediately.",
   "settings.saveNoticeDesktop": "Save changes to notifications, the preparation screen, storage and data, performance or updates before leaving. Appearance changes apply immediately.",

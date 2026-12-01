@@ -20,7 +20,7 @@ https://tanzil.net/res/text/metadata/quran-data.xml
 Noureddine El-Ahmadi — Maghreb Warsh Quran Data / Nur al-Hifz, CC BY 4.0.
 https://github.com/smartmaker-devs/nuralhifz-data
 https://creativecommons.org/licenses/by/4.0/
-الترخيص الأصلي مرفق في quran-partitions-LICENSE.txt.
+الترخيص الأصلي مرفق في third-party-nur-al-hifz-warsh-partitions-CC-BY-4.0.txt.
 استُخدم فهرس الأثمان المنشور في data/eighths.json؛ يجمع كل ثمنين في ربع، وأربعة أرباع في حزب، وثمانية أرباع في جزء. المراجع أُسندت إلى نص الآيات في ملف ورش الصادر عن المجمع، وليس إلى نص حفص أو أرقامه.
 المشروع صاحب الفهرس يذكر أنه تحقق من المواضع مقابل المصحف المحمدي؛ هذا الفهرس مصدر مستقل عن المجمع، ولا تُنسب شهادة اعتماده إلى المجمع.
 تحققت المعالجة من وجود كل مرجع، ومن استمرار جميع الوحدات دون فجوات أو تكرار، من أول آية إلى آخر آية.

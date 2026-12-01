@@ -267,6 +267,8 @@
   "confirm.deleteChannelButton": "Kanalı kaldır",
   "about.desktopDescription": "Mihrab, zamanınızı organize etmek ve dua etmek için bir masaüstü uygulamasıdır. Dua süreleri, adhan, bir hazırlık ekranı, hadith, Kuran rutinleri ve günlük dersler. Reklamlar veya ticari hizmetler olmadan ibadet için sakin bir yer sağlar.",
   "about.quranSource": "Harici ansiklopedilerin ilmî içeriği ve Mushaf bölümlendirmeleri Mihrab geliştiricilerine atfedilmez; yayıncı kurumların resmi onayı da iddia edilmez. Hat görünümü bazı ekran ve cihazlarda küçük farklılıklar gösterebilir; herhangi bir hatayı inceleyip düzeltmemiz için bildirim bölümünden iletebilirsiniz.",
+  "about.licenses": "Lisanslar",
+  "about.licensesText": "Mihrab'da kullanılan kütüphane, yazı tipi ve verilerin lisans metinleri",
   "about.terms": "Proje şartları, geliştiricilerine ait özgün kod için geçerlidir. Harici kütüphanelerin, yazı tiplerinin ve kaynakların hakları kendi sahiplerine aittir; lisanslarına ve bildirimlerine uyulması zorunludur.",
   "settings.saveNotice": "Ayarlardan çıkmadan önce bildirim, depolama ve veri kullanımı, performans veya otomatik işlem değişikliklerini kaydedin. Görünüm değişiklikleri hemen uygulanır.",
   "settings.saveNoticeDesktop": "Ayarlardan çıkmadan önce bildirim, hazırlık ekranı, depolama ve veri kullanımı, performans veya güncelleme değişikliklerini kaydedin. Görünüm değişiklikleri hemen uygulanır.",

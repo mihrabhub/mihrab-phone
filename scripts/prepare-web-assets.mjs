@@ -62,7 +62,7 @@ const allowedDataFiles = [
   'quran-meta-hafs.json',
   'quran-meta-warsh.json',
   'quran-metadata.json',
-  'quran-partitions-LICENSE.txt',
+  'third-party-nur-al-hifz-warsh-partitions-CC-BY-4.0.txt',
   'quran-sources.md',
   'seed-hadiths.json',
   'youtube-contexts.json',

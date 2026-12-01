@@ -267,6 +267,8 @@
   "confirm.deleteChannelButton": "Hapus Kanal",
   "about.desktopDescription": "Mihrab adalah aplikasi desktop untuk mengatur waktu dan bersiap salat. Fitur-fiturnya meliputi waktu salat, azan, layar persiapan, hadis, rutinitas Al-Qur’an, dan kajian harian. Aplikasi ini menyediakan ruang ibadah yang tenang tanpa iklan atau layanan komersial.",
   "about.quranSource": "Konten ilmiah dari ensiklopedia eksternal maupun pembagian Mushaf tidak dinisbatkan kepada pengembang Mihrab, dan kami tidak mengklaim pengesahan resmi dari pihak penerbit. Tampilan rasm dapat sedikit berbeda pada sebagian layar atau perangkat; silakan laporkan kesalahan melalui bagian pelaporan untuk ditinjau dan diperbaiki.",
+  "about.licenses": "Lisensi",
+  "about.licensesText": "Teks lisensi pustaka, fon, dan data yang digunakan di Mihrab",
   "about.terms": "Ketentuan proyek berlaku bagi kode asli yang dimiliki oleh para pengembangnya. Hak atas pustaka, font, dan sumber eksternal tetap menjadi milik masing-masing pemiliknya, dan lisensi serta pemberitahuannya wajib dihormati.",
   "settings.saveNotice": "Simpan perubahan notifikasi, penyimpanan dan data, performa, atau otomatisasi sebelum keluar. Perubahan tampilan berlaku langsung.",
   "settings.saveNoticeDesktop": "Simpan perubahan notifikasi, layar persiapan, penyimpanan dan data, performa, atau pembaruan sebelum keluar. Perubahan tampilan berlaku langsung.",

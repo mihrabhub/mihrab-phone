@@ -1,0 +1,59 @@
+{
+  "_comment": "Third-party items not installed through npm (fonts, data, vendored files). Add an entry whenever a source, tool or dataset requires its licence or notice to accompany the app; put the full licence text in texts/. npm packages are collected automatically. Only what this app actually ships. Then run: node scripts/build-third-party-licenses.mjs",
+  "items": [
+    {
+      "name": "IBM Plex Sans Arabic",
+      "usedFor": "Interface font",
+      "license": "SIL Open Font License 1.1",
+      "url": "https://github.com/IBM/plex",
+      "text": "ibm-plex-sans-arabic-OFL.txt"
+    },
+    {
+      "name": "Amiri",
+      "usedFor": "Arabic text font",
+      "license": "SIL Open Font License 1.1",
+      "url": "https://github.com/aliftype/amiri",
+      "text": "amiri-OFL.txt"
+    },
+    {
+      "name": "Adhkar data (Hisn al-Muslim JSON)",
+      "usedFor": "Adhkar and supplications",
+      "license": "MIT",
+      "text": "adhkar-MIT.txt"
+    },
+    {
+      "name": "Quran.ws tajweed data",
+      "usedFor": "Tajweed rules and colouring (Hafs)",
+      "license": "MIT (code) / CC BY 4.0 (data)",
+      "url": "https://quran.ws",
+      "text": "quran-ws-tajweed.txt"
+    },
+    {
+      "name": "Nur al-Hifz Warsh partitions",
+      "usedFor": "Moroccan Warsh partitions (athman)",
+      "license": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "text": "nur-al-hifz-CC-BY-4.0.txt"
+    },
+    {
+      "name": "jsQR",
+      "usedFor": "QR scanning from an image (device linking)",
+      "license": "Apache License 2.0",
+      "url": "https://github.com/cozmo/jsQR",
+      "text": "jsQR-Apache-2.0.txt"
+    },
+    {
+      "name": "Tanzil Quran metadata",
+      "usedFor": "Hafs juz, hizb and quarter divisions",
+      "license": "CC BY",
+      "url": "https://tanzil.net/docs/quran_metadata"
+    },
+    {
+      "name": "GeoNames",
+      "usedFor": "Cities and locations",
+      "license": "CC BY 4.0",
+      "url": "https://www.geonames.org",
+      "note": "Data adapted (filtered and reshaped) for the app."
+    }
+  ]
+}
