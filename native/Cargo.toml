@@ -1,0 +1,27 @@
+[package]
+name = "mihrab-native-ffi"
+version = "0.1.0"
+edition = "2021"
+description = "C ABI over mihrab-core for the Flutter app (Dart FFI). Same JSON contract as Tauri core_execute and the Android MihrabCore plugin."
+license = "LicenseRef-Mihrab-NonCommercial-Waqf"
+publish = false
+
+[lib]
+name = "mihrab_native"
+crate-type = ["cdylib"]
+
+[dependencies]
+mihrab-core = { path = "../../mihrab-core" }
+# QR reading for device linking, phone only (vendored, see vendor/README.md): (MIT OR Apache-2.0) AND ISC.
+rqrr = { path = "vendor/rqrr-0.11.0", default-features = false }
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[dev-dependencies]
+qrcode = { version = "0.14", default-features = false }

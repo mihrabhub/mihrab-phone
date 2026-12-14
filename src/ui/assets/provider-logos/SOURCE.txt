@@ -1,2 +1,0 @@
-Provider logos from @lobehub/icons-static-svg (MIT, https://github.com/lobehub/lobe-icons).
-Trademarks belong to their owners; used only to identify each provider.

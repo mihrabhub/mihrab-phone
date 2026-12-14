@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="prayer_widget_description">محراب: اگلی نماز، اس کا وقت، اور محفوظ اوقات میں سے باقی وقت۔</string>
-    <string name="widget_preview">محراب · پیش منظر</string>
-    <string name="widget_next_prayer">اگلی نماز</string>
-    <string name="widget_example_prayer">نمازِ ظہر</string>
-    <string name="widget_remaining">بقیہ وقت</string>
-    <string name="widget_elapsed">اذان کو گزرے وقت</string>
-    <string name="widget_refresh">نماز کے اوقات اپ ڈیٹ کرنے کے لیے محراب کھولیں</string>
+    <!-- The name is not translated, only written in the language's script. -->
     <string name="app_name">محراب</string>
-    <string name="title_activity_main">محراب</string>
+    <string name="widget_name_prayer">نماز کے اوقات</string>
+    <string name="widget_name_prayer_small">اگلی نماز</string>
+    <string name="widget_name_prayer_large">نماز کے اوقات (بڑا)</string>
+    <string name="widget_name_tasbih">تسبیح</string>
+    <string name="widget_name_zakat">زکوٰۃ</string>
+    <string name="widget_tasbih_description">محراب: ایک لمس سے تسبیح گنیں۔</string>
+    <string name="widget_zakat_description">محراب: حول پورا ہونے میں باقی دن۔</string>
+    <string name="widget_open_app">ایپ کھولیں</string>
+    <string name="widget_reset">صفر کریں</string>
+    <string name="widget_zakat_hawl">زکوٰۃ کا دن</string>
+    <string name="widget_zakat_none">ایپ میں اپنا یومِ زکوٰۃ مقرر کریں</string>
 </resources>

@@ -1,0 +1,3737 @@
+{
+ "version": "nabra-wird-v2",
+ "note": "state built from hafs corpus; Dart builds the same from its Quran data",
+ "wirds": {
+  "surah_baqarah": {
+   "unit": "surah",
+   "first": 7,
+   "last": 292
+  },
+  "surah_mulk_to_naba": {
+   "unit": "surah",
+   "first": 5241,
+   "last": 5711
+  },
+  "juz_30": {
+   "unit": "juz",
+   "first": 5672,
+   "last": 6235
+  },
+  "hizb_5": {
+   "unit": "hizb",
+   "first": 259,
+   "last": 306
+  },
+  "pages_1_3": {
+   "unit": "page",
+   "first": 0,
+   "last": 22
+  }
+ },
+ "scopes": {
+  "surah_baqarah": {
+   "schema": "nabra-wird-v2",
+   "available": true,
+   "id": "hafs:surah:7:292",
+   "edition": "hafs",
+   "unit": "surah",
+   "wird": {
+    "from": {
+     "surahAbsolute": 2,
+     "surahRelative": 1,
+     "surahName": "البقرة",
+     "ayahNumber": 1,
+     "wirdPosition": 1
+    },
+    "to": {
+     "surahAbsolute": 2,
+     "surahRelative": 1,
+     "surahName": "البقرة",
+     "ayahNumber": 286,
+     "wirdPosition": 286
+    },
+    "ayahCount": 286
+   },
+   "listening": {
+    "from": {
+     "surahAbsolute": 2,
+     "surahRelative": 1,
+     "surahName": "البقرة",
+     "ayahNumber": 1,
+     "wirdPosition": 1
+    },
+    "to": {
+     "surahAbsolute": 2,
+     "surahRelative": 1,
+     "surahName": "البقرة",
+     "ayahNumber": 286,
+     "wirdPosition": 286
+    },
+    "ayahCount": 286
+   },
+   "editor": null,
+   "displayedBoundaryLabels": null,
+   "settings": null,
+   "numbering": {
+    "unitDefault": "relative_to_wird",
+    "absoluteUnitsRequire": "use global;",
+    "ayahDefault": "actual_number_within_surah_even_without_global",
+    "relativeAyah": "position_in_selected_scope",
+    "all": "all_matching_intersections",
+    "internalIndexesAreNotDSLNumbers": true
+   },
+   "scopePolicy": {
+    "implicitClipping": false,
+    "explicitClippingKeyword": "clip",
+    "clipRequiresIn": true,
+    "clipPreservesEachOrBlockIntent": true,
+    "eachKeyword": "each",
+    "ayahRangeDefault": "block",
+    "allMeaning": "all_matching_runs",
+    "containerMustBeFullyInsideListeningBounds": true,
+    "targetMustBeFullyInsideContainer": true
+   },
+   "syntax": {
+    "container": "repeat ayah <actual verse number> in <container unit> <unit number> = <count>",
+    "connectorRequired": "in",
+    "relativeAyah": "repeat relative ayah <scope position> = <count>"
+   },
+   "allowed": {
+    "repeat": [
+     "page",
+     "surah",
+     "ayah"
+    ],
+    "speed": [
+     "page",
+     "surah",
+     "ayah"
+    ],
+    "containers": [
+     "page",
+     "surah"
+    ]
+   },
+   "columns": [
+    "relative",
+    "absolute",
+    "fromSurah",
+    "fromAyah",
+    "toSurah",
+    "toAyah",
+    "fromWirdPosition",
+    "toWirdPosition",
+    "partial"
+   ],
+   "tables": {
+    "surah": [
+     [
+      1,
+      2,
+      2,
+      1,
+      2,
+      286,
+      1,
+      286,
+      false
+     ]
+    ],
+    "page": [
+     [
+      1,
+      2,
+      2,
+      1,
+      2,
+      5,
+      1,
+      5,
+      false
+     ],
+     [
+      2,
+      3,
+      2,
+      6,
+      2,
+      16,
+      6,
+      16,
+      false
+     ],
+     [
+      3,
+      4,
+      2,
+      17,
+      2,
+      24,
+      17,
+      24,
+      false
+     ],
+     [
+      4,
+      5,
+      2,
+      25,
+      2,
+      29,
+      25,
+      29,
+      false
+     ],
+     [
+      5,
+      6,
+      2,
+      30,
+      2,
+      37,
+      30,
+      37,
+      false
+     ],
+     [
+      6,
+      7,
+      2,
+      38,
+      2,
+      48,
+      38,
+      48,
+      false
+     ],
+     [
+      7,
+      8,
+      2,
+      49,
+      2,
+      57,
+      49,
+      57,
+      false
+     ],
+     [
+      8,
+      9,
+      2,
+      58,
+      2,
+      61,
+      58,
+      61,
+      false
+     ],
+     [
+      9,
+      10,
+      2,
+      62,
+      2,
+      69,
+      62,
+      69,
+      false
+     ],
+     [
+      10,
+      11,
+      2,
+      70,
+      2,
+      76,
+      70,
+      76,
+      false
+     ],
+     [
+      11,
+      12,
+      2,
+      77,
+      2,
+      83,
+      77,
+      83,
+      false
+     ],
+     [
+      12,
+      13,
+      2,
+      84,
+      2,
+      88,
+      84,
+      88,
+      false
+     ],
+     [
+      13,
+      14,
+      2,
+      89,
+      2,
+      93,
+      89,
+      93,
+      false
+     ],
+     [
+      14,
+      15,
+      2,
+      94,
+      2,
+      101,
+      94,
+      101,
+      false
+     ],
+     [
+      15,
+      16,
+      2,
+      102,
+      2,
+      105,
+      102,
+      105,
+      false
+     ],
+     [
+      16,
+      17,
+      2,
+      106,
+      2,
+      112,
+      106,
+      112,
+      false
+     ],
+     [
+      17,
+      18,
+      2,
+      113,
+      2,
+      119,
+      113,
+      119,
+      false
+     ],
+     [
+      18,
+      19,
+      2,
+      120,
+      2,
+      126,
+      120,
+      126,
+      false
+     ],
+     [
+      19,
+      20,
+      2,
+      127,
+      2,
+      134,
+      127,
+      134,
+      false
+     ],
+     [
+      20,
+      21,
+      2,
+      135,
+      2,
+      141,
+      135,
+      141,
+      false
+     ],
+     [
+      21,
+      22,
+      2,
+      142,
+      2,
+      145,
+      142,
+      145,
+      false
+     ],
+     [
+      22,
+      23,
+      2,
+      146,
+      2,
+      153,
+      146,
+      153,
+      false
+     ],
+     [
+      23,
+      24,
+      2,
+      154,
+      2,
+      163,
+      154,
+      163,
+      false
+     ],
+     [
+      24,
+      25,
+      2,
+      164,
+      2,
+      169,
+      164,
+      169,
+      false
+     ],
+     [
+      25,
+      26,
+      2,
+      170,
+      2,
+      176,
+      170,
+      176,
+      false
+     ],
+     [
+      26,
+      27,
+      2,
+      177,
+      2,
+      181,
+      177,
+      181,
+      false
+     ],
+     [
+      27,
+      28,
+      2,
+      182,
+      2,
+      186,
+      182,
+      186,
+      false
+     ],
+     [
+      28,
+      29,
+      2,
+      187,
+      2,
+      190,
+      187,
+      190,
+      false
+     ],
+     [
+      29,
+      30,
+      2,
+      191,
+      2,
+      196,
+      191,
+      196,
+      false
+     ],
+     [
+      30,
+      31,
+      2,
+      197,
+      2,
+      202,
+      197,
+      202,
+      false
+     ],
+     [
+      31,
+      32,
+      2,
+      203,
+      2,
+      210,
+      203,
+      210,
+      false
+     ],
+     [
+      32,
+      33,
+      2,
+      211,
+      2,
+      215,
+      211,
+      215,
+      false
+     ],
+     [
+      33,
+      34,
+      2,
+      216,
+      2,
+      219,
+      216,
+      219,
+      false
+     ],
+     [
+      34,
+      35,
+      2,
+      220,
+      2,
+      224,
+      220,
+      224,
+      false
+     ],
+     [
+      35,
+      36,
+      2,
+      225,
+      2,
+      230,
+      225,
+      230,
+      false
+     ],
+     [
+      36,
+      37,
+      2,
+      231,
+      2,
+      233,
+      231,
+      233,
+      false
+     ],
+     [
+      37,
+      38,
+      2,
+      234,
+      2,
+      237,
+      234,
+      237,
+      false
+     ],
+     [
+      38,
+      39,
+      2,
+      238,
+      2,
+      245,
+      238,
+      245,
+      false
+     ],
+     [
+      39,
+      40,
+      2,
+      246,
+      2,
+      248,
+      246,
+      248,
+      false
+     ],
+     [
+      40,
+      41,
+      2,
+      249,
+      2,
+      252,
+      249,
+      252,
+      false
+     ],
+     [
+      41,
+      42,
+      2,
+      253,
+      2,
+      256,
+      253,
+      256,
+      false
+     ],
+     [
+      42,
+      43,
+      2,
+      257,
+      2,
+      259,
+      257,
+      259,
+      false
+     ],
+     [
+      43,
+      44,
+      2,
+      260,
+      2,
+      264,
+      260,
+      264,
+      false
+     ],
+     [
+      44,
+      45,
+      2,
+      265,
+      2,
+      269,
+      265,
+      269,
+      false
+     ],
+     [
+      45,
+      46,
+      2,
+      270,
+      2,
+      274,
+      270,
+      274,
+      false
+     ],
+     [
+      46,
+      47,
+      2,
+      275,
+      2,
+      281,
+      275,
+      281,
+      false
+     ],
+     [
+      47,
+      48,
+      2,
+      282,
+      2,
+      282,
+      282,
+      282,
+      false
+     ],
+     [
+      48,
+      49,
+      2,
+      283,
+      2,
+      286,
+      283,
+      286,
+      false
+     ]
+    ],
+    "rub": [
+     [
+      1,
+      1,
+      2,
+      1,
+      2,
+      25,
+      1,
+      25,
+      true
+     ],
+     [
+      2,
+      2,
+      2,
+      26,
+      2,
+      43,
+      26,
+      43,
+      false
+     ],
+     [
+      3,
+      3,
+      2,
+      44,
+      2,
+      59,
+      44,
+      59,
+      false
+     ],
+     [
+      4,
+      4,
+      2,
+      60,
+      2,
+      74,
+      60,
+      74,
+      false
+     ],
+     [
+      5,
+      5,
+      2,
+      75,
+      2,
+      91,
+      75,
+      91,
+      false
+     ],
+     [
+      6,
+      6,
+      2,
+      92,
+      2,
+      105,
+      92,
+      105,
+      false
+     ],
+     [
+      7,
+      7,
+      2,
+      106,
+      2,
+      123,
+      106,
+      123,
+      false
+     ],
+     [
+      8,
+      8,
+      2,
+      124,
+      2,
+      141,
+      124,
+      141,
+      false
+     ],
+     [
+      9,
+      9,
+      2,
+      142,
+      2,
+      157,
+      142,
+      157,
+      false
+     ],
+     [
+      10,
+      10,
+      2,
+      158,
+      2,
+      176,
+      158,
+      176,
+      false
+     ],
+     [
+      11,
+      11,
+      2,
+      177,
+      2,
+      188,
+      177,
+      188,
+      false
+     ],
+     [
+      12,
+      12,
+      2,
+      189,
+      2,
+      202,
+      189,
+      202,
+      false
+     ],
+     [
+      13,
+      13,
+      2,
+      203,
+      2,
+      218,
+      203,
+      218,
+      false
+     ],
+     [
+      14,
+      14,
+      2,
+      219,
+      2,
+      232,
+      219,
+      232,
+      false
+     ],
+     [
+      15,
+      15,
+      2,
+      233,
+      2,
+      242,
+      233,
+      242,
+      false
+     ],
+     [
+      16,
+      16,
+      2,
+      243,
+      2,
+      252,
+      243,
+      252,
+      false
+     ],
+     [
+      17,
+      17,
+      2,
+      253,
+      2,
+      262,
+      253,
+      262,
+      false
+     ],
+     [
+      18,
+      18,
+      2,
+      263,
+      2,
+      271,
+      263,
+      271,
+      false
+     ],
+     [
+      19,
+      19,
+      2,
+      272,
+      2,
+      282,
+      272,
+      282,
+      false
+     ],
+     [
+      20,
+      20,
+      2,
+      283,
+      2,
+      286,
+      283,
+      286,
+      true
+     ]
+    ],
+    "hizb": [
+     [
+      1,
+      1,
+      2,
+      1,
+      2,
+      74,
+      1,
+      74,
+      true
+     ],
+     [
+      2,
+      2,
+      2,
+      75,
+      2,
+      141,
+      75,
+      141,
+      false
+     ],
+     [
+      3,
+      3,
+      2,
+      142,
+      2,
+      202,
+      142,
+      202,
+      false
+     ],
+     [
+      4,
+      4,
+      2,
+      203,
+      2,
+      252,
+      203,
+      252,
+      false
+     ],
+     [
+      5,
+      5,
+      2,
+      253,
+      2,
+      286,
+      253,
+      286,
+      true
+     ]
+    ],
+    "juz": [
+     [
+      1,
+      1,
+      2,
+      1,
+      2,
+      141,
+      1,
+      141,
+      true
+     ],
+     [
+      2,
+      2,
+      2,
+      142,
+      2,
+      252,
+      142,
+      252,
+      false
+     ],
+     [
+      3,
+      3,
+      2,
+      253,
+      2,
+      286,
+      253,
+      286,
+      true
+     ]
+    ]
+   },
+   "surahNames": {
+    "2": "البقرة"
+   }
+  },
+  "surah_mulk_to_naba": {
+   "schema": "nabra-wird-v2",
+   "available": true,
+   "id": "hafs:surah:5241:5711",
+   "edition": "hafs",
+   "unit": "surah",
+   "wird": {
+    "from": {
+     "surahAbsolute": 67,
+     "surahRelative": 1,
+     "surahName": "الملك",
+     "ayahNumber": 1,
+     "wirdPosition": 1
+    },
+    "to": {
+     "surahAbsolute": 78,
+     "surahRelative": 12,
+     "surahName": "النبأ",
+     "ayahNumber": 40,
+     "wirdPosition": 471
+    },
+    "ayahCount": 471
+   },
+   "listening": {
+    "from": {
+     "surahAbsolute": 67,
+     "surahRelative": 1,
+     "surahName": "الملك",
+     "ayahNumber": 1,
+     "wirdPosition": 1
+    },
+    "to": {
+     "surahAbsolute": 78,
+     "surahRelative": 12,
+     "surahName": "النبأ",
+     "ayahNumber": 40,
+     "wirdPosition": 471
+    },
+    "ayahCount": 471
+   },
+   "editor": null,
+   "displayedBoundaryLabels": null,
+   "settings": null,
+   "numbering": {
+    "unitDefault": "relative_to_wird",
+    "absoluteUnitsRequire": "use global;",
+    "ayahDefault": "actual_number_within_surah_even_without_global",
+    "relativeAyah": "position_in_selected_scope",
+    "all": "all_matching_intersections",
+    "internalIndexesAreNotDSLNumbers": true
+   },
+   "scopePolicy": {
+    "implicitClipping": false,
+    "explicitClippingKeyword": "clip",
+    "clipRequiresIn": true,
+    "clipPreservesEachOrBlockIntent": true,
+    "eachKeyword": "each",
+    "ayahRangeDefault": "block",
+    "allMeaning": "all_matching_runs",
+    "containerMustBeFullyInsideListeningBounds": true,
+    "targetMustBeFullyInsideContainer": true
+   },
+   "syntax": {
+    "container": "repeat ayah <actual verse number> in <container unit> <unit number> = <count>",
+    "connectorRequired": "in",
+    "relativeAyah": "repeat relative ayah <scope position> = <count>"
+   },
+   "allowed": {
+    "repeat": [
+     "page",
+     "surah",
+     "ayah"
+    ],
+    "speed": [
+     "page",
+     "surah",
+     "ayah"
+    ],
+    "containers": [
+     "page",
+     "surah"
+    ]
+   },
+   "columns": [
+    "relative",
+    "absolute",
+    "fromSurah",
+    "fromAyah",
+    "toSurah",
+    "toAyah",
+    "fromWirdPosition",
+    "toWirdPosition",
+    "partial"
+   ],
+   "tables": {
+    "surah": [
+     [
+      1,
+      67,
+      67,
+      1,
+      67,
+      30,
+      1,
+      30,
+      false
+     ],
+     [
+      2,
+      68,
+      68,
+      1,
+      68,
+      52,
+      31,
+      82,
+      false
+     ],
+     [
+      3,
+      69,
+      69,
+      1,
+      69,
+      52,
+      83,
+      134,
+      false
+     ],
+     [
+      4,
+      70,
+      70,
+      1,
+      70,
+      44,
+      135,
+      178,
+      false
+     ],
+     [
+      5,
+      71,
+      71,
+      1,
+      71,
+      28,
+      179,
+      206,
+      false
+     ],
+     [
+      6,
+      72,
+      72,
+      1,
+      72,
+      28,
+      207,
+      234,
+      false
+     ],
+     [
+      7,
+      73,
+      73,
+      1,
+      73,
+      20,
+      235,
+      254,
+      false
+     ],
+     [
+      8,
+      74,
+      74,
+      1,
+      74,
+      56,
+      255,
+      310,
+      false
+     ],
+     [
+      9,
+      75,
+      75,
+      1,
+      75,
+      40,
+      311,
+      350,
+      false
+     ],
+     [
+      10,
+      76,
+      76,
+      1,
+      76,
+      31,
+      351,
+      381,
+      false
+     ],
+     [
+      11,
+      77,
+      77,
+      1,
+      77,
+      50,
+      382,
+      431,
+      false
+     ],
+     [
+      12,
+      78,
+      78,
+      1,
+      78,
+      40,
+      432,
+      471,
+      false
+     ]
+    ],
+    "page": [
+     [
+      1,
+      562,
+      67,
+      1,
+      67,
+      12,
+      1,
+      12,
+      false
+     ],
+     [
+      2,
+      563,
+      67,
+      13,
+      67,
+      26,
+      13,
+      26,
+      false
+     ],
+     [
+      3,
+      564,
+      67,
+      27,
+      68,
+      15,
+      27,
+      45,
+      false
+     ],
+     [
+      4,
+      565,
+      68,
+      16,
+      68,
+      42,
+      46,
+      72,
+      false
+     ],
+     [
+      5,
+      566,
+      68,
+      43,
+      69,
+      8,
+      73,
+      90,
+      false
+     ],
+     [
+      6,
+      567,
+      69,
+      9,
+      69,
+      34,
+      91,
+      116,
+      false
+     ],
+     [
+      7,
+      568,
+      69,
+      35,
+      70,
+      10,
+      117,
+      144,
+      false
+     ],
+     [
+      8,
+      569,
+      70,
+      11,
+      70,
+      39,
+      145,
+      173,
+      false
+     ],
+     [
+      9,
+      570,
+      70,
+      40,
+      71,
+      10,
+      174,
+      188,
+      false
+     ],
+     [
+      10,
+      571,
+      71,
+      11,
+      71,
+      28,
+      189,
+      206,
+      false
+     ],
+     [
+      11,
+      572,
+      72,
+      1,
+      72,
+      13,
+      207,
+      219,
+      false
+     ],
+     [
+      12,
+      573,
+      72,
+      14,
+      72,
+      28,
+      220,
+      234,
+      false
+     ],
+     [
+      13,
+      574,
+      73,
+      1,
+      73,
+      19,
+      235,
+      253,
+      false
+     ],
+     [
+      14,
+      575,
+      73,
+      20,
+      74,
+      17,
+      254,
+      271,
+      false
+     ],
+     [
+      15,
+      576,
+      74,
+      18,
+      74,
+      47,
+      272,
+      301,
+      false
+     ],
+     [
+      16,
+      577,
+      74,
+      48,
+      75,
+      19,
+      302,
+      329,
+      false
+     ],
+     [
+      17,
+      578,
+      75,
+      20,
+      76,
+      5,
+      330,
+      355,
+      false
+     ],
+     [
+      18,
+      579,
+      76,
+      6,
+      76,
+      25,
+      356,
+      375,
+      false
+     ],
+     [
+      19,
+      580,
+      76,
+      26,
+      77,
+      19,
+      376,
+      400,
+      false
+     ],
+     [
+      20,
+      581,
+      77,
+      20,
+      77,
+      50,
+      401,
+      431,
+      false
+     ],
+     [
+      21,
+      582,
+      78,
+      1,
+      78,
+      30,
+      432,
+      461,
+      false
+     ],
+     [
+      22,
+      583,
+      78,
+      31,
+      78,
+      40,
+      462,
+      471,
+      true
+     ]
+    ],
+    "rub": [
+     [
+      1,
+      225,
+      67,
+      1,
+      67,
+      30,
+      1,
+      30,
+      false
+     ],
+     [
+      2,
+      226,
+      68,
+      1,
+      68,
+      52,
+      31,
+      82,
+      false
+     ],
+     [
+      3,
+      227,
+      69,
+      1,
+      70,
+      18,
+      83,
+      152,
+      false
+     ],
+     [
+      4,
+      228,
+      70,
+      19,
+      71,
+      28,
+      153,
+      206,
+      false
+     ],
+     [
+      5,
+      229,
+      72,
+      1,
+      73,
+      19,
+      207,
+      253,
+      false
+     ],
+     [
+      6,
+      230,
+      73,
+      20,
+      74,
+      56,
+      254,
+      310,
+      false
+     ],
+     [
+      7,
+      231,
+      75,
+      1,
+      76,
+      18,
+      311,
+      368,
+      false
+     ],
+     [
+      8,
+      232,
+      76,
+      19,
+      77,
+      50,
+      369,
+      431,
+      false
+     ],
+     [
+      9,
+      233,
+      78,
+      1,
+      78,
+      40,
+      432,
+      471,
+      true
+     ]
+    ],
+    "hizb": [
+     [
+      1,
+      57,
+      67,
+      1,
+      71,
+      28,
+      1,
+      206,
+      false
+     ],
+     [
+      2,
+      58,
+      72,
+      1,
+      77,
+      50,
+      207,
+      431,
+      false
+     ],
+     [
+      3,
+      59,
+      78,
+      1,
+      78,
+      40,
+      432,
+      471,
+      true
+     ]
+    ],
+    "juz": [
+     [
+      1,
+      29,
+      67,
+      1,
+      77,
+      50,
+      1,
+      431,
+      false
+     ],
+     [
+      2,
+      30,
+      78,
+      1,
+      78,
+      40,
+      432,
+      471,
+      true
+     ]
+    ]
+   },
+   "surahNames": {
+    "67": "الملك",
+    "68": "القلم",
+    "69": "الحاقة",
+    "70": "المعارج",
+    "71": "نوح",
+    "72": "الجن",
+    "73": "المزمل",
+    "74": "المدثر",
+    "75": "القيامة",
+    "76": "الإنسان",
+    "77": "المرسلات",
+    "78": "النبأ"
+   }
+  },
+  "juz_30": {
+   "schema": "nabra-wird-v2",
+   "available": true,
+   "id": "hafs:juz:5672:6235",
+   "edition": "hafs",
+   "unit": "juz",
+   "wird": {
+    "from": {
+     "surahAbsolute": 78,
+     "surahRelative": 1,
+     "surahName": "النبأ",
+     "ayahNumber": 1,
+     "wirdPosition": 1
+    },
+    "to": {
+     "surahAbsolute": 114,
+     "surahRelative": 37,
+     "surahName": "الناس",
+     "ayahNumber": 6,
+     "wirdPosition": 564
+    },
+    "ayahCount": 564
+   },
+   "listening": {
+    "from": {
+     "surahAbsolute": 78,
+     "surahRelative": 1,
+     "surahName": "النبأ",
+     "ayahNumber": 1,
+     "wirdPosition": 1
+    },
+    "to": {
+     "surahAbsolute": 114,
+     "surahRelative": 37,
+     "surahName": "الناس",
+     "ayahNumber": 6,
+     "wirdPosition": 564
+    },
+    "ayahCount": 564
+   },
+   "editor": null,
+   "displayedBoundaryLabels": null,
+   "settings": null,
+   "numbering": {
+    "unitDefault": "relative_to_wird",
+    "absoluteUnitsRequire": "use global;",
+    "ayahDefault": "actual_number_within_surah_even_without_global",
+    "relativeAyah": "position_in_selected_scope",
+    "all": "all_matching_intersections",
+    "internalIndexesAreNotDSLNumbers": true
+   },
+   "scopePolicy": {
+    "implicitClipping": false,
+    "explicitClippingKeyword": "clip",
+    "clipRequiresIn": true,
+    "clipPreservesEachOrBlockIntent": true,
+    "eachKeyword": "each",
+    "ayahRangeDefault": "block",
+    "allMeaning": "all_matching_runs",
+    "containerMustBeFullyInsideListeningBounds": true,
+    "targetMustBeFullyInsideContainer": true
+   },
+   "syntax": {
+    "container": "repeat ayah <actual verse number> in <container unit> <unit number> = <count>",
+    "connectorRequired": "in",
+    "relativeAyah": "repeat relative ayah <scope position> = <count>"
+   },
+   "allowed": {
+    "repeat": [
+     "juz",
+     "hizb",
+     "rub",
+     "page",
+     "surah",
+     "ayah"
+    ],
+    "speed": [
+     "juz",
+     "hizb",
+     "rub",
+     "page",
+     "surah",
+     "ayah"
+    ],
+    "containers": [
+     "juz",
+     "hizb",
+     "rub",
+     "page",
+     "surah"
+    ]
+   },
+   "columns": [
+    "relative",
+    "absolute",
+    "fromSurah",
+    "fromAyah",
+    "toSurah",
+    "toAyah",
+    "fromWirdPosition",
+    "toWirdPosition",
+    "partial"
+   ],
+   "tables": {
+    "surah": [
+     [
+      1,
+      78,
+      78,
+      1,
+      78,
+      40,
+      1,
+      40,
+      false
+     ],
+     [
+      2,
+      79,
+      79,
+      1,
+      79,
+      46,
+      41,
+      86,
+      false
+     ],
+     [
+      3,
+      80,
+      80,
+      1,
+      80,
+      42,
+      87,
+      128,
+      false
+     ],
+     [
+      4,
+      81,
+      81,
+      1,
+      81,
+      29,
+      129,
+      157,
+      false
+     ],
+     [
+      5,
+      82,
+      82,
+      1,
+      82,
+      19,
+      158,
+      176,
+      false
+     ],
+     [
+      6,
+      83,
+      83,
+      1,
+      83,
+      36,
+      177,
+      212,
+      false
+     ],
+     [
+      7,
+      84,
+      84,
+      1,
+      84,
+      25,
+      213,
+      237,
+      false
+     ],
+     [
+      8,
+      85,
+      85,
+      1,
+      85,
+      22,
+      238,
+      259,
+      false
+     ],
+     [
+      9,
+      86,
+      86,
+      1,
+      86,
+      17,
+      260,
+      276,
+      false
+     ],
+     [
+      10,
+      87,
+      87,
+      1,
+      87,
+      19,
+      277,
+      295,
+      false
+     ],
+     [
+      11,
+      88,
+      88,
+      1,
+      88,
+      26,
+      296,
+      321,
+      false
+     ],
+     [
+      12,
+      89,
+      89,
+      1,
+      89,
+      30,
+      322,
+      351,
+      false
+     ],
+     [
+      13,
+      90,
+      90,
+      1,
+      90,
+      20,
+      352,
+      371,
+      false
+     ],
+     [
+      14,
+      91,
+      91,
+      1,
+      91,
+      15,
+      372,
+      386,
+      false
+     ],
+     [
+      15,
+      92,
+      92,
+      1,
+      92,
+      21,
+      387,
+      407,
+      false
+     ],
+     [
+      16,
+      93,
+      93,
+      1,
+      93,
+      11,
+      408,
+      418,
+      false
+     ],
+     [
+      17,
+      94,
+      94,
+      1,
+      94,
+      8,
+      419,
+      426,
+      false
+     ],
+     [
+      18,
+      95,
+      95,
+      1,
+      95,
+      8,
+      427,
+      434,
+      false
+     ],
+     [
+      19,
+      96,
+      96,
+      1,
+      96,
+      19,
+      435,
+      453,
+      false
+     ],
+     [
+      20,
+      97,
+      97,
+      1,
+      97,
+      5,
+      454,
+      458,
+      false
+     ],
+     [
+      21,
+      98,
+      98,
+      1,
+      98,
+      8,
+      459,
+      466,
+      false
+     ],
+     [
+      22,
+      99,
+      99,
+      1,
+      99,
+      8,
+      467,
+      474,
+      false
+     ],
+     [
+      23,
+      100,
+      100,
+      1,
+      100,
+      11,
+      475,
+      485,
+      false
+     ],
+     [
+      24,
+      101,
+      101,
+      1,
+      101,
+      11,
+      486,
+      496,
+      false
+     ],
+     [
+      25,
+      102,
+      102,
+      1,
+      102,
+      8,
+      497,
+      504,
+      false
+     ],
+     [
+      26,
+      103,
+      103,
+      1,
+      103,
+      3,
+      505,
+      507,
+      false
+     ],
+     [
+      27,
+      104,
+      104,
+      1,
+      104,
+      9,
+      508,
+      516,
+      false
+     ],
+     [
+      28,
+      105,
+      105,
+      1,
+      105,
+      5,
+      517,
+      521,
+      false
+     ],
+     [
+      29,
+      106,
+      106,
+      1,
+      106,
+      4,
+      522,
+      525,
+      false
+     ],
+     [
+      30,
+      107,
+      107,
+      1,
+      107,
+      7,
+      526,
+      532,
+      false
+     ],
+     [
+      31,
+      108,
+      108,
+      1,
+      108,
+      3,
+      533,
+      535,
+      false
+     ],
+     [
+      32,
+      109,
+      109,
+      1,
+      109,
+      6,
+      536,
+      541,
+      false
+     ],
+     [
+      33,
+      110,
+      110,
+      1,
+      110,
+      3,
+      542,
+      544,
+      false
+     ],
+     [
+      34,
+      111,
+      111,
+      1,
+      111,
+      5,
+      545,
+      549,
+      false
+     ],
+     [
+      35,
+      112,
+      112,
+      1,
+      112,
+      4,
+      550,
+      553,
+      false
+     ],
+     [
+      36,
+      113,
+      113,
+      1,
+      113,
+      5,
+      554,
+      558,
+      false
+     ],
+     [
+      37,
+      114,
+      114,
+      1,
+      114,
+      6,
+      559,
+      564,
+      false
+     ]
+    ],
+    "page": [
+     [
+      1,
+      582,
+      78,
+      1,
+      78,
+      30,
+      1,
+      30,
+      false
+     ],
+     [
+      2,
+      583,
+      78,
+      31,
+      79,
+      15,
+      31,
+      55,
+      false
+     ],
+     [
+      3,
+      584,
+      79,
+      16,
+      79,
+      46,
+      56,
+      86,
+      false
+     ],
+     [
+      4,
+      585,
+      80,
+      1,
+      80,
+      42,
+      87,
+      128,
+      false
+     ],
+     [
+      5,
+      586,
+      81,
+      1,
+      81,
+      29,
+      129,
+      157,
+      false
+     ],
+     [
+      6,
+      587,
+      82,
+      1,
+      83,
+      6,
+      158,
+      182,
+      false
+     ],
+     [
+      7,
+      588,
+      83,
+      7,
+      83,
+      34,
+      183,
+      210,
+      false
+     ],
+     [
+      8,
+      589,
+      83,
+      35,
+      84,
+      25,
+      211,
+      237,
+      false
+     ],
+     [
+      9,
+      590,
+      85,
+      1,
+      85,
+      22,
+      238,
+      259,
+      false
+     ],
+     [
+      10,
+      591,
+      86,
+      1,
+      87,
+      15,
+      260,
+      291,
+      false
+     ],
+     [
+      11,
+      592,
+      87,
+      16,
+      88,
+      26,
+      292,
+      321,
+      false
+     ],
+     [
+      12,
+      593,
+      89,
+      1,
+      89,
+      23,
+      322,
+      344,
+      false
+     ],
+     [
+      13,
+      594,
+      89,
+      24,
+      90,
+      20,
+      345,
+      371,
+      false
+     ],
+     [
+      14,
+      595,
+      91,
+      1,
+      92,
+      14,
+      372,
+      400,
+      false
+     ],
+     [
+      15,
+      596,
+      92,
+      15,
+      94,
+      8,
+      401,
+      426,
+      false
+     ],
+     [
+      16,
+      597,
+      95,
+      1,
+      96,
+      19,
+      427,
+      453,
+      false
+     ],
+     [
+      17,
+      598,
+      97,
+      1,
+      98,
+      7,
+      454,
+      465,
+      false
+     ],
+     [
+      18,
+      599,
+      98,
+      8,
+      100,
+      9,
+      466,
+      483,
+      false
+     ],
+     [
+      19,
+      600,
+      100,
+      10,
+      102,
+      8,
+      484,
+      504,
+      false
+     ],
+     [
+      20,
+      601,
+      103,
+      1,
+      105,
+      5,
+      505,
+      521,
+      false
+     ],
+     [
+      21,
+      602,
+      106,
+      1,
+      108,
+      3,
+      522,
+      535,
+      false
+     ],
+     [
+      22,
+      603,
+      109,
+      1,
+      111,
+      5,
+      536,
+      549,
+      false
+     ],
+     [
+      23,
+      604,
+      112,
+      1,
+      114,
+      6,
+      550,
+      564,
+      false
+     ]
+    ],
+    "rub": [
+     [
+      1,
+      233,
+      78,
+      1,
+      79,
+      46,
+      1,
+      86,
+      false
+     ],
+     [
+      2,
+      234,
+      80,
+      1,
+      81,
+      29,
+      87,
+      157,
+      false
+     ],
+     [
+      3,
+      235,
+      82,
+      1,
+      83,
+      36,
+      158,
+      212,
+      false
+     ],
+     [
+      4,
+      236,
+      84,
+      1,
+      86,
+      17,
+      213,
+      276,
+      false
+     ],
+     [
+      5,
+      237,
+      87,
+      1,
+      89,
+      30,
+      277,
+      351,
+      false
+     ],
+     [
+      6,
+      238,
+      90,
+      1,
+      93,
+      11,
+      352,
+      418,
+      false
+     ],
+     [
+      7,
+      239,
+      94,
+      1,
+      100,
+      8,
+      419,
+      482,
+      false
+     ],
+     [
+      8,
+      240,
+      100,
+      9,
+      114,
+      6,
+      483,
+      564,
+      false
+     ]
+    ],
+    "hizb": [
+     [
+      1,
+      59,
+      78,
+      1,
+      86,
+      17,
+      1,
+      276,
+      false
+     ],
+     [
+      2,
+      60,
+      87,
+      1,
+      114,
+      6,
+      277,
+      564,
+      false
+     ]
+    ],
+    "juz": [
+     [
+      1,
+      30,
+      78,
+      1,
+      114,
+      6,
+      1,
+      564,
+      false
+     ]
+    ]
+   },
+   "surahNames": {
+    "78": "النبأ",
+    "79": "النازعات",
+    "80": "عبس",
+    "81": "التكوير",
+    "82": "الانفطار",
+    "83": "المطففين",
+    "84": "الانشقاق",
+    "85": "البروج",
+    "86": "الطارق",
+    "87": "الأعلى",
+    "88": "الغاشية",
+    "89": "الفجر",
+    "90": "البلد",
+    "91": "الشمس",
+    "92": "الليل",
+    "93": "الضحى",
+    "94": "الشرح",
+    "95": "التين",
+    "96": "العلق",
+    "97": "القدر",
+    "98": "البينة",
+    "99": "الزلزلة",
+    "100": "العاديات",
+    "101": "القارعة",
+    "102": "التكاثر",
+    "103": "العصر",
+    "104": "الهمزة",
+    "105": "الفيل",
+    "106": "قريش",
+    "107": "الماعون",
+    "108": "الكوثر",
+    "109": "الكافرون",
+    "110": "النصر",
+    "111": "المسد",
+    "112": "الإخلاص",
+    "113": "الفلق",
+    "114": "الناس"
+   }
+  },
+  "hizb_5": {
+   "schema": "nabra-wird-v2",
+   "available": true,
+   "id": "hafs:hizb:259:306",
+   "edition": "hafs",
+   "unit": "hizb",
+   "wird": {
+    "from": {
+     "surahAbsolute": 2,
+     "surahRelative": 1,
+     "surahName": "البقرة",
+     "ayahNumber": 253,
+     "wirdPosition": 1
+    },
+    "to": {
+     "surahAbsolute": 3,
+     "surahRelative": 2,
+     "surahName": "آل عمران",
+     "ayahNumber": 14,
+     "wirdPosition": 48
+    },
+    "ayahCount": 48
+   },
+   "listening": {
+    "from": {
+     "surahAbsolute": 2,
+     "surahRelative": 1,
+     "surahName": "البقرة",
+     "ayahNumber": 253,
+     "wirdPosition": 1
+    },
+    "to": {
+     "surahAbsolute": 3,
+     "surahRelative": 2,
+     "surahName": "آل عمران",
+     "ayahNumber": 14,
+     "wirdPosition": 48
+    },
+    "ayahCount": 48
+   },
+   "editor": null,
+   "displayedBoundaryLabels": null,
+   "settings": null,
+   "numbering": {
+    "unitDefault": "relative_to_wird",
+    "absoluteUnitsRequire": "use global;",
+    "ayahDefault": "actual_number_within_surah_even_without_global",
+    "relativeAyah": "position_in_selected_scope",
+    "all": "all_matching_intersections",
+    "internalIndexesAreNotDSLNumbers": true
+   },
+   "scopePolicy": {
+    "implicitClipping": false,
+    "explicitClippingKeyword": "clip",
+    "clipRequiresIn": true,
+    "clipPreservesEachOrBlockIntent": true,
+    "eachKeyword": "each",
+    "ayahRangeDefault": "block",
+    "allMeaning": "all_matching_runs",
+    "containerMustBeFullyInsideListeningBounds": true,
+    "targetMustBeFullyInsideContainer": true
+   },
+   "syntax": {
+    "container": "repeat ayah <actual verse number> in <container unit> <unit number> = <count>",
+    "connectorRequired": "in",
+    "relativeAyah": "repeat relative ayah <scope position> = <count>"
+   },
+   "allowed": {
+    "repeat": [
+     "hizb",
+     "rub",
+     "page",
+     "surah",
+     "ayah"
+    ],
+    "speed": [
+     "hizb",
+     "rub",
+     "page",
+     "surah",
+     "ayah"
+    ],
+    "containers": [
+     "hizb",
+     "rub",
+     "page",
+     "surah"
+    ]
+   },
+   "columns": [
+    "relative",
+    "absolute",
+    "fromSurah",
+    "fromAyah",
+    "toSurah",
+    "toAyah",
+    "fromWirdPosition",
+    "toWirdPosition",
+    "partial"
+   ],
+   "tables": {
+    "surah": [
+     [
+      1,
+      2,
+      2,
+      253,
+      2,
+      286,
+      1,
+      34,
+      true
+     ],
+     [
+      2,
+      3,
+      3,
+      1,
+      3,
+      14,
+      35,
+      48,
+      true
+     ]
+    ],
+    "page": [
+     [
+      1,
+      42,
+      2,
+      253,
+      2,
+      256,
+      1,
+      4,
+      false
+     ],
+     [
+      2,
+      43,
+      2,
+      257,
+      2,
+      259,
+      5,
+      7,
+      false
+     ],
+     [
+      3,
+      44,
+      2,
+      260,
+      2,
+      264,
+      8,
+      12,
+      false
+     ],
+     [
+      4,
+      45,
+      2,
+      265,
+      2,
+      269,
+      13,
+      17,
+      false
+     ],
+     [
+      5,
+      46,
+      2,
+      270,
+      2,
+      274,
+      18,
+      22,
+      false
+     ],
+     [
+      6,
+      47,
+      2,
+      275,
+      2,
+      281,
+      23,
+      29,
+      false
+     ],
+     [
+      7,
+      48,
+      2,
+      282,
+      2,
+      282,
+      30,
+      30,
+      false
+     ],
+     [
+      8,
+      49,
+      2,
+      283,
+      2,
+      286,
+      31,
+      34,
+      false
+     ],
+     [
+      9,
+      50,
+      3,
+      1,
+      3,
+      9,
+      35,
+      43,
+      false
+     ],
+     [
+      10,
+      51,
+      3,
+      10,
+      3,
+      14,
+      44,
+      48,
+      true
+     ]
+    ],
+    "rub": [
+     [
+      1,
+      17,
+      2,
+      253,
+      2,
+      262,
+      1,
+      10,
+      false
+     ],
+     [
+      2,
+      18,
+      2,
+      263,
+      2,
+      271,
+      11,
+      19,
+      false
+     ],
+     [
+      3,
+      19,
+      2,
+      272,
+      2,
+      282,
+      20,
+      30,
+      false
+     ],
+     [
+      4,
+      20,
+      2,
+      283,
+      3,
+      14,
+      31,
+      48,
+      false
+     ]
+    ],
+    "hizb": [
+     [
+      1,
+      5,
+      2,
+      253,
+      3,
+      14,
+      1,
+      48,
+      false
+     ]
+    ],
+    "juz": [
+     [
+      1,
+      3,
+      2,
+      253,
+      3,
+      14,
+      1,
+      48,
+      true
+     ]
+    ]
+   },
+   "surahNames": {
+    "2": "البقرة",
+    "3": "آل عمران"
+   }
+  },
+  "pages_1_3": {
+   "schema": "nabra-wird-v2",
+   "available": true,
+   "id": "hafs:page:0:22",
+   "edition": "hafs",
+   "unit": "page",
+   "wird": {
+    "from": {
+     "surahAbsolute": 1,
+     "surahRelative": 1,
+     "surahName": "الفاتحة",
+     "ayahNumber": 1,
+     "wirdPosition": 1
+    },
+    "to": {
+     "surahAbsolute": 2,
+     "surahRelative": 2,
+     "surahName": "البقرة",
+     "ayahNumber": 16,
+     "wirdPosition": 23
+    },
+    "ayahCount": 23
+   },
+   "listening": {
+    "from": {
+     "surahAbsolute": 1,
+     "surahRelative": 1,
+     "surahName": "الفاتحة",
+     "ayahNumber": 1,
+     "wirdPosition": 1
+    },
+    "to": {
+     "surahAbsolute": 2,
+     "surahRelative": 2,
+     "surahName": "البقرة",
+     "ayahNumber": 16,
+     "wirdPosition": 23
+    },
+    "ayahCount": 23
+   },
+   "editor": null,
+   "displayedBoundaryLabels": null,
+   "settings": null,
+   "numbering": {
+    "unitDefault": "relative_to_wird",
+    "absoluteUnitsRequire": "use global;",
+    "ayahDefault": "actual_number_within_surah_even_without_global",
+    "relativeAyah": "position_in_selected_scope",
+    "all": "all_matching_intersections",
+    "internalIndexesAreNotDSLNumbers": true
+   },
+   "scopePolicy": {
+    "implicitClipping": false,
+    "explicitClippingKeyword": "clip",
+    "clipRequiresIn": true,
+    "clipPreservesEachOrBlockIntent": true,
+    "eachKeyword": "each",
+    "ayahRangeDefault": "block",
+    "allMeaning": "all_matching_runs",
+    "containerMustBeFullyInsideListeningBounds": true,
+    "targetMustBeFullyInsideContainer": true
+   },
+   "syntax": {
+    "container": "repeat ayah <actual verse number> in <container unit> <unit number> = <count>",
+    "connectorRequired": "in",
+    "relativeAyah": "repeat relative ayah <scope position> = <count>"
+   },
+   "allowed": {
+    "repeat": [
+     "page",
+     "surah",
+     "ayah"
+    ],
+    "speed": [
+     "page",
+     "surah",
+     "ayah"
+    ],
+    "containers": [
+     "page",
+     "surah"
+    ]
+   },
+   "columns": [
+    "relative",
+    "absolute",
+    "fromSurah",
+    "fromAyah",
+    "toSurah",
+    "toAyah",
+    "fromWirdPosition",
+    "toWirdPosition",
+    "partial"
+   ],
+   "tables": {
+    "surah": [
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      7,
+      1,
+      7,
+      false
+     ],
+     [
+      2,
+      2,
+      2,
+      1,
+      2,
+      16,
+      8,
+      23,
+      true
+     ]
+    ],
+    "page": [
+     [
+      1,
+      1,
+      1,
+      1,
+      1,
+      7,
+      1,
+      7,
+      false
+     ],
+     [
+      2,
+      2,
+      2,
+      1,
+      2,
+      5,
+      8,
+      12,
+      false
+     ],
+     [
+      3,
+      3,
+      2,
+      6,
+      2,
+      16,
+      13,
+      23,
+      false
+     ]
+    ],
+    "rub": [
+     [
+      1,
+      1,
+      1,
+      1,
+      2,
+      16,
+      1,
+      23,
+      true
+     ]
+    ],
+    "hizb": [
+     [
+      1,
+      1,
+      1,
+      1,
+      2,
+      16,
+      1,
+      23,
+      true
+     ]
+    ],
+    "juz": [
+     [
+      1,
+      1,
+      1,
+      1,
+      2,
+      16,
+      1,
+      23,
+      true
+     ]
+    ]
+   },
+   "surahNames": {
+    "1": "الفاتحة",
+    "2": "البقرة"
+   }
+  }
+ },
+ "queries": [
+  {
+   "wird": "juz_30",
+   "args": {},
+   "out": {
+    "schema": "nabra-wird-v2",
+    "available": true,
+    "id": "hafs:juz:5672:6235",
+    "edition": "hafs",
+    "unit": "juz",
+    "wird": {
+     "from": {
+      "surahAbsolute": 78,
+      "surahRelative": 1,
+      "surahName": "النبأ",
+      "ayahNumber": 1,
+      "wirdPosition": 1
+     },
+     "to": {
+      "surahAbsolute": 114,
+      "surahRelative": 37,
+      "surahName": "الناس",
+      "ayahNumber": 6,
+      "wirdPosition": 564
+     },
+     "ayahCount": 564
+    },
+    "listening": {
+     "from": {
+      "surahAbsolute": 78,
+      "surahRelative": 1,
+      "surahName": "النبأ",
+      "ayahNumber": 1,
+      "wirdPosition": 1
+     },
+     "to": {
+      "surahAbsolute": 114,
+      "surahRelative": 37,
+      "surahName": "الناس",
+      "ayahNumber": 6,
+      "wirdPosition": 564
+     },
+     "ayahCount": 564
+    },
+    "editor": null,
+    "displayedBoundaryLabels": null,
+    "settings": null,
+    "numbering": {
+     "unitDefault": "relative_to_wird",
+     "absoluteUnitsRequire": "use global;",
+     "ayahDefault": "actual_number_within_surah_even_without_global",
+     "relativeAyah": "position_in_selected_scope",
+     "all": "all_matching_intersections",
+     "internalIndexesAreNotDSLNumbers": true
+    },
+    "scopePolicy": {
+     "implicitClipping": false,
+     "explicitClippingKeyword": "clip",
+     "clipRequiresIn": true,
+     "clipPreservesEachOrBlockIntent": true,
+     "eachKeyword": "each",
+     "ayahRangeDefault": "block",
+     "allMeaning": "all_matching_runs",
+     "containerMustBeFullyInsideListeningBounds": true,
+     "targetMustBeFullyInsideContainer": true
+    },
+    "syntax": {
+     "container": "repeat ayah <actual verse number> in <container unit> <unit number> = <count>",
+     "connectorRequired": "in",
+     "relativeAyah": "repeat relative ayah <scope position> = <count>"
+    },
+    "allowed": {
+     "repeat": [
+      "juz",
+      "hizb",
+      "rub",
+      "page",
+      "surah",
+      "ayah"
+     ],
+     "speed": [
+      "juz",
+      "hizb",
+      "rub",
+      "page",
+      "surah",
+      "ayah"
+     ],
+     "containers": [
+      "juz",
+      "hizb",
+      "rub",
+      "page",
+      "surah"
+     ]
+    },
+    "columns": [
+     "relative",
+     "absolute",
+     "fromSurah",
+     "fromAyah",
+     "toSurah",
+     "toAyah",
+     "fromWirdPosition",
+     "toWirdPosition",
+     "partial"
+    ],
+    "surahNames": {
+     "78": "النبأ",
+     "79": "النازعات",
+     "80": "عبس",
+     "81": "التكوير",
+     "82": "الانفطار",
+     "83": "المطففين",
+     "84": "الانشقاق",
+     "85": "البروج",
+     "86": "الطارق",
+     "87": "الأعلى",
+     "88": "الغاشية",
+     "89": "الفجر",
+     "90": "البلد",
+     "91": "الشمس",
+     "92": "الليل",
+     "93": "الضحى",
+     "94": "الشرح",
+     "95": "التين",
+     "96": "العلق",
+     "97": "القدر",
+     "98": "البينة",
+     "99": "الزلزلة",
+     "100": "العاديات",
+     "101": "القارعة",
+     "102": "التكاثر",
+     "103": "العصر",
+     "104": "الهمزة",
+     "105": "الفيل",
+     "106": "قريش",
+     "107": "الماعون",
+     "108": "الكوثر",
+     "109": "الكافرون",
+     "110": "النصر",
+     "111": "المسد",
+     "112": "الإخلاص",
+     "113": "الفلق",
+     "114": "الناس"
+    },
+    "counts": {
+     "surah": 37,
+     "page": 23,
+     "rub": 8,
+     "hizb": 2,
+     "juz": 1
+    }
+   }
+  },
+  {
+   "wird": "juz_30",
+   "args": {
+    "unit": "surah"
+   },
+   "out": {
+    "available": true,
+    "unit": "surah",
+    "coordinate": "relative",
+    "columns": [
+     "relative",
+     "absolute",
+     "fromSurah",
+     "fromAyah",
+     "toSurah",
+     "toAyah",
+     "fromWirdPosition",
+     "toWirdPosition",
+     "partial"
+    ],
+    "total": 37,
+    "rows": [
+     [
+      1,
+      78,
+      78,
+      1,
+      78,
+      40,
+      1,
+      40,
+      false
+     ],
+     [
+      2,
+      79,
+      79,
+      1,
+      79,
+      46,
+      41,
+      86,
+      false
+     ],
+     [
+      3,
+      80,
+      80,
+      1,
+      80,
+      42,
+      87,
+      128,
+      false
+     ],
+     [
+      4,
+      81,
+      81,
+      1,
+      81,
+      29,
+      129,
+      157,
+      false
+     ],
+     [
+      5,
+      82,
+      82,
+      1,
+      82,
+      19,
+      158,
+      176,
+      false
+     ],
+     [
+      6,
+      83,
+      83,
+      1,
+      83,
+      36,
+      177,
+      212,
+      false
+     ],
+     [
+      7,
+      84,
+      84,
+      1,
+      84,
+      25,
+      213,
+      237,
+      false
+     ],
+     [
+      8,
+      85,
+      85,
+      1,
+      85,
+      22,
+      238,
+      259,
+      false
+     ],
+     [
+      9,
+      86,
+      86,
+      1,
+      86,
+      17,
+      260,
+      276,
+      false
+     ],
+     [
+      10,
+      87,
+      87,
+      1,
+      87,
+      19,
+      277,
+      295,
+      false
+     ],
+     [
+      11,
+      88,
+      88,
+      1,
+      88,
+      26,
+      296,
+      321,
+      false
+     ],
+     [
+      12,
+      89,
+      89,
+      1,
+      89,
+      30,
+      322,
+      351,
+      false
+     ],
+     [
+      13,
+      90,
+      90,
+      1,
+      90,
+      20,
+      352,
+      371,
+      false
+     ],
+     [
+      14,
+      91,
+      91,
+      1,
+      91,
+      15,
+      372,
+      386,
+      false
+     ],
+     [
+      15,
+      92,
+      92,
+      1,
+      92,
+      21,
+      387,
+      407,
+      false
+     ],
+     [
+      16,
+      93,
+      93,
+      1,
+      93,
+      11,
+      408,
+      418,
+      false
+     ],
+     [
+      17,
+      94,
+      94,
+      1,
+      94,
+      8,
+      419,
+      426,
+      false
+     ],
+     [
+      18,
+      95,
+      95,
+      1,
+      95,
+      8,
+      427,
+      434,
+      false
+     ],
+     [
+      19,
+      96,
+      96,
+      1,
+      96,
+      19,
+      435,
+      453,
+      false
+     ],
+     [
+      20,
+      97,
+      97,
+      1,
+      97,
+      5,
+      454,
+      458,
+      false
+     ]
+    ],
+    "surahNames": {
+     "78": "النبأ",
+     "79": "النازعات",
+     "80": "عبس",
+     "81": "التكوير",
+     "82": "الانفطار",
+     "83": "المطففين",
+     "84": "الانشقاق",
+     "85": "البروج",
+     "86": "الطارق",
+     "87": "الأعلى",
+     "88": "الغاشية",
+     "89": "الفجر",
+     "90": "البلد",
+     "91": "الشمس",
+     "92": "الليل",
+     "93": "الضحى",
+     "94": "الشرح",
+     "95": "التين",
+     "96": "العلق",
+     "97": "القدر",
+     "98": "البينة",
+     "99": "الزلزلة",
+     "100": "العاديات",
+     "101": "القارعة",
+     "102": "التكاثر",
+     "103": "العصر",
+     "104": "الهمزة",
+     "105": "الفيل",
+     "106": "قريش",
+     "107": "الماعون",
+     "108": "الكوثر",
+     "109": "الكافرون",
+     "110": "النصر",
+     "111": "المسد",
+     "112": "الإخلاص",
+     "113": "الفلق",
+     "114": "الناس"
+    }
+   }
+  },
+  {
+   "wird": "juz_30",
+   "args": {
+    "unit": "surah",
+    "name": "الملك"
+   },
+   "out": {
+    "available": true,
+    "unit": "surah",
+    "coordinate": "relative",
+    "columns": [
+     "relative",
+     "absolute",
+     "fromSurah",
+     "fromAyah",
+     "toSurah",
+     "toAyah",
+     "fromWirdPosition",
+     "toWirdPosition",
+     "partial"
+    ],
+    "total": 0,
+    "rows": [],
+    "surahNames": {
+     "78": "النبأ",
+     "79": "النازعات",
+     "80": "عبس",
+     "81": "التكوير",
+     "82": "الانفطار",
+     "83": "المطففين",
+     "84": "الانشقاق",
+     "85": "البروج",
+     "86": "الطارق",
+     "87": "الأعلى",
+     "88": "الغاشية",
+     "89": "الفجر",
+     "90": "البلد",
+     "91": "الشمس",
+     "92": "الليل",
+     "93": "الضحى",
+     "94": "الشرح",
+     "95": "التين",
+     "96": "العلق",
+     "97": "القدر",
+     "98": "البينة",
+     "99": "الزلزلة",
+     "100": "العاديات",
+     "101": "القارعة",
+     "102": "التكاثر",
+     "103": "العصر",
+     "104": "الهمزة",
+     "105": "الفيل",
+     "106": "قريش",
+     "107": "الماعون",
+     "108": "الكوثر",
+     "109": "الكافرون",
+     "110": "النصر",
+     "111": "المسد",
+     "112": "الإخلاص",
+     "113": "الفلق",
+     "114": "الناس"
+    }
+   }
+  },
+  {
+   "wird": "juz_30",
+   "args": {
+    "unit": "page",
+    "index": 3
+   },
+   "out": {
+    "available": true,
+    "unit": "page",
+    "coordinate": "relative",
+    "columns": [
+     "relative",
+     "absolute",
+     "fromSurah",
+     "fromAyah",
+     "toSurah",
+     "toAyah",
+     "fromWirdPosition",
+     "toWirdPosition",
+     "partial"
+    ],
+    "total": 1,
+    "rows": [
+     [
+      3,
+      584,
+      79,
+      16,
+      79,
+      46,
+      56,
+      86,
+      false
+     ]
+    ],
+    "surahNames": {
+     "78": "النبأ",
+     "79": "النازعات",
+     "80": "عبس",
+     "81": "التكوير",
+     "82": "الانفطار",
+     "83": "المطففين",
+     "84": "الانشقاق",
+     "85": "البروج",
+     "86": "الطارق",
+     "87": "الأعلى",
+     "88": "الغاشية",
+     "89": "الفجر",
+     "90": "البلد",
+     "91": "الشمس",
+     "92": "الليل",
+     "93": "الضحى",
+     "94": "الشرح",
+     "95": "التين",
+     "96": "العلق",
+     "97": "القدر",
+     "98": "البينة",
+     "99": "الزلزلة",
+     "100": "العاديات",
+     "101": "القارعة",
+     "102": "التكاثر",
+     "103": "العصر",
+     "104": "الهمزة",
+     "105": "الفيل",
+     "106": "قريش",
+     "107": "الماعون",
+     "108": "الكوثر",
+     "109": "الكافرون",
+     "110": "النصر",
+     "111": "المسد",
+     "112": "الإخلاص",
+     "113": "الفلق",
+     "114": "الناس"
+    }
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "args": {
+    "unit": "rub",
+    "coordinate": "absolute",
+    "limit": 3,
+    "offset": 2
+   },
+   "out": {
+    "available": true,
+    "unit": "rub",
+    "coordinate": "absolute",
+    "columns": [
+     "relative",
+     "absolute",
+     "fromSurah",
+     "fromAyah",
+     "toSurah",
+     "toAyah",
+     "fromWirdPosition",
+     "toWirdPosition",
+     "partial"
+    ],
+    "total": 20,
+    "rows": [
+     [
+      3,
+      3,
+      2,
+      44,
+      2,
+      59,
+      44,
+      59,
+      false
+     ],
+     [
+      4,
+      4,
+      2,
+      60,
+      2,
+      74,
+      60,
+      74,
+      false
+     ],
+     [
+      5,
+      5,
+      2,
+      75,
+      2,
+      91,
+      75,
+      91,
+      false
+     ]
+    ],
+    "surahNames": {
+     "2": "البقرة"
+    }
+   }
+  }
+ ],
+ "noState": {
+  "schema": "nabra-wird-v2",
+  "available": false
+ }
+}

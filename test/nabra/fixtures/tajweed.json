@@ -1,0 +1,3060 @@
+[
+ {
+  "q": "ما هو الإخفاء",
+  "lang": "ar",
+  "detect": {
+   "kind": "rules",
+   "rules": [
+    "ikhfa"
+   ]
+  },
+  "answer": {
+   "kind": "rules",
+   "rules": [
+    {
+     "id": "ikhfa",
+     "name": "الإخفاء الحقيقي",
+     "definition": "نطق النون الساكنة أو التنوين بحالة بين الإظهار والإدغام مع غنة مقدارها حركتان، عند خمسة عشر حرفًا: ص ذ ث ك ج ش ق س د ط ز ف ت ض ظ.",
+     "letters": "ص ذ ث ك ج ش ق س د ط ز ف ت ض ظ",
+     "length": 2,
+     "examples": [
+      {
+       "surah": 2,
+       "ayah": 3,
+       "word": "يُنفِقُونَ"
+      },
+      {
+       "surah": 2,
+       "ayah": 4,
+       "word": "أُنزِلَ"
+      },
+      {
+       "surah": 2,
+       "ayah": 6,
+       "word": "ءَأَنذَرۡتَهُمۡ"
+      }
+     ],
+     "definitionLanguage": "ar"
+    }
+   ]
+  }
+ },
+ {
+  "q": "ما هو الإخفاء",
+  "lang": "en",
+  "detect": {
+   "kind": "rules",
+   "rules": [
+    "ikhfa"
+   ]
+  },
+  "answer": {
+   "kind": "rules",
+   "rules": [
+    {
+     "id": "ikhfa",
+     "name": "Ikhfa",
+     "definition": "Sakin noon or tanween is pronounced between izhar and idgham, with a ghunnah of two counts, before fifteen letters: ص ذ ث ك ج ش ق س د ط ز ف ت ض ظ.",
+     "letters": "ص ذ ث ك ج ش ق س د ط ز ف ت ض ظ",
+     "length": 2,
+     "examples": [
+      {
+       "surah": 2,
+       "ayah": 3,
+       "word": "يُنفِقُونَ"
+      },
+      {
+       "surah": 2,
+       "ayah": 4,
+       "word": "أُنزِلَ"
+      },
+      {
+       "surah": 2,
+       "ayah": 6,
+       "word": "ءَأَنذَرۡتَهُمۡ"
+      }
+     ],
+     "definitionLanguage": "en"
+    }
+   ]
+  }
+ },
+ {
+  "q": "ما حكم المد المتصل",
+  "lang": "ar",
+  "detect": {
+   "kind": "rules",
+   "rules": [
+    "madd_muttasil"
+   ]
+  },
+  "answer": {
+   "kind": "rules",
+   "rules": [
+    {
+     "id": "madd_muttasil",
+     "name": "المد الواجب المتصل",
+     "definition": "حرف مد بعده همز في الكلمة نفسها؛ يمد عند حفص من الشاطبية أربع حركات أو خمسًا، وعند الوقف على همز متطرف يجوز أربع أو خمس أو ست.",
+     "letters": null,
+     "length": "4|5",
+     "examples": [
+      {
+       "surah": 2,
+       "ayah": 5,
+       "word": "أُوْلَٰٓئِكَ"
+      },
+      {
+       "surah": 2,
+       "ayah": 6,
+       "word": "سَوَآءٌ"
+      },
+      {
+       "surah": 2,
+       "ayah": 13,
+       "word": "ٱلسُّفَهَآءُۗ"
+      }
+     ],
+     "definitionLanguage": "ar"
+    }
+   ]
+  }
+ },
+ {
+  "q": "ما حكم المد المتصل",
+  "lang": "en",
+  "detect": {
+   "kind": "rules",
+   "rules": [
+    "madd_muttasil"
+   ]
+  },
+  "answer": {
+   "kind": "rules",
+   "rules": [
+    {
+     "id": "madd_muttasil",
+     "name": "Connected madd",
+     "definition": "A madd letter followed by hamza in the same word: 4 or 5 counts for Hafs (Shatibiyyah); 4, 5 or 6 when stopping on a final hamza.",
+     "letters": null,
+     "length": "4|5",
+     "examples": [
+      {
+       "surah": 2,
+       "ayah": 5,
+       "word": "أُوْلَٰٓئِكَ"
+      },
+      {
+       "surah": 2,
+       "ayah": 6,
+       "word": "سَوَآءٌ"
+      },
+      {
+       "surah": 2,
+       "ayah": 13,
+       "word": "ٱلسُّفَهَآءُۗ"
+      }
+     ],
+     "definitionLanguage": "en"
+    }
+   ]
+  }
+ },
+ {
+  "q": "أحكام المد",
+  "lang": "ar",
+  "detect": {
+   "kind": "family",
+   "family": "madd",
+   "rules": [
+    "madd_tabii",
+    "madd_muttasil",
+    "madd_munfasil",
+    "madd_lazim",
+    "madd_arid",
+    "madd_lin",
+    "madd_badal",
+    "madd_iwad",
+    "madd_sila",
+    "alifat"
+   ]
+  },
+  "answer": {
+   "kind": "family",
+   "family": "madd",
+   "rules": [
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي"
+    },
+    {
+     "id": "madd_muttasil",
+     "name": "المد الواجب المتصل"
+    },
+    {
+     "id": "madd_munfasil",
+     "name": "المد الجائز المنفصل"
+    },
+    {
+     "id": "madd_lazim",
+     "name": "المد اللازم"
+    },
+    {
+     "id": "madd_arid",
+     "name": "المد العارض للسكون"
+    },
+    {
+     "id": "madd_lin",
+     "name": "مد اللين"
+    },
+    {
+     "id": "madd_badal",
+     "name": "مد البدل"
+    },
+    {
+     "id": "madd_iwad",
+     "name": "مد العوض"
+    },
+    {
+     "id": "madd_sila",
+     "name": "مد الصلة"
+    },
+    {
+     "id": "alifat",
+     "name": "الألفات السبع"
+    }
+   ]
+  }
+ },
+ {
+  "q": "أحكام المد",
+  "lang": "en",
+  "detect": {
+   "kind": "family",
+   "family": "madd",
+   "rules": [
+    "madd_tabii",
+    "madd_muttasil",
+    "madd_munfasil",
+    "madd_lazim",
+    "madd_arid",
+    "madd_lin",
+    "madd_badal",
+    "madd_iwad",
+    "madd_sila",
+    "alifat"
+   ]
+  },
+  "answer": {
+   "kind": "family",
+   "family": "madd",
+   "rules": [
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd"
+    },
+    {
+     "id": "madd_muttasil",
+     "name": "Connected madd"
+    },
+    {
+     "id": "madd_munfasil",
+     "name": "Separated madd"
+    },
+    {
+     "id": "madd_lazim",
+     "name": "Necessary madd"
+    },
+    {
+     "id": "madd_arid",
+     "name": "Madd before a pausal sukoon"
+    },
+    {
+     "id": "madd_lin",
+     "name": "Leen madd"
+    },
+    {
+     "id": "madd_badal",
+     "name": "Badal madd"
+    },
+    {
+     "id": "madd_iwad",
+     "name": "Iwad madd"
+    },
+    {
+     "id": "madd_sila",
+     "name": "Sila madd"
+    },
+    {
+     "id": "alifat",
+     "name": "The seven alifs"
+    }
+   ]
+  }
+ },
+ {
+  "q": "الإخفاء المعكوس",
+  "lang": "ar",
+  "detect": {
+   "kind": "unknown",
+   "term": "الاخفاء المعكوس"
+  },
+  "answer": {
+   "kind": "unknown",
+   "term": "الاخفاء المعكوس",
+   "known": [
+    {
+     "id": "izhar_mutlaq",
+     "name": "الإظهار المطلق"
+    },
+    {
+     "id": "izhar_halqi",
+     "name": "الإظهار الحلقي"
+    },
+    {
+     "id": "idgham_ghunna",
+     "name": "الإدغام بغنة"
+    },
+    {
+     "id": "idgham_bila",
+     "name": "الإدغام بغير غنة"
+    },
+    {
+     "id": "iqlab",
+     "name": "الإقلاب"
+    },
+    {
+     "id": "ikhfa",
+     "name": "الإخفاء الحقيقي"
+    },
+    {
+     "id": "idgham_shafawi",
+     "name": "الإدغام الشفوي"
+    },
+    {
+     "id": "ikhfa_shafawi",
+     "name": "الإخفاء الشفوي"
+    },
+    {
+     "id": "izhar_shafawi",
+     "name": "الإظهار الشفوي"
+    },
+    {
+     "id": "ghunna_mushaddad",
+     "name": "النون والميم المشددتان"
+    },
+    {
+     "id": "qalqala",
+     "name": "القلقلة"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي"
+    },
+    {
+     "id": "madd_muttasil",
+     "name": "المد الواجب المتصل"
+    },
+    {
+     "id": "madd_munfasil",
+     "name": "المد الجائز المنفصل"
+    },
+    {
+     "id": "madd_lazim",
+     "name": "المد اللازم"
+    },
+    {
+     "id": "madd_arid",
+     "name": "المد العارض للسكون"
+    },
+    {
+     "id": "madd_lin",
+     "name": "مد اللين"
+    },
+    {
+     "id": "madd_badal",
+     "name": "مد البدل"
+    },
+    {
+     "id": "madd_iwad",
+     "name": "مد العوض"
+    },
+    {
+     "id": "madd_sila",
+     "name": "مد الصلة"
+    },
+    {
+     "id": "ra",
+     "name": "تفخيم الراء وترقيقها"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)"
+    },
+    {
+     "id": "idgham_huruf",
+     "name": "إدغام الحروف (المتماثلان والمتجانسان والمتقاربان)"
+    },
+    {
+     "id": "alifat",
+     "name": "الألفات السبع"
+    },
+    {
+     "id": "sakt",
+     "name": "السكت"
+    },
+    {
+     "id": "imala",
+     "name": "الإمالة"
+    },
+    {
+     "id": "ishmam",
+     "name": "الإشمام والروم في «تأمنا»"
+    },
+    {
+     "id": "tashil",
+     "name": "التسهيل"
+    },
+    {
+     "id": "lam_shamsiyya",
+     "name": "اللام الشمسية"
+    },
+    {
+     "id": "lam_qamariyya",
+     "name": "اللام القمرية"
+    },
+    {
+     "id": "lam_jalala",
+     "name": "لام لفظ الجلالة"
+    },
+    {
+     "id": "izhar_huruf",
+     "name": "بيان الحروف المتقاربة (الإظهار)"
+    }
+   ]
+  }
+ },
+ {
+  "q": "الإخفاء المعكوس",
+  "lang": "en",
+  "detect": {
+   "kind": "unknown",
+   "term": "الاخفاء المعكوس"
+  },
+  "answer": {
+   "kind": "unknown",
+   "term": "الاخفاء المعكوس",
+   "known": [
+    {
+     "id": "izhar_mutlaq",
+     "name": "Absolute izhar"
+    },
+    {
+     "id": "izhar_halqi",
+     "name": "Throat izhar"
+    },
+    {
+     "id": "idgham_ghunna",
+     "name": "Idgham with ghunnah"
+    },
+    {
+     "id": "idgham_bila",
+     "name": "Idgham without ghunnah"
+    },
+    {
+     "id": "iqlab",
+     "name": "Iqlab"
+    },
+    {
+     "id": "ikhfa",
+     "name": "Ikhfa"
+    },
+    {
+     "id": "idgham_shafawi",
+     "name": "Labial idgham"
+    },
+    {
+     "id": "ikhfa_shafawi",
+     "name": "Labial ikhfa"
+    },
+    {
+     "id": "izhar_shafawi",
+     "name": "Labial izhar"
+    },
+    {
+     "id": "ghunna_mushaddad",
+     "name": "Doubled noon and meem"
+    },
+    {
+     "id": "qalqala",
+     "name": "Qalqalah"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd"
+    },
+    {
+     "id": "madd_muttasil",
+     "name": "Connected madd"
+    },
+    {
+     "id": "madd_munfasil",
+     "name": "Separated madd"
+    },
+    {
+     "id": "madd_lazim",
+     "name": "Necessary madd"
+    },
+    {
+     "id": "madd_arid",
+     "name": "Madd before a pausal sukoon"
+    },
+    {
+     "id": "madd_lin",
+     "name": "Leen madd"
+    },
+    {
+     "id": "madd_badal",
+     "name": "Badal madd"
+    },
+    {
+     "id": "madd_iwad",
+     "name": "Iwad madd"
+    },
+    {
+     "id": "madd_sila",
+     "name": "Sila madd"
+    },
+    {
+     "id": "ra",
+     "name": "Heavy and light ra"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters"
+    },
+    {
+     "id": "idgham_huruf",
+     "name": "Merging of letters"
+    },
+    {
+     "id": "alifat",
+     "name": "The seven alifs"
+    },
+    {
+     "id": "sakt",
+     "name": "Sakt"
+    },
+    {
+     "id": "imala",
+     "name": "Imalah"
+    },
+    {
+     "id": "ishmam",
+     "name": "Ishmam in taʾmannā"
+    },
+    {
+     "id": "tashil",
+     "name": "Tashil"
+    },
+    {
+     "id": "lam_shamsiyya",
+     "name": "Sun lam"
+    },
+    {
+     "id": "lam_qamariyya",
+     "name": "Moon lam"
+    },
+    {
+     "id": "lam_jalala",
+     "name": "Lam of the name Allah"
+    },
+    {
+     "id": "izhar_huruf",
+     "name": "Keeping close letters distinct"
+    }
+   ]
+  }
+ },
+ {
+  "q": "ما حكم النون في «من بعد»",
+  "lang": "ar",
+  "detect": {
+   "kind": "word",
+   "word": "من بعد"
+  },
+  "answer": {
+   "kind": "word",
+   "word": "من بعد",
+   "occurrences": [
+    {
+     "surah": 2,
+     "ayah": 27,
+     "word": "مِنۢ بَعۡدِ",
+     "rules": [
+      {
+       "id": "iqlab",
+       "name": "الإقلاب",
+       "letters": "نۢ ب"
+      }
+     ]
+    },
+    {
+     "surah": 2,
+     "ayah": 52,
+     "word": "مِّنۢ بَعۡدِ",
+     "rules": [
+      {
+       "id": "idgham_shafawi",
+       "name": "الإدغام الشفوي",
+       "letters": "م م"
+      },
+      {
+       "id": "idgham_huruf",
+       "name": "إدغام الحروف (المتماثلان والمتجانسان والمتقاربان)",
+       "letters": "م م"
+      },
+      {
+       "id": "ghunna_mushaddad",
+       "name": "النون والميم المشددتان",
+       "letters": "مِّ"
+      },
+      {
+       "id": "iqlab",
+       "name": "الإقلاب",
+       "letters": "نۢ ب"
+      }
+     ]
+    },
+    {
+     "surah": 2,
+     "ayah": 56,
+     "word": "مِّنۢ بَعۡدِ",
+     "rules": [
+      {
+       "id": "idgham_shafawi",
+       "name": "الإدغام الشفوي",
+       "letters": "م م"
+      },
+      {
+       "id": "idgham_huruf",
+       "name": "إدغام الحروف (المتماثلان والمتجانسان والمتقاربان)",
+       "letters": "م م"
+      },
+      {
+       "id": "ghunna_mushaddad",
+       "name": "النون والميم المشددتان",
+       "letters": "مِّ"
+      },
+      {
+       "id": "iqlab",
+       "name": "الإقلاب",
+       "letters": "نۢ ب"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "q": "ما حكم النون في «من بعد»",
+  "lang": "en",
+  "detect": {
+   "kind": "word",
+   "word": "من بعد"
+  },
+  "answer": {
+   "kind": "word",
+   "word": "من بعد",
+   "occurrences": [
+    {
+     "surah": 2,
+     "ayah": 27,
+     "word": "مِنۢ بَعۡدِ",
+     "rules": [
+      {
+       "id": "iqlab",
+       "name": "Iqlab",
+       "letters": "نۢ ب"
+      }
+     ]
+    },
+    {
+     "surah": 2,
+     "ayah": 52,
+     "word": "مِّنۢ بَعۡدِ",
+     "rules": [
+      {
+       "id": "idgham_shafawi",
+       "name": "Labial idgham",
+       "letters": "م م"
+      },
+      {
+       "id": "idgham_huruf",
+       "name": "Merging of letters",
+       "letters": "م م"
+      },
+      {
+       "id": "ghunna_mushaddad",
+       "name": "Doubled noon and meem",
+       "letters": "مِّ"
+      },
+      {
+       "id": "iqlab",
+       "name": "Iqlab",
+       "letters": "نۢ ب"
+      }
+     ]
+    },
+    {
+     "surah": 2,
+     "ayah": 56,
+     "word": "مِّنۢ بَعۡدِ",
+     "rules": [
+      {
+       "id": "idgham_shafawi",
+       "name": "Labial idgham",
+       "letters": "م م"
+      },
+      {
+       "id": "idgham_huruf",
+       "name": "Merging of letters",
+       "letters": "م م"
+      },
+      {
+       "id": "ghunna_mushaddad",
+       "name": "Doubled noon and meem",
+       "letters": "مِّ"
+      },
+      {
+       "id": "iqlab",
+       "name": "Iqlab",
+       "letters": "نۢ ب"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "q": "تجويد 2:255",
+  "lang": "ar",
+  "detect": {
+   "kind": "unknown",
+   "term": null
+  },
+  "answer": {
+   "kind": "ayah",
+   "surah": 2,
+   "ayah": 255,
+   "rules": [
+    {
+     "id": "idgham_huruf",
+     "name": "إدغام الحروف (المتماثلان والمتجانسان والمتقاربان)",
+     "word": "ٱللَّهُ",
+     "letters": "لل"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "لَآ",
+     "letters": "لَآ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "إِلَٰهَ",
+     "letters": "لَٰ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "إِلَّا",
+     "letters": "لَّا"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "ٱلۡقَيُّومُۚ",
+     "letters": "قَ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "ٱلۡقَيُّومُۚ",
+     "letters": "يُّو"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "لَا",
+     "letters": "لَا"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "تَأۡخُذُهُۥ",
+     "letters": "خُ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "تَأۡخُذُهُۥ",
+     "letters": "خُ"
+    },
+    {
+     "id": "madd_sila",
+     "name": "مد الصلة",
+     "word": "تَأۡخُذُهُۥ",
+     "letters": "هُۥ"
+    },
+    {
+     "id": "idgham_ghunna",
+     "name": "الإدغام بغنة",
+     "word": "سِنَةࣱ وَلَا",
+     "letters": "ةࣱ و"
+    },
+    {
+     "id": "idgham_ghunna",
+     "name": "الإدغام بغنة",
+     "word": "سِنَةࣱ وَلَا",
+     "letters": "ةࣱ و"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "وَلَا",
+     "letters": "لَا"
+    },
+    {
+     "id": "madd_lin",
+     "name": "مد اللين",
+     "word": "نَوۡمࣱۚ",
+     "letters": "نَو"
+    },
+    {
+     "id": "izhar_huruf",
+     "name": "بيان الحروف المتقاربة (الإظهار)",
+     "word": "نَوۡمࣱۚ",
+     "letters": "وۡم"
+    },
+    {
+     "id": "idgham_bila",
+     "name": "الإدغام بغير غنة",
+     "word": "نَوۡمࣱۚ لَّهُۥ",
+     "letters": "مࣱۚ ل"
+    },
+    {
+     "id": "idgham_bila",
+     "name": "الإدغام بغير غنة",
+     "word": "نَوۡمࣱۚ لَّهُۥ",
+     "letters": "مࣱۚ ل"
+    },
+    {
+     "id": "madd_sila",
+     "name": "مد الصلة",
+     "word": "لَّهُۥ",
+     "letters": "هُۥ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "مَا",
+     "letters": "مَا"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "فِي",
+     "letters": "فِي"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "ٱلسَّمَٰوَٰتِ",
+     "letters": "مَٰ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "ٱلسَّمَٰوَٰتِ",
+     "letters": "وَٰ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "وَمَا",
+     "letters": "مَا"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "فِي",
+     "letters": "فِي"
+    },
+    {
+     "id": "ra",
+     "name": "تفخيم الراء وترقيقها",
+     "word": "ٱلۡأَرۡضِۗ",
+     "letters": "أَرۡ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "ٱلۡأَرۡضِۗ",
+     "letters": "ضِۗ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "ٱلۡأَرۡضِۗ",
+     "letters": "ضِۗ"
+    },
+    {
+     "id": "ikhfa",
+     "name": "الإخفاء الحقيقي",
+     "word": "مَن ذَا",
+     "letters": "ن ذ"
+    },
+    {
+     "id": "ikhfa",
+     "name": "الإخفاء الحقيقي",
+     "word": "مَن ذَا",
+     "letters": "ن ذ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "ذَا",
+     "letters": "ذَا"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "ٱلَّذِي",
+     "letters": "ذِي"
+    },
+    {
+     "id": "ikhfa",
+     "name": "الإخفاء الحقيقي",
+     "word": "عِندَهُۥٓ",
+     "letters": "ند"
+    },
+    {
+     "id": "ikhfa",
+     "name": "الإخفاء الحقيقي",
+     "word": "عِندَهُۥٓ",
+     "letters": "ند"
+    },
+    {
+     "id": "madd_sila",
+     "name": "مد الصلة",
+     "word": "عِندَهُۥٓ",
+     "letters": "هُۥ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "إِلَّا",
+     "letters": "لَّا"
+    },
+    {
+     "id": "madd_sila",
+     "name": "مد الصلة",
+     "word": "بِإِذۡنِهِۦۚ",
+     "letters": "هِۦ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "مَا",
+     "letters": "مَا"
+    },
+    {
+     "id": "madd_lin",
+     "name": "مد اللين",
+     "word": "بَيۡنَ",
+     "letters": "بَي"
+    },
+    {
+     "id": "madd_lin",
+     "name": "مد اللين",
+     "word": "أَيۡدِيهِمۡ",
+     "letters": "أَي"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "أَيۡدِيهِمۡ",
+     "letters": "دِي"
+    },
+    {
+     "id": "izhar_shafawi",
+     "name": "الإظهار الشفوي",
+     "word": "أَيۡدِيهِمۡ وَمَا",
+     "letters": "مۡ و"
+    },
+    {
+     "id": "izhar_huruf",
+     "name": "بيان الحروف المتقاربة (الإظهار)",
+     "word": "أَيۡدِيهِمۡ وَمَا",
+     "letters": "مۡ و"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "وَمَا",
+     "letters": "مَا"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "خَلۡفَهُمۡۖ",
+     "letters": "خَ"
+    },
+    {
+     "id": "izhar_shafawi",
+     "name": "الإظهار الشفوي",
+     "word": "خَلۡفَهُمۡۖ وَلَا",
+     "letters": "مۡۖ و"
+    },
+    {
+     "id": "izhar_huruf",
+     "name": "بيان الحروف المتقاربة (الإظهار)",
+     "word": "خَلۡفَهُمۡۖ وَلَا",
+     "letters": "مۡۖ و"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "وَلَا",
+     "letters": "لَا"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "يُحِيطُونَ",
+     "letters": "حِي"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "يُحِيطُونَ",
+     "letters": "طُو"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "يُحِيطُونَ",
+     "letters": "طُ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "يُحِيطُونَ",
+     "letters": "طُ"
+    },
+    {
+     "id": "madd_lin",
+     "name": "مد اللين",
+     "word": "بِشَيۡءࣲ",
+     "letters": "شَي"
+    },
+    {
+     "id": "idgham_ghunna",
+     "name": "الإدغام بغنة",
+     "word": "بِشَيۡءࣲ مِّنۡ",
+     "letters": "ءࣲ م"
+    },
+    {
+     "id": "idgham_bila",
+     "name": "الإدغام بغير غنة",
+     "word": "بِشَيۡءࣲ مِّنۡ",
+     "letters": "ءࣲ م"
+    },
+    {
+     "id": "ghunna_mushaddad",
+     "name": "النون والميم المشددتان",
+     "word": "مِّنۡ",
+     "letters": "مِّ"
+    },
+    {
+     "id": "izhar_halqi",
+     "name": "الإظهار الحلقي",
+     "word": "مِّنۡ عِلۡمِهِۦٓ",
+     "letters": "نۡ ع"
+    },
+    {
+     "id": "madd_sila",
+     "name": "مد الصلة",
+     "word": "عِلۡمِهِۦٓ",
+     "letters": "هِۦ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "إِلَّا",
+     "letters": "لَّا"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "بِمَا",
+     "letters": "مَا"
+    },
+    {
+     "id": "madd_muttasil",
+     "name": "المد الواجب المتصل",
+     "word": "شَآءَۚ",
+     "letters": "شَآء"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "شَآءَۚ",
+     "letters": "شَآ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "ٱلسَّمَٰوَٰتِ",
+     "letters": "مَٰ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "ٱلسَّمَٰوَٰتِ",
+     "letters": "وَٰ"
+    },
+    {
+     "id": "ra",
+     "name": "تفخيم الراء وترقيقها",
+     "word": "وَٱلۡأَرۡضَۖ",
+     "letters": "أَرۡ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "وَٱلۡأَرۡضَۖ",
+     "letters": "ضَۖ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "وَلَا",
+     "letters": "لَا"
+    },
+    {
+     "id": "madd_badal",
+     "name": "مد البدل",
+     "word": "يَـُٔودُهُۥ",
+     "letters": "ـُٔو"
+    },
+    {
+     "id": "madd_sila",
+     "name": "مد الصلة",
+     "word": "يَـُٔودُهُۥ",
+     "letters": "هُۥ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "حِفۡظُهُمَاۚ",
+     "letters": "ظُ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "حِفۡظُهُمَاۚ",
+     "letters": "ظُ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "حِفۡظُهُمَاۚ",
+     "letters": "مَا"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "ٱلۡعَظِيمُ",
+     "letters": "ظِي"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "ٱلۡعَظِيمُ",
+     "letters": "ظِ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "ٱلۡعَظِيمُ",
+     "letters": "ظِ"
+    }
+   ]
+  }
+ },
+ {
+  "q": "تجويد 2:255",
+  "lang": "en",
+  "detect": {
+   "kind": "unknown",
+   "term": null
+  },
+  "answer": {
+   "kind": "ayah",
+   "surah": 2,
+   "ayah": 255,
+   "rules": [
+    {
+     "id": "idgham_huruf",
+     "name": "Merging of letters",
+     "word": "ٱللَّهُ",
+     "letters": "لل"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "لَآ",
+     "letters": "لَآ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "إِلَٰهَ",
+     "letters": "لَٰ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "إِلَّا",
+     "letters": "لَّا"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "ٱلۡقَيُّومُۚ",
+     "letters": "قَ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "ٱلۡقَيُّومُۚ",
+     "letters": "يُّو"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "لَا",
+     "letters": "لَا"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "تَأۡخُذُهُۥ",
+     "letters": "خُ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "تَأۡخُذُهُۥ",
+     "letters": "خُ"
+    },
+    {
+     "id": "madd_sila",
+     "name": "Sila madd",
+     "word": "تَأۡخُذُهُۥ",
+     "letters": "هُۥ"
+    },
+    {
+     "id": "idgham_ghunna",
+     "name": "Idgham with ghunnah",
+     "word": "سِنَةࣱ وَلَا",
+     "letters": "ةࣱ و"
+    },
+    {
+     "id": "idgham_ghunna",
+     "name": "Idgham with ghunnah",
+     "word": "سِنَةࣱ وَلَا",
+     "letters": "ةࣱ و"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "وَلَا",
+     "letters": "لَا"
+    },
+    {
+     "id": "madd_lin",
+     "name": "Leen madd",
+     "word": "نَوۡمࣱۚ",
+     "letters": "نَو"
+    },
+    {
+     "id": "izhar_huruf",
+     "name": "Keeping close letters distinct",
+     "word": "نَوۡمࣱۚ",
+     "letters": "وۡم"
+    },
+    {
+     "id": "idgham_bila",
+     "name": "Idgham without ghunnah",
+     "word": "نَوۡمࣱۚ لَّهُۥ",
+     "letters": "مࣱۚ ل"
+    },
+    {
+     "id": "idgham_bila",
+     "name": "Idgham without ghunnah",
+     "word": "نَوۡمࣱۚ لَّهُۥ",
+     "letters": "مࣱۚ ل"
+    },
+    {
+     "id": "madd_sila",
+     "name": "Sila madd",
+     "word": "لَّهُۥ",
+     "letters": "هُۥ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "مَا",
+     "letters": "مَا"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "فِي",
+     "letters": "فِي"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "ٱلسَّمَٰوَٰتِ",
+     "letters": "مَٰ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "ٱلسَّمَٰوَٰتِ",
+     "letters": "وَٰ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "وَمَا",
+     "letters": "مَا"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "فِي",
+     "letters": "فِي"
+    },
+    {
+     "id": "ra",
+     "name": "Heavy and light ra",
+     "word": "ٱلۡأَرۡضِۗ",
+     "letters": "أَرۡ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "ٱلۡأَرۡضِۗ",
+     "letters": "ضِۗ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "ٱلۡأَرۡضِۗ",
+     "letters": "ضِۗ"
+    },
+    {
+     "id": "ikhfa",
+     "name": "Ikhfa",
+     "word": "مَن ذَا",
+     "letters": "ن ذ"
+    },
+    {
+     "id": "ikhfa",
+     "name": "Ikhfa",
+     "word": "مَن ذَا",
+     "letters": "ن ذ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "ذَا",
+     "letters": "ذَا"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "ٱلَّذِي",
+     "letters": "ذِي"
+    },
+    {
+     "id": "ikhfa",
+     "name": "Ikhfa",
+     "word": "عِندَهُۥٓ",
+     "letters": "ند"
+    },
+    {
+     "id": "ikhfa",
+     "name": "Ikhfa",
+     "word": "عِندَهُۥٓ",
+     "letters": "ند"
+    },
+    {
+     "id": "madd_sila",
+     "name": "Sila madd",
+     "word": "عِندَهُۥٓ",
+     "letters": "هُۥ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "إِلَّا",
+     "letters": "لَّا"
+    },
+    {
+     "id": "madd_sila",
+     "name": "Sila madd",
+     "word": "بِإِذۡنِهِۦۚ",
+     "letters": "هِۦ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "مَا",
+     "letters": "مَا"
+    },
+    {
+     "id": "madd_lin",
+     "name": "Leen madd",
+     "word": "بَيۡنَ",
+     "letters": "بَي"
+    },
+    {
+     "id": "madd_lin",
+     "name": "Leen madd",
+     "word": "أَيۡدِيهِمۡ",
+     "letters": "أَي"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "أَيۡدِيهِمۡ",
+     "letters": "دِي"
+    },
+    {
+     "id": "izhar_shafawi",
+     "name": "Labial izhar",
+     "word": "أَيۡدِيهِمۡ وَمَا",
+     "letters": "مۡ و"
+    },
+    {
+     "id": "izhar_huruf",
+     "name": "Keeping close letters distinct",
+     "word": "أَيۡدِيهِمۡ وَمَا",
+     "letters": "مۡ و"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "وَمَا",
+     "letters": "مَا"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "خَلۡفَهُمۡۖ",
+     "letters": "خَ"
+    },
+    {
+     "id": "izhar_shafawi",
+     "name": "Labial izhar",
+     "word": "خَلۡفَهُمۡۖ وَلَا",
+     "letters": "مۡۖ و"
+    },
+    {
+     "id": "izhar_huruf",
+     "name": "Keeping close letters distinct",
+     "word": "خَلۡفَهُمۡۖ وَلَا",
+     "letters": "مۡۖ و"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "وَلَا",
+     "letters": "لَا"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "يُحِيطُونَ",
+     "letters": "حِي"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "يُحِيطُونَ",
+     "letters": "طُو"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "يُحِيطُونَ",
+     "letters": "طُ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "يُحِيطُونَ",
+     "letters": "طُ"
+    },
+    {
+     "id": "madd_lin",
+     "name": "Leen madd",
+     "word": "بِشَيۡءࣲ",
+     "letters": "شَي"
+    },
+    {
+     "id": "idgham_ghunna",
+     "name": "Idgham with ghunnah",
+     "word": "بِشَيۡءࣲ مِّنۡ",
+     "letters": "ءࣲ م"
+    },
+    {
+     "id": "idgham_bila",
+     "name": "Idgham without ghunnah",
+     "word": "بِشَيۡءࣲ مِّنۡ",
+     "letters": "ءࣲ م"
+    },
+    {
+     "id": "ghunna_mushaddad",
+     "name": "Doubled noon and meem",
+     "word": "مِّنۡ",
+     "letters": "مِّ"
+    },
+    {
+     "id": "izhar_halqi",
+     "name": "Throat izhar",
+     "word": "مِّنۡ عِلۡمِهِۦٓ",
+     "letters": "نۡ ع"
+    },
+    {
+     "id": "madd_sila",
+     "name": "Sila madd",
+     "word": "عِلۡمِهِۦٓ",
+     "letters": "هِۦ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "إِلَّا",
+     "letters": "لَّا"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "بِمَا",
+     "letters": "مَا"
+    },
+    {
+     "id": "madd_muttasil",
+     "name": "Connected madd",
+     "word": "شَآءَۚ",
+     "letters": "شَآء"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "شَآءَۚ",
+     "letters": "شَآ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "ٱلسَّمَٰوَٰتِ",
+     "letters": "مَٰ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "ٱلسَّمَٰوَٰتِ",
+     "letters": "وَٰ"
+    },
+    {
+     "id": "ra",
+     "name": "Heavy and light ra",
+     "word": "وَٱلۡأَرۡضَۖ",
+     "letters": "أَرۡ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "وَٱلۡأَرۡضَۖ",
+     "letters": "ضَۖ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "وَلَا",
+     "letters": "لَا"
+    },
+    {
+     "id": "madd_badal",
+     "name": "Badal madd",
+     "word": "يَـُٔودُهُۥ",
+     "letters": "ـُٔو"
+    },
+    {
+     "id": "madd_sila",
+     "name": "Sila madd",
+     "word": "يَـُٔودُهُۥ",
+     "letters": "هُۥ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "حِفۡظُهُمَاۚ",
+     "letters": "ظُ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "حِفۡظُهُمَاۚ",
+     "letters": "ظُ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "حِفۡظُهُمَاۚ",
+     "letters": "مَا"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "ٱلۡعَظِيمُ",
+     "letters": "ظِي"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "ٱلۡعَظِيمُ",
+     "letters": "ظِ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "ٱلۡعَظِيمُ",
+     "letters": "ظِ"
+    }
+   ]
+  }
+ },
+ {
+  "q": "ما أحكام التجويد في 1:7",
+  "lang": "ar",
+  "detect": {
+   "kind": "unknown",
+   "term": null
+  },
+  "answer": {
+   "kind": "ayah",
+   "surah": 1,
+   "ayah": 7,
+   "rules": [
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "صِرَٰطَ",
+     "letters": "صِ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "صِرَٰطَ",
+     "letters": "صِ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "صِرَٰطَ",
+     "letters": "رَٰ"
+    },
+    {
+     "id": "ra",
+     "name": "تفخيم الراء وترقيقها",
+     "word": "صِرَٰطَ",
+     "letters": "رَ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "صِرَٰطَ",
+     "letters": "طَ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "ٱلَّذِينَ",
+     "letters": "ذِي"
+    },
+    {
+     "id": "izhar_halqi",
+     "name": "الإظهار الحلقي",
+     "word": "أَنۡعَمۡتَ",
+     "letters": "نۡع"
+    },
+    {
+     "id": "izhar_shafawi",
+     "name": "الإظهار الشفوي",
+     "word": "أَنۡعَمۡتَ",
+     "letters": "مۡت"
+    },
+    {
+     "id": "madd_lin",
+     "name": "مد اللين",
+     "word": "عَلَيۡهِمۡ",
+     "letters": "لَي"
+    },
+    {
+     "id": "izhar_shafawi",
+     "name": "الإظهار الشفوي",
+     "word": "عَلَيۡهِمۡ غَيۡرِ",
+     "letters": "مۡ غ"
+    },
+    {
+     "id": "madd_lin",
+     "name": "مد اللين",
+     "word": "غَيۡرِ",
+     "letters": "غَي"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "غَيۡرِ",
+     "letters": "غَ"
+    },
+    {
+     "id": "ra",
+     "name": "تفخيم الراء وترقيقها",
+     "word": "غَيۡرِ",
+     "letters": "رِ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "ٱلۡمَغۡضُوبِ",
+     "letters": "غۡ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "ٱلۡمَغۡضُوبِ",
+     "letters": "ضُو"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "ٱلۡمَغۡضُوبِ",
+     "letters": "ضُ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "ٱلۡمَغۡضُوبِ",
+     "letters": "ضُ"
+    },
+    {
+     "id": "madd_lin",
+     "name": "مد اللين",
+     "word": "عَلَيۡهِمۡ",
+     "letters": "لَي"
+    },
+    {
+     "id": "izhar_shafawi",
+     "name": "الإظهار الشفوي",
+     "word": "عَلَيۡهِمۡ وَلَا",
+     "letters": "مۡ و"
+    },
+    {
+     "id": "izhar_huruf",
+     "name": "بيان الحروف المتقاربة (الإظهار)",
+     "word": "عَلَيۡهِمۡ وَلَا",
+     "letters": "مۡ و"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "وَلَا",
+     "letters": "لَا"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "ٱلضَّآلِّينَ",
+     "letters": "ضَّآ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "ٱلضَّآلِّينَ",
+     "letters": "ضَّآ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "ٱلضَّآلِّينَ",
+     "letters": "ضَّآ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "ٱلضَّآلِّينَ",
+     "letters": "ضَّ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)",
+     "word": "ٱلضَّآلِّينَ",
+     "letters": "ض"
+    },
+    {
+     "id": "madd_lazim",
+     "name": "المد اللازم",
+     "word": "ٱلضَّآلِّينَ",
+     "letters": "آلِّ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي",
+     "word": "ٱلضَّآلِّينَ",
+     "letters": "لِّي"
+    }
+   ]
+  }
+ },
+ {
+  "q": "ما أحكام التجويد في 1:7",
+  "lang": "en",
+  "detect": {
+   "kind": "unknown",
+   "term": null
+  },
+  "answer": {
+   "kind": "ayah",
+   "surah": 1,
+   "ayah": 7,
+   "rules": [
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "صِرَٰطَ",
+     "letters": "صِ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "صِرَٰطَ",
+     "letters": "صِ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "صِرَٰطَ",
+     "letters": "رَٰ"
+    },
+    {
+     "id": "ra",
+     "name": "Heavy and light ra",
+     "word": "صِرَٰطَ",
+     "letters": "رَ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "صِرَٰطَ",
+     "letters": "طَ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "ٱلَّذِينَ",
+     "letters": "ذِي"
+    },
+    {
+     "id": "izhar_halqi",
+     "name": "Throat izhar",
+     "word": "أَنۡعَمۡتَ",
+     "letters": "نۡع"
+    },
+    {
+     "id": "izhar_shafawi",
+     "name": "Labial izhar",
+     "word": "أَنۡعَمۡتَ",
+     "letters": "مۡت"
+    },
+    {
+     "id": "madd_lin",
+     "name": "Leen madd",
+     "word": "عَلَيۡهِمۡ",
+     "letters": "لَي"
+    },
+    {
+     "id": "izhar_shafawi",
+     "name": "Labial izhar",
+     "word": "عَلَيۡهِمۡ غَيۡرِ",
+     "letters": "مۡ غ"
+    },
+    {
+     "id": "madd_lin",
+     "name": "Leen madd",
+     "word": "غَيۡرِ",
+     "letters": "غَي"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "غَيۡرِ",
+     "letters": "غَ"
+    },
+    {
+     "id": "ra",
+     "name": "Heavy and light ra",
+     "word": "غَيۡرِ",
+     "letters": "رِ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "ٱلۡمَغۡضُوبِ",
+     "letters": "غۡ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "ٱلۡمَغۡضُوبِ",
+     "letters": "ضُو"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "ٱلۡمَغۡضُوبِ",
+     "letters": "ضُ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "ٱلۡمَغۡضُوبِ",
+     "letters": "ضُ"
+    },
+    {
+     "id": "madd_lin",
+     "name": "Leen madd",
+     "word": "عَلَيۡهِمۡ",
+     "letters": "لَي"
+    },
+    {
+     "id": "izhar_shafawi",
+     "name": "Labial izhar",
+     "word": "عَلَيۡهِمۡ وَلَا",
+     "letters": "مۡ و"
+    },
+    {
+     "id": "izhar_huruf",
+     "name": "Keeping close letters distinct",
+     "word": "عَلَيۡهِمۡ وَلَا",
+     "letters": "مۡ و"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "وَلَا",
+     "letters": "لَا"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "ٱلضَّآلِّينَ",
+     "letters": "ضَّآ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "ٱلضَّآلِّينَ",
+     "letters": "ضَّآ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "ٱلضَّآلِّينَ",
+     "letters": "ضَّآ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "ٱلضَّآلِّينَ",
+     "letters": "ضَّ"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters",
+     "word": "ٱلضَّآلِّينَ",
+     "letters": "ض"
+    },
+    {
+     "id": "madd_lazim",
+     "name": "Necessary madd",
+     "word": "ٱلضَّآلِّينَ",
+     "letters": "آلِّ"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd",
+     "word": "ٱلضَّآلِّينَ",
+     "letters": "لِّي"
+    }
+   ]
+  }
+ },
+ {
+  "q": "حكم «سماوات»",
+  "lang": "ar",
+  "detect": {
+   "kind": "word",
+   "word": "سماوات"
+  },
+  "answer": {
+   "kind": "word",
+   "word": "سماوات",
+   "occurrences": [
+    {
+     "surah": 2,
+     "ayah": 29,
+     "word": "سَمَٰوَٰتࣲۚ",
+     "rules": [
+      {
+       "id": "madd_tabii",
+       "name": "المد الطبيعي",
+       "letters": "مَٰ"
+      },
+      {
+       "id": "idgham_ghunna",
+       "name": "الإدغام بغنة",
+       "letters": "تࣲۚ و"
+      }
+     ]
+    },
+    {
+     "surah": 41,
+     "ayah": 12,
+     "word": "سَمَٰوَاتࣲ",
+     "rules": [
+      {
+       "id": "madd_tabii",
+       "name": "المد الطبيعي",
+       "letters": "مَٰ"
+      },
+      {
+       "id": "ikhfa",
+       "name": "الإخفاء الحقيقي",
+       "letters": "تࣲ ف"
+      }
+     ]
+    },
+    {
+     "surah": 65,
+     "ayah": 12,
+     "word": "سَمَٰوَٰتࣲ",
+     "rules": [
+      {
+       "id": "madd_tabii",
+       "name": "المد الطبيعي",
+       "letters": "مَٰ"
+      },
+      {
+       "id": "idgham_ghunna",
+       "name": "الإدغام بغنة",
+       "letters": "تࣲ و"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "q": "حكم «سماوات»",
+  "lang": "en",
+  "detect": {
+   "kind": "word",
+   "word": "سماوات"
+  },
+  "answer": {
+   "kind": "word",
+   "word": "سماوات",
+   "occurrences": [
+    {
+     "surah": 2,
+     "ayah": 29,
+     "word": "سَمَٰوَٰتࣲۚ",
+     "rules": [
+      {
+       "id": "madd_tabii",
+       "name": "Natural madd",
+       "letters": "مَٰ"
+      },
+      {
+       "id": "idgham_ghunna",
+       "name": "Idgham with ghunnah",
+       "letters": "تࣲۚ و"
+      }
+     ]
+    },
+    {
+     "surah": 41,
+     "ayah": 12,
+     "word": "سَمَٰوَاتࣲ",
+     "rules": [
+      {
+       "id": "madd_tabii",
+       "name": "Natural madd",
+       "letters": "مَٰ"
+      },
+      {
+       "id": "ikhfa",
+       "name": "Ikhfa",
+       "letters": "تࣲ ف"
+      }
+     ]
+    },
+    {
+     "surah": 65,
+     "ayah": 12,
+     "word": "سَمَٰوَٰتࣲ",
+     "rules": [
+      {
+       "id": "madd_tabii",
+       "name": "Natural madd",
+       "letters": "مَٰ"
+      },
+      {
+       "id": "idgham_ghunna",
+       "name": "Idgham with ghunnah",
+       "letters": "تࣲ و"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "q": "مد يدك",
+  "lang": "ar",
+  "detect": {
+   "kind": "none"
+  },
+  "answer": {
+   "kind": "none"
+  }
+ },
+ {
+  "q": "مد يدك",
+  "lang": "en",
+  "detect": {
+   "kind": "none"
+  },
+  "answer": {
+   "kind": "none"
+  }
+ },
+ {
+  "q": "what is iqlab",
+  "lang": "ar",
+  "detect": {
+   "kind": "rules",
+   "rules": [
+    "iqlab"
+   ]
+  },
+  "answer": {
+   "kind": "rules",
+   "rules": [
+    {
+     "id": "iqlab",
+     "name": "الإقلاب",
+     "definition": "قلب النون الساكنة أو التنوين ميمًا مخفاة بغنة مقدارها حركتان عند الباء.",
+     "letters": "ب",
+     "length": 2,
+     "examples": [
+      {
+       "surah": 2,
+       "ayah": 10,
+       "word": "أَلِيمُۢ بِمَا"
+      },
+      {
+       "surah": 2,
+       "ayah": 18,
+       "word": "صُمُّۢ بُكۡمٌ"
+      },
+      {
+       "surah": 2,
+       "ayah": 19,
+       "word": "مُحِيطُۢ بِٱلۡكَٰفِرِينَ"
+      }
+     ],
+     "definitionLanguage": "ar"
+    }
+   ]
+  }
+ },
+ {
+  "q": "what is iqlab",
+  "lang": "en",
+  "detect": {
+   "kind": "rules",
+   "rules": [
+    "iqlab"
+   ]
+  },
+  "answer": {
+   "kind": "rules",
+   "rules": [
+    {
+     "id": "iqlab",
+     "name": "Iqlab",
+     "definition": "Sakin noon or tanween becomes a hidden meem with a ghunnah of two counts before ba.",
+     "letters": "ب",
+     "length": 2,
+     "examples": [
+      {
+       "surah": 2,
+       "ayah": 10,
+       "word": "أَلِيمُۢ بِمَا"
+      },
+      {
+       "surah": 2,
+       "ayah": 18,
+       "word": "صُمُّۢ بُكۡمٌ"
+      },
+      {
+       "surah": 2,
+       "ayah": 19,
+       "word": "مُحِيطُۢ بِٱلۡكَٰفِرِينَ"
+      }
+     ],
+     "definitionLanguage": "en"
+    }
+   ]
+  }
+ },
+ {
+  "q": "reverse iqlab",
+  "lang": "ar",
+  "detect": {
+   "kind": "unknown",
+   "term": "reverse iqlab"
+  },
+  "answer": {
+   "kind": "unknown",
+   "term": "reverse iqlab",
+   "known": [
+    {
+     "id": "izhar_mutlaq",
+     "name": "الإظهار المطلق"
+    },
+    {
+     "id": "izhar_halqi",
+     "name": "الإظهار الحلقي"
+    },
+    {
+     "id": "idgham_ghunna",
+     "name": "الإدغام بغنة"
+    },
+    {
+     "id": "idgham_bila",
+     "name": "الإدغام بغير غنة"
+    },
+    {
+     "id": "iqlab",
+     "name": "الإقلاب"
+    },
+    {
+     "id": "ikhfa",
+     "name": "الإخفاء الحقيقي"
+    },
+    {
+     "id": "idgham_shafawi",
+     "name": "الإدغام الشفوي"
+    },
+    {
+     "id": "ikhfa_shafawi",
+     "name": "الإخفاء الشفوي"
+    },
+    {
+     "id": "izhar_shafawi",
+     "name": "الإظهار الشفوي"
+    },
+    {
+     "id": "ghunna_mushaddad",
+     "name": "النون والميم المشددتان"
+    },
+    {
+     "id": "qalqala",
+     "name": "القلقلة"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "المد الطبيعي"
+    },
+    {
+     "id": "madd_muttasil",
+     "name": "المد الواجب المتصل"
+    },
+    {
+     "id": "madd_munfasil",
+     "name": "المد الجائز المنفصل"
+    },
+    {
+     "id": "madd_lazim",
+     "name": "المد اللازم"
+    },
+    {
+     "id": "madd_arid",
+     "name": "المد العارض للسكون"
+    },
+    {
+     "id": "madd_lin",
+     "name": "مد اللين"
+    },
+    {
+     "id": "madd_badal",
+     "name": "مد البدل"
+    },
+    {
+     "id": "madd_iwad",
+     "name": "مد العوض"
+    },
+    {
+     "id": "madd_sila",
+     "name": "مد الصلة"
+    },
+    {
+     "id": "ra",
+     "name": "تفخيم الراء وترقيقها"
+    },
+    {
+     "id": "tafkhim",
+     "name": "التفخيم (حروف الاستعلاء)"
+    },
+    {
+     "id": "idgham_huruf",
+     "name": "إدغام الحروف (المتماثلان والمتجانسان والمتقاربان)"
+    },
+    {
+     "id": "alifat",
+     "name": "الألفات السبع"
+    },
+    {
+     "id": "sakt",
+     "name": "السكت"
+    },
+    {
+     "id": "imala",
+     "name": "الإمالة"
+    },
+    {
+     "id": "ishmam",
+     "name": "الإشمام والروم في «تأمنا»"
+    },
+    {
+     "id": "tashil",
+     "name": "التسهيل"
+    },
+    {
+     "id": "lam_shamsiyya",
+     "name": "اللام الشمسية"
+    },
+    {
+     "id": "lam_qamariyya",
+     "name": "اللام القمرية"
+    },
+    {
+     "id": "lam_jalala",
+     "name": "لام لفظ الجلالة"
+    },
+    {
+     "id": "izhar_huruf",
+     "name": "بيان الحروف المتقاربة (الإظهار)"
+    }
+   ]
+  }
+ },
+ {
+  "q": "reverse iqlab",
+  "lang": "en",
+  "detect": {
+   "kind": "unknown",
+   "term": "reverse iqlab"
+  },
+  "answer": {
+   "kind": "unknown",
+   "term": "reverse iqlab",
+   "known": [
+    {
+     "id": "izhar_mutlaq",
+     "name": "Absolute izhar"
+    },
+    {
+     "id": "izhar_halqi",
+     "name": "Throat izhar"
+    },
+    {
+     "id": "idgham_ghunna",
+     "name": "Idgham with ghunnah"
+    },
+    {
+     "id": "idgham_bila",
+     "name": "Idgham without ghunnah"
+    },
+    {
+     "id": "iqlab",
+     "name": "Iqlab"
+    },
+    {
+     "id": "ikhfa",
+     "name": "Ikhfa"
+    },
+    {
+     "id": "idgham_shafawi",
+     "name": "Labial idgham"
+    },
+    {
+     "id": "ikhfa_shafawi",
+     "name": "Labial ikhfa"
+    },
+    {
+     "id": "izhar_shafawi",
+     "name": "Labial izhar"
+    },
+    {
+     "id": "ghunna_mushaddad",
+     "name": "Doubled noon and meem"
+    },
+    {
+     "id": "qalqala",
+     "name": "Qalqalah"
+    },
+    {
+     "id": "madd_tabii",
+     "name": "Natural madd"
+    },
+    {
+     "id": "madd_muttasil",
+     "name": "Connected madd"
+    },
+    {
+     "id": "madd_munfasil",
+     "name": "Separated madd"
+    },
+    {
+     "id": "madd_lazim",
+     "name": "Necessary madd"
+    },
+    {
+     "id": "madd_arid",
+     "name": "Madd before a pausal sukoon"
+    },
+    {
+     "id": "madd_lin",
+     "name": "Leen madd"
+    },
+    {
+     "id": "madd_badal",
+     "name": "Badal madd"
+    },
+    {
+     "id": "madd_iwad",
+     "name": "Iwad madd"
+    },
+    {
+     "id": "madd_sila",
+     "name": "Sila madd"
+    },
+    {
+     "id": "ra",
+     "name": "Heavy and light ra"
+    },
+    {
+     "id": "tafkhim",
+     "name": "Heavy letters"
+    },
+    {
+     "id": "idgham_huruf",
+     "name": "Merging of letters"
+    },
+    {
+     "id": "alifat",
+     "name": "The seven alifs"
+    },
+    {
+     "id": "sakt",
+     "name": "Sakt"
+    },
+    {
+     "id": "imala",
+     "name": "Imalah"
+    },
+    {
+     "id": "ishmam",
+     "name": "Ishmam in taʾmannā"
+    },
+    {
+     "id": "tashil",
+     "name": "Tashil"
+    },
+    {
+     "id": "lam_shamsiyya",
+     "name": "Sun lam"
+    },
+    {
+     "id": "lam_qamariyya",
+     "name": "Moon lam"
+    },
+    {
+     "id": "lam_jalala",
+     "name": "Lam of the name Allah"
+    },
+    {
+     "id": "izhar_huruf",
+     "name": "Keeping close letters distinct"
+    }
+   ]
+  }
+ },
+ {
+  "q": "ghunnah",
+  "lang": "ar",
+  "detect": {
+   "kind": "family",
+   "family": "ghunna",
+   "rules": [
+    "ghunna_mushaddad",
+    "idgham_ghunna",
+    "ikhfa",
+    "iqlab",
+    "idgham_shafawi",
+    "ikhfa_shafawi"
+   ]
+  },
+  "answer": {
+   "kind": "family",
+   "family": "ghunna",
+   "rules": [
+    {
+     "id": "ghunna_mushaddad",
+     "name": "النون والميم المشددتان"
+    },
+    {
+     "id": "idgham_ghunna",
+     "name": "الإدغام بغنة"
+    },
+    {
+     "id": "ikhfa",
+     "name": "الإخفاء الحقيقي"
+    },
+    {
+     "id": "iqlab",
+     "name": "الإقلاب"
+    },
+    {
+     "id": "idgham_shafawi",
+     "name": "الإدغام الشفوي"
+    },
+    {
+     "id": "ikhfa_shafawi",
+     "name": "الإخفاء الشفوي"
+    }
+   ]
+  }
+ },
+ {
+  "q": "ghunnah",
+  "lang": "en",
+  "detect": {
+   "kind": "family",
+   "family": "ghunna",
+   "rules": [
+    "ghunna_mushaddad",
+    "idgham_ghunna",
+    "ikhfa",
+    "iqlab",
+    "idgham_shafawi",
+    "ikhfa_shafawi"
+   ]
+  },
+  "answer": {
+   "kind": "family",
+   "family": "ghunna",
+   "rules": [
+    {
+     "id": "ghunna_mushaddad",
+     "name": "Doubled noon and meem"
+    },
+    {
+     "id": "idgham_ghunna",
+     "name": "Idgham with ghunnah"
+    },
+    {
+     "id": "ikhfa",
+     "name": "Ikhfa"
+    },
+    {
+     "id": "iqlab",
+     "name": "Iqlab"
+    },
+    {
+     "id": "idgham_shafawi",
+     "name": "Labial idgham"
+    },
+    {
+     "id": "ikhfa_shafawi",
+     "name": "Labial ikhfa"
+    }
+   ]
+  }
+ },
+ {
+  "q": "ما حكم الصيام في رمضان",
+  "lang": "ar",
+  "detect": {
+   "kind": "none"
+  },
+  "answer": {
+   "kind": "none"
+  }
+ },
+ {
+  "q": "ما حكم الصيام في رمضان",
+  "lang": "en",
+  "detect": {
+   "kind": "none"
+  },
+  "answer": {
+   "kind": "none"
+  }
+ },
+ {
+  "q": "حكم النون في من بعد",
+  "lang": "ar",
+  "detect": {
+   "kind": "none"
+  },
+  "answer": {
+   "kind": "word",
+   "word": "من بعد",
+   "occurrences": [
+    {
+     "surah": 2,
+     "ayah": 27,
+     "word": "مِنۢ بَعۡدِ",
+     "rules": [
+      {
+       "id": "iqlab",
+       "name": "الإقلاب",
+       "letters": "نۢ ب"
+      }
+     ]
+    },
+    {
+     "surah": 2,
+     "ayah": 52,
+     "word": "مِّنۢ بَعۡدِ",
+     "rules": [
+      {
+       "id": "idgham_shafawi",
+       "name": "الإدغام الشفوي",
+       "letters": "م م"
+      },
+      {
+       "id": "idgham_huruf",
+       "name": "إدغام الحروف (المتماثلان والمتجانسان والمتقاربان)",
+       "letters": "م م"
+      },
+      {
+       "id": "ghunna_mushaddad",
+       "name": "النون والميم المشددتان",
+       "letters": "مِّ"
+      },
+      {
+       "id": "iqlab",
+       "name": "الإقلاب",
+       "letters": "نۢ ب"
+      }
+     ]
+    },
+    {
+     "surah": 2,
+     "ayah": 56,
+     "word": "مِّنۢ بَعۡدِ",
+     "rules": [
+      {
+       "id": "idgham_shafawi",
+       "name": "الإدغام الشفوي",
+       "letters": "م م"
+      },
+      {
+       "id": "idgham_huruf",
+       "name": "إدغام الحروف (المتماثلان والمتجانسان والمتقاربان)",
+       "letters": "م م"
+      },
+      {
+       "id": "ghunna_mushaddad",
+       "name": "النون والميم المشددتان",
+       "letters": "مِّ"
+      },
+      {
+       "id": "iqlab",
+       "name": "الإقلاب",
+       "letters": "نۢ ب"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "q": "حكم النون في من بعد",
+  "lang": "en",
+  "detect": {
+   "kind": "none"
+  },
+  "answer": {
+   "kind": "word",
+   "word": "من بعد",
+   "occurrences": [
+    {
+     "surah": 2,
+     "ayah": 27,
+     "word": "مِنۢ بَعۡدِ",
+     "rules": [
+      {
+       "id": "iqlab",
+       "name": "Iqlab",
+       "letters": "نۢ ب"
+      }
+     ]
+    },
+    {
+     "surah": 2,
+     "ayah": 52,
+     "word": "مِّنۢ بَعۡدِ",
+     "rules": [
+      {
+       "id": "idgham_shafawi",
+       "name": "Labial idgham",
+       "letters": "م م"
+      },
+      {
+       "id": "idgham_huruf",
+       "name": "Merging of letters",
+       "letters": "م م"
+      },
+      {
+       "id": "ghunna_mushaddad",
+       "name": "Doubled noon and meem",
+       "letters": "مِّ"
+      },
+      {
+       "id": "iqlab",
+       "name": "Iqlab",
+       "letters": "نۢ ب"
+      }
+     ]
+    },
+    {
+     "surah": 2,
+     "ayah": 56,
+     "word": "مِّنۢ بَعۡدِ",
+     "rules": [
+      {
+       "id": "idgham_shafawi",
+       "name": "Labial idgham",
+       "letters": "م م"
+      },
+      {
+       "id": "idgham_huruf",
+       "name": "Merging of letters",
+       "letters": "م م"
+      },
+      {
+       "id": "ghunna_mushaddad",
+       "name": "Doubled noon and meem",
+       "letters": "مِّ"
+      },
+      {
+       "id": "iqlab",
+       "name": "Iqlab",
+       "letters": "نۢ ب"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "q": "القلقلة",
+  "lang": "ar",
+  "detect": {
+   "kind": "rules",
+   "rules": [
+    "qalqala"
+   ]
+  },
+  "answer": {
+   "kind": "rules",
+   "rules": [
+    {
+     "id": "qalqala",
+     "name": "القلقلة",
+     "definition": "اضطراب الصوت عند النطق بأحد حروف «قطب جد» (ق ط ب ج د) ساكنًا؛ صغرى في وسط الكلمة، وأقوى عند الوقف في آخرها.",
+     "letters": "ق ط ب ج د",
+     "length": null,
+     "examples": [
+      {
+       "surah": 2,
+       "ayah": 3,
+       "word": "رَزَقۡنَٰهُمۡ"
+      },
+      {
+       "surah": 2,
+       "ayah": 4,
+       "word": "قَبۡلِكَ"
+      },
+      {
+       "surah": 2,
+       "ayah": 7,
+       "word": "أَبۡصَٰرِهِمۡ"
+      }
+     ],
+     "definitionLanguage": "ar"
+    }
+   ]
+  }
+ },
+ {
+  "q": "القلقلة",
+  "lang": "en",
+  "detect": {
+   "kind": "rules",
+   "rules": [
+    "qalqala"
+   ]
+  },
+  "answer": {
+   "kind": "rules",
+   "rules": [
+    {
+     "id": "qalqala",
+     "name": "Qalqalah",
+     "definition": "A slight echo when one of ق ط ب ج د is sakin; minor inside a word, stronger when stopping at its end.",
+     "letters": "ق ط ب ج د",
+     "length": null,
+     "examples": [
+      {
+       "surah": 2,
+       "ayah": 3,
+       "word": "رَزَقۡنَٰهُمۡ"
+      },
+      {
+       "surah": 2,
+       "ayah": 4,
+       "word": "قَبۡلِكَ"
+      },
+      {
+       "surah": 2,
+       "ayah": 7,
+       "word": "أَبۡصَٰرِهِمۡ"
+      }
+     ],
+     "definitionLanguage": "en"
+    }
+   ]
+  }
+ },
+ {
+  "q": "كرر كل آية 3 مرات",
+  "lang": "ar",
+  "detect": {
+   "kind": "none"
+  },
+  "answer": {
+   "kind": "none"
+  }
+ },
+ {
+  "q": "كرر كل آية 3 مرات",
+  "lang": "en",
+  "detect": {
+   "kind": "none"
+  },
+  "answer": {
+   "kind": "none"
+  }
+ },
+ {
+  "q": "idgham",
+  "lang": "ar",
+  "detect": {
+   "kind": "family",
+   "family": "idgham",
+   "rules": [
+    "idgham_ghunna",
+    "idgham_bila",
+    "idgham_shafawi",
+    "idgham_huruf"
+   ]
+  },
+  "answer": {
+   "kind": "family",
+   "family": "idgham",
+   "rules": [
+    {
+     "id": "idgham_ghunna",
+     "name": "الإدغام بغنة"
+    },
+    {
+     "id": "idgham_bila",
+     "name": "الإدغام بغير غنة"
+    },
+    {
+     "id": "idgham_shafawi",
+     "name": "الإدغام الشفوي"
+    },
+    {
+     "id": "idgham_huruf",
+     "name": "إدغام الحروف (المتماثلان والمتجانسان والمتقاربان)"
+    }
+   ]
+  }
+ },
+ {
+  "q": "idgham",
+  "lang": "en",
+  "detect": {
+   "kind": "family",
+   "family": "idgham",
+   "rules": [
+    "idgham_ghunna",
+    "idgham_bila",
+    "idgham_shafawi",
+    "idgham_huruf"
+   ]
+  },
+  "answer": {
+   "kind": "family",
+   "family": "idgham",
+   "rules": [
+    {
+     "id": "idgham_ghunna",
+     "name": "Idgham with ghunnah"
+    },
+    {
+     "id": "idgham_bila",
+     "name": "Idgham without ghunnah"
+    },
+    {
+     "id": "idgham_shafawi",
+     "name": "Labial idgham"
+    },
+    {
+     "id": "idgham_huruf",
+     "name": "Merging of letters"
+    }
+   ]
+  }
+ },
+ {
+  "q": "ما هو المد الصاعد",
+  "lang": "ar",
+  "detect": {
+   "kind": "none"
+  },
+  "answer": {
+   "kind": "none"
+  }
+ },
+ {
+  "q": "ما هو المد الصاعد",
+  "lang": "en",
+  "detect": {
+   "kind": "none"
+  },
+  "answer": {
+   "kind": "none"
+  }
+ },
+ {
+  "q": "احكام الميم الساكنة",
+  "lang": "ar",
+  "detect": {
+   "kind": "family",
+   "family": "meem",
+   "rules": [
+    "idgham_shafawi",
+    "ikhfa_shafawi",
+    "izhar_shafawi"
+   ]
+  },
+  "answer": {
+   "kind": "family",
+   "family": "meem",
+   "rules": [
+    {
+     "id": "idgham_shafawi",
+     "name": "الإدغام الشفوي"
+    },
+    {
+     "id": "ikhfa_shafawi",
+     "name": "الإخفاء الشفوي"
+    },
+    {
+     "id": "izhar_shafawi",
+     "name": "الإظهار الشفوي"
+    }
+   ]
+  }
+ },
+ {
+  "q": "احكام الميم الساكنة",
+  "lang": "en",
+  "detect": {
+   "kind": "family",
+   "family": "meem",
+   "rules": [
+    "idgham_shafawi",
+    "ikhfa_shafawi",
+    "izhar_shafawi"
+   ]
+  },
+  "answer": {
+   "kind": "family",
+   "family": "meem",
+   "rules": [
+    {
+     "id": "idgham_shafawi",
+     "name": "Labial idgham"
+    },
+    {
+     "id": "ikhfa_shafawi",
+     "name": "Labial ikhfa"
+    },
+    {
+     "id": "izhar_shafawi",
+     "name": "Labial izhar"
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,1788 @@
+{
+  "hijriMonths": {
+    "1": {
+      "en": "Muharram",
+      "fr": "Mouharram",
+      "tr": "Muharrem",
+      "id": "Muharam",
+      "ur": "محرم",
+      "bn": "মুহাররম"
+    },
+    "2": {
+      "en": "Safar",
+      "fr": "Safar",
+      "tr": "Safer",
+      "id": "Safar",
+      "ur": "صفر",
+      "bn": "সফর"
+    },
+    "3": {
+      "en": "Rabi' al-Awwal",
+      "fr": "Rabî' al-Awwal",
+      "tr": "Rebiülevvel",
+      "id": "Rabiulawal",
+      "ur": "ربیع الاول",
+      "bn": "রবিউল আউয়াল"
+    },
+    "4": {
+      "en": "Rabi' al-Thani",
+      "fr": "Rabî' ath-Thânî",
+      "tr": "Rebiülahir",
+      "id": "Rabiulakhir",
+      "ur": "ربیع الثانی",
+      "bn": "রবিউস সানি"
+    },
+    "5": {
+      "en": "Jumada al-Ula",
+      "fr": "Joumada al-Oula",
+      "tr": "Cemaziyelevvel",
+      "id": "Jumadilawal",
+      "ur": "جمادی الاولیٰ",
+      "bn": "জমাদিউল আউয়াল"
+    },
+    "6": {
+      "en": "Jumada al-Akhirah",
+      "fr": "Joumada ath-Thania",
+      "tr": "Cemaziyelahir",
+      "id": "Jumadilakhir",
+      "ur": "جمادی الثانیہ",
+      "bn": "জমাদিউস সানি"
+    },
+    "7": {
+      "en": "Rajab",
+      "fr": "Rajab",
+      "tr": "Recep",
+      "id": "Rajab",
+      "ur": "رجب",
+      "bn": "রজব"
+    },
+    "8": {
+      "en": "Sha'ban",
+      "fr": "Chaabane",
+      "tr": "Şaban",
+      "id": "Sya'ban",
+      "ur": "شعبان",
+      "bn": "শাবান"
+    },
+    "9": {
+      "en": "Ramadan",
+      "fr": "Ramadan",
+      "tr": "Ramazan",
+      "id": "Ramadan",
+      "ur": "رمضان",
+      "bn": "রমজান"
+    },
+    "10": {
+      "en": "Shawwal",
+      "fr": "Chawwal",
+      "tr": "Şevval",
+      "id": "Syawal",
+      "ur": "شوال",
+      "bn": "শাওয়াল"
+    },
+    "11": {
+      "en": "Dhul Qi'dah",
+      "fr": "Dhou al-Qi'da",
+      "tr": "Zilkade",
+      "id": "Dzulqa'dah",
+      "ur": "ذوالقعدہ",
+      "bn": "জিলকদ"
+    },
+    "12": {
+      "en": "Dhul Hijjah",
+      "fr": "Dhou al-Hijja",
+      "tr": "Zilhicce",
+      "id": "Dzulhijjah",
+      "ur": "ذوالحجہ",
+      "bn": "জিলহজ"
+    }
+  },
+  "lessonFields": {
+    "hadith": {
+      "en": "Hadith",
+      "fr": "Hadith",
+      "tr": "Hadis",
+      "id": "Hadis",
+      "ur": "حدیث",
+      "bn": "হাদিস"
+    },
+    "aqeedah": {
+      "en": "Islamic Creed",
+      "fr": "Croyance islamique",
+      "tr": "Akaid",
+      "id": "Akidah",
+      "ur": "عقیدہ",
+      "bn": "আকিদা"
+    },
+    "quran": {
+      "en": "Quran and Quranic Sciences",
+      "fr": "Coran et sciences coraniques",
+      "tr": "Kur'an ve Kur'an İlimleri",
+      "id": "Al-Qur'an dan Ilmu Al-Qur'an",
+      "ur": "قرآن اور علومِ قرآن",
+      "bn": "কুরআন ও কুরআনবিষয়ক বিদ্যা"
+    },
+    "arabic": {
+      "en": "Arabic",
+      "fr": "Arabe",
+      "tr": "Arapça",
+      "id": "Bahasa Arab",
+      "ur": "عربی زبان",
+      "bn": "আরবি ভাষা"
+    },
+    "fiqh": {
+      "en": "Fiqh and Its Principles",
+      "fr": "Fiqh et ses fondements",
+      "tr": "Fıkıh ve Fıkıh Usulü",
+      "id": "Fikih dan Ushul Fikih",
+      "ur": "فقہ اور اصولِ فقہ",
+      "bn": "ফিকহ ও উসুলুল ফিকহ"
+    },
+    "seerah": {
+      "en": "Seerah and Spiritual Reminders",
+      "fr": "Sîra et rappels spirituels",
+      "tr": "Siyer ve Kalbi Yumuşatan Öğütler",
+      "id": "Sirah dan Nasihat Rohani",
+      "ur": "سیرت اور نرمیِ دل کے مواعظ",
+      "bn": "সিরাত ও হৃদয় নরম করার উপদেশ"
+    },
+    "general": {
+      "en": "General Lectures",
+      "fr": "Conférences générales",
+      "tr": "Genel Sohbetler",
+      "id": "Kajian Umum",
+      "ur": "عمومی بیانات",
+      "bn": "সাধারণ আলোচনা"
+    }
+  },
+  "scholars": {
+    "صالح بن فوزان الفوزان": {
+      "en": "Salih ibn Fawzan al-Fawzan",
+      "fr": "Sâlih ibn Fawzân al-Fawzân",
+      "tr": "Sâlih bin Fevzân el-Fevzân",
+      "id": "Shalih bin Fauzan al-Fauzan",
+      "ur": "صالح بن فوزان الفوزان",
+      "bn": "সালিহ ইবন ফাওযান আল-ফাওযান"
+    },
+    "الفوزان": {
+      "en": "Al-Fawzan",
+      "fr": "Al-Fawzân",
+      "tr": "El-Fevzân",
+      "id": "Al-Fauzan",
+      "ur": "الفوزان",
+      "bn": "আল-ফাওযান"
+    },
+    "عبد العزيز بن باز": {
+      "en": "Abdul Aziz ibn Baz",
+      "fr": "Abdelaziz ibn Bâz",
+      "tr": "Abdülazîz bin Bâz",
+      "id": "Abdul Aziz bin Baz",
+      "ur": "عبد العزیز بن باز",
+      "bn": "আবদুল আজিজ ইবন বায"
+    },
+    "ابن باز": {
+      "en": "Ibn Baz",
+      "fr": "Ibn Bâz",
+      "tr": "İbn Bâz",
+      "id": "Ibnu Baz",
+      "ur": "ابن باز",
+      "bn": "ইবন বায"
+    },
+    "محمد بن صالح العثيمين": {
+      "en": "Muhammad ibn Salih al-Uthaymeen",
+      "fr": "Mouhammad ibn Sâlih al-'Outhaymîn",
+      "tr": "Muhammed bin Sâlih el-Useymîn",
+      "id": "Muhammad bin Shalih al-Utsaimin",
+      "ur": "محمد بن صالح العثیمین",
+      "bn": "মুহাম্মদ ইবন সালিহ আল-উসাইমিন"
+    },
+    "ابن عثيمين": {
+      "en": "Ibn Uthaymeen",
+      "fr": "Ibn 'Outhaymîn",
+      "tr": "İbn Useymîn",
+      "id": "Ibnu Utsaimin",
+      "ur": "ابن عثیمین",
+      "bn": "ইবন উসাইমিন"
+    },
+    "صالح بن عبد العزيز آل الشيخ": {
+      "en": "Salih ibn Abdul Aziz Aal ash-Shaykh",
+      "fr": "Sâlih ibn Abdelaziz Âl ach-Chaykh",
+      "tr": "Sâlih bin Abdülazîz Âl eş-Şeyh",
+      "id": "Shalih bin Abdul Aziz Alu asy-Syaikh",
+      "ur": "صالح بن عبد العزیز آل الشیخ",
+      "bn": "সালিহ ইবন আবদুল আজিজ আলে আশ-শাইখ"
+    },
+    "صالح آل الشيخ": {
+      "en": "Salih Aal ash-Shaykh",
+      "fr": "Sâlih Âl ach-Chaykh",
+      "tr": "Sâlih Âl eş-Şeyh",
+      "id": "Shalih Alu asy-Syaikh",
+      "ur": "صالح آل الشیخ",
+      "bn": "সালিহ আলে আশ-শাইখ"
+    },
+    "عبد الرحمن بن ناصر البراك": {
+      "en": "Abdur Rahman ibn Nasir al-Barrak",
+      "fr": "Abderrahmane ibn Nâsir al-Barrâk",
+      "tr": "Abdurrahman bin Nâsır el-Berrâk",
+      "id": "Abdurrahman bin Nashir al-Barrak",
+      "ur": "عبد الرحمٰن بن ناصر البراک",
+      "bn": "আবদুর রহমান ইবন নাসির আল-বাররাক"
+    },
+    "البراك": {
+      "en": "Al-Barrak",
+      "fr": "Al-Barrâk",
+      "tr": "El-Berrâk",
+      "id": "Al-Barrak",
+      "ur": "البراک",
+      "bn": "আল-বাররাক"
+    },
+    "عبد العزيز بن عبد الله الراجحي": {
+      "en": "Abdul Aziz ibn Abdullah ar-Rajihi",
+      "fr": "Abdelaziz ibn Abdallah ar-Râjihî",
+      "tr": "Abdülazîz bin Abdullah er-Râcihî",
+      "id": "Abdul Aziz bin Abdullah ar-Rajihi",
+      "ur": "عبد العزیز بن عبد اللہ الراجحی",
+      "bn": "আবদুল আজিজ ইবন আবদুল্লাহ আর-রাজিহি"
+    },
+    "الراجحي": {
+      "en": "Ar-Rajihi",
+      "fr": "Ar-Râjihî",
+      "tr": "Er-Râcihî",
+      "id": "Ar-Rajihi",
+      "ur": "الراجحی",
+      "bn": "আর-রাজিহি"
+    },
+    "عبد الكريم بن عبد الله الخضير": {
+      "en": "Abdul Karim ibn Abdullah al-Khudayr",
+      "fr": "Abdelkarim ibn Abdallah al-Khoudayr",
+      "tr": "Abdülkerîm bin Abdullah el-Hudayr",
+      "id": "Abdul Karim bin Abdullah al-Khudhair",
+      "ur": "عبد الکریم بن عبد اللہ الخضیر",
+      "bn": "আবদুল করিম ইবন আবদুল্লাহ আল-খুদাইর"
+    },
+    "الخضير": {
+      "en": "Al-Khudayr",
+      "fr": "Al-Khoudayr",
+      "tr": "El-Hudayr",
+      "id": "Al-Khudhair",
+      "ur": "الخضیر",
+      "bn": "আল-খুদাইর"
+    },
+    "صالح بن عبد الله العصيمي": {
+      "en": "Salih ibn Abdullah al-Usaymi",
+      "fr": "Sâlih ibn Abdallah al-'Ousaymî",
+      "tr": "Sâlih bin Abdullah el-Usaymî",
+      "id": "Shalih bin Abdullah al-Ushaimi",
+      "ur": "صالح بن عبد اللہ العصیمی",
+      "bn": "সালিহ ইবন আবদুল্লাহ আল-উসাইমি"
+    },
+    "العصيمي": {
+      "en": "Al-Usaymi",
+      "fr": "Al-'Ousaymî",
+      "tr": "El-Usaymî",
+      "id": "Al-Ushaimi",
+      "ur": "العصیمی",
+      "bn": "আল-উসাইমি"
+    },
+    "عبد الرزاق بن عبد المحسن البدر": {
+      "en": "Abdur Razzaq ibn Abdul Muhsin al-Badr",
+      "fr": "Abderrazzâq ibn Abdelmouhsin al-Badr",
+      "tr": "Abdürrezzâk bin Abdülmuhsin el-Bedr",
+      "id": "Abdurrazzaq bin Abdul Muhsin al-Badr",
+      "ur": "عبد الرزاق بن عبد المحسن البدر",
+      "bn": "আবদুর রাজ্জাক ইবন আবদুল মুহসিন আল-বদর"
+    },
+    "عبد الرزاق البدر": {
+      "en": "Abdur Razzaq al-Badr",
+      "fr": "Abderrazzâq al-Badr",
+      "tr": "Abdürrezzâk el-Bedr",
+      "id": "Abdurrazzaq al-Badr",
+      "ur": "عبد الرزاق البدر",
+      "bn": "আবদুর রাজ্জাক আল-বদর"
+    },
+    "عبد المحسن بن حمد العباد": {
+      "en": "Abdul Muhsin ibn Hamad al-Abbad",
+      "fr": "Abdelmouhsin ibn Hamad al-'Abbâd",
+      "tr": "Abdülmuhsin bin Hamed el-Abbâd",
+      "id": "Abdul Muhsin bin Hamad al-Abbad",
+      "ur": "عبد المحسن بن حمد العباد",
+      "bn": "আবদুল মুহসিন ইবন হামাদ আল-আব্বাদ"
+    },
+    "العباد": {
+      "en": "Al-Abbad",
+      "fr": "Al-'Abbâd",
+      "tr": "El-Abbâd",
+      "id": "Al-Abbad",
+      "ur": "العباد",
+      "bn": "আল-আব্বাদ"
+    },
+    "عبد الله بن محمد الغنيمان": {
+      "en": "Abdullah ibn Muhammad al-Ghunayman",
+      "fr": "Abdallah ibn Mouhammad al-Ghounaymân",
+      "tr": "Abdullah bin Muhammed el-Guneymân",
+      "id": "Abdullah bin Muhammad al-Ghunaiman",
+      "ur": "عبد اللہ بن محمد الغنیمان",
+      "bn": "আবদুল্লাহ ইবন মুহাম্মদ আল-গুনাইমান"
+    },
+    "الغنيمان": {
+      "en": "Al-Ghunayman",
+      "fr": "Al-Ghounaymân",
+      "tr": "El-Guneymân",
+      "id": "Al-Ghunaiman",
+      "ur": "الغنیمان",
+      "bn": "আল-গুনাইমান"
+    },
+    "يوسف بن محمد الغفيص": {
+      "en": "Yusuf ibn Muhammad al-Ghufays",
+      "fr": "Youssouf ibn Mouhammad al-Ghoufays",
+      "tr": "Yûsuf bin Muhammed el-Gufeys",
+      "id": "Yusuf bin Muhammad al-Ghufais",
+      "ur": "یوسف بن محمد الغفیص",
+      "bn": "ইউসুফ ইবন মুহাম্মদ আল-গুফাইস"
+    },
+    "الغفيص": {
+      "en": "Al-Ghufays",
+      "fr": "Al-Ghoufays",
+      "tr": "El-Gufeys",
+      "id": "Al-Ghufais",
+      "ur": "الغفیص",
+      "bn": "আল-গুফাইস"
+    },
+    "خالد بن علي المشيقح": {
+      "en": "Khalid ibn Ali al-Mushayqih",
+      "fr": "Khâlid ibn 'Alî al-Mouchayqih",
+      "tr": "Hâlid bin Ali el-Müşeykıh",
+      "id": "Khalid bin Ali al-Musyaiqih",
+      "ur": "خالد بن علی المشیقح",
+      "bn": "খালিদ ইবন আলি আল-মুশাইকিহ"
+    },
+    "المشيقح": {
+      "en": "Al-Mushayqih",
+      "fr": "Al-Mouchayqih",
+      "tr": "El-Müşeykıh",
+      "id": "Al-Musyaiqih",
+      "ur": "المشیقح",
+      "bn": "আল-মুশাইকিহ"
+    },
+    "عبد المحسن بن عبد الله الزامل": {
+      "en": "Abdul Muhsin ibn Abdullah az-Zamil",
+      "fr": "Abdelmouhsin ibn Abdallah az-Zâmil",
+      "tr": "Abdülmuhsin bin Abdullah ez-Zâmil",
+      "id": "Abdul Muhsin bin Abdullah az-Zamil",
+      "ur": "عبد المحسن بن عبد اللہ الزامل",
+      "bn": "আবদুল মুহসিন ইবন আবদুল্লাহ আজ-জামিল"
+    },
+    "الزامل": {
+      "en": "Az-Zamil",
+      "fr": "Az-Zâmil",
+      "tr": "Ez-Zâmil",
+      "id": "Az-Zamil",
+      "ur": "الزامل",
+      "bn": "আজ-জামিল"
+    },
+    "سليمان بن محمد الشويهي": {
+      "en": "Sulayman ibn Muhammad ash-Shuwayhi",
+      "fr": "Soulaymân ibn Mouhammad ach-Chouwayhî",
+      "tr": "Süleyman bin Muhammed eş-Şüveyhî",
+      "id": "Sulaiman bin Muhammad asy-Syuwaihi",
+      "ur": "سلیمان بن محمد الشویہی",
+      "bn": "সুলাইমান ইবন মুহাম্মদ আশ-শুওয়াইহি"
+    },
+    "الشويهي": {
+      "en": "Ash-Shuwayhi",
+      "fr": "Ach-Chouwayhî",
+      "tr": "Eş-Şüveyhî",
+      "id": "Asy-Syuwaihi",
+      "ur": "الشویہی",
+      "bn": "আশ-শুওয়াইহি"
+    },
+    "سعد بن تركي الخثلان": {
+      "en": "Sa'd ibn Turki al-Khathlan",
+      "fr": "Sa'd ibn Tourkî al-Khathlân",
+      "tr": "Sa'd bin Türkî el-Haslân",
+      "id": "Sa'd bin Turki al-Khatslan",
+      "ur": "سعد بن ترکی الخثلان",
+      "bn": "সাদ ইবন তুরকি আল-খাসলান"
+    },
+    "الخثلان": {
+      "en": "Al-Khathlan",
+      "fr": "Al-Khathlân",
+      "tr": "El-Haslân",
+      "id": "Al-Khatslan",
+      "ur": "الخثلان",
+      "bn": "আল-খাসলান"
+    },
+    "محمد بن محمد المختار الشنقيطي": {
+      "en": "Muhammad ibn Muhammad al-Mukhtar ash-Shinqiti",
+      "fr": "Mouhammad ibn Mouhammad al-Moukhtâr ach-Chinqîtî",
+      "tr": "Muhammed bin Muhammed el-Muhtâr eş-Şinkîtî",
+      "id": "Muhammad bin Muhammad al-Mukhtar asy-Syinqithi",
+      "ur": "محمد بن محمد المختار الشنقیطی",
+      "bn": "মুহাম্মদ ইবন মুহাম্মদ আল-মুখতার আশ-শানকিতি"
+    },
+    "الشنقيطي": {
+      "en": "Ash-Shinqiti",
+      "fr": "Ach-Chinqîtî",
+      "tr": "Eş-Şinkîtî",
+      "id": "Asy-Syinqithi",
+      "ur": "الشنقیطی",
+      "bn": "আশ-শানকিতি"
+    },
+    "إبراهيم الأنصاري": {
+      "en": "Ibrahim al-Ansari",
+      "fr": "Ibrâhîm al-Ansârî",
+      "tr": "İbrâhîm el-Ensârî",
+      "id": "Ibrahim al-Anshari",
+      "ur": "ابراہیم الانصاری",
+      "bn": "ইবরাহিম আল-আনসারি"
+    },
+    "الأنصاري": {
+      "en": "Al-Ansari",
+      "fr": "Al-Ansârî",
+      "tr": "El-Ensârî",
+      "id": "Al-Anshari",
+      "ur": "الانصاری",
+      "bn": "আল-আনসারি"
+    }
+  },
+  "hadithGrades": {
+    "صحيح لغيره": {
+      "en": "Sahih li-ghayrihi",
+      "fr": "Sahîh li-ghayrihi",
+      "tr": "Sahih li-gayrihî",
+      "id": "Sahih li ghairihi",
+      "ur": "صحیح لغیرہ",
+      "bn": "সহিহ লিগাইরিহি"
+    },
+    "صحيح": {
+      "en": "Sahih",
+      "fr": "Sahîh",
+      "tr": "Sahih",
+      "id": "Sahih",
+      "ur": "صحیح",
+      "bn": "সহিহ"
+    },
+    "صحيحان": {
+      "en": "Both Sahih",
+      "fr": "Tous deux sahîh",
+      "tr": "Her ikisi de sahih",
+      "id": "Keduanya sahih",
+      "ur": "دونوں صحیح",
+      "bn": "উভয়টি সহিহ"
+    },
+    "صحيحة": {
+      "en": "Sahih",
+      "fr": "Sahîh",
+      "tr": "Sahih",
+      "id": "Sahih",
+      "ur": "صحیح",
+      "bn": "সহিহ"
+    },
+    "حسن": {
+      "en": "Hasan",
+      "fr": "Hasan",
+      "tr": "Hasen",
+      "id": "Hasan",
+      "ur": "حسن",
+      "bn": "হাসান"
+    },
+    "حسن غريب": {
+      "en": "Hasan Gharib",
+      "fr": "Hasan gharîb",
+      "tr": "Hasen garîb",
+      "id": "Hasan garib",
+      "ur": "حسن غریب",
+      "bn": "হাসান গরিব"
+    },
+    "حسن لغيره": {
+      "en": "Hasan li-ghayrihi",
+      "fr": "Hasan li-ghayrihi",
+      "tr": "Hasen li-gayrihî",
+      "id": "Hasan li ghairihi",
+      "ur": "حسن لغیرہ",
+      "bn": "হাসান লিগাইরিহি"
+    },
+    "حسن صحيح": {
+      "en": "Hasan Sahih",
+      "fr": "Hasan sahîh",
+      "tr": "Hasen sahih",
+      "id": "Hasan sahih",
+      "ur": "حسن صحیح",
+      "bn": "হাসান সহিহ"
+    },
+    "صحيح بشواهده": {
+      "en": "Sahih through corroborating reports",
+      "fr": "Sahîh grâce à ses récits corroborants",
+      "tr": "Şâhid rivayetlerle sahih",
+      "id": "Sahih karena riwayat-riwayat penguatnya",
+      "ur": "شواہد کی بنا پر صحیح",
+      "bn": "সমর্থক বর্ণনাগুলোর ভিত্তিতে সহিহ"
+    },
+    "إسناده حسن": {
+      "en": "Hasan isnad",
+      "fr": "Isnâd hasan",
+      "tr": "İsnadı hasen",
+      "id": "Sanadnya hasan",
+      "ur": "اس کی سند حسن ہے",
+      "bn": "এর সনদ হাসান"
+    },
+    "إسناده صحيح": {
+      "en": "Sahih isnad",
+      "fr": "Isnâd sahîh",
+      "tr": "İsnadı sahih",
+      "id": "Sanadnya sahih",
+      "ur": "اس کی سند صحیح ہے",
+      "bn": "এর সনদ সহিহ"
+    },
+    "حديث أبي ذر ضعيف، وحديث معيقيب صحيح": {
+      "en": "Abu Dharr's hadith is da'if and Mu'ayqib's is sahih",
+      "fr": "Le hadith d'Abou Dharr est da'îf et celui de Mou'ayqib est sahîh",
+      "tr": "Ebû Zer'in hadisi zayıf, Muaykıb'ın hadisi sahihtir",
+      "id": "Hadis Abu Dzar daif dan hadis Mu'aiqib sahih",
+      "ur": "ابو ذر کی حدیث ضعیف ہے اور معیقیب کی حدیث صحیح ہے",
+      "bn": "আবু যরের হাদিস দুর্বল এবং মুআইকিবের হাদিস সহিহ"
+    },
+    "صحيح بكل رواياته": {
+      "en": "Sahih in all its versions",
+      "fr": "Sahîh dans toutes ses versions",
+      "tr": "Bütün rivayetleri sahih",
+      "id": "Sahih dalam semua riwayatnya",
+      "ur": "تمام روایات صحیح ہیں",
+      "bn": "এর সব বর্ণনা সহিহ"
+    },
+    "صحيح، دون الجملة الأخيرة (فإن الزانية...)": {
+      "en": "Sahih except for the final sentence (Fa-inna az-zaniyah…)",
+      "fr": "Sahîh, sauf la dernière phrase (Fa-inna az-zâniya…)",
+      "tr": "Son cümlesi (Fe-inne'z-zâniye…) hariç sahih",
+      "id": "Sahih kecuali kalimat terakhir (Fa-inna az-zaniyah…)",
+      "ur": "آخری جملے (فإن الزانية…) کے سوا صحیح",
+      "bn": "শেষ বাক্যটি (ফা-ইন্নায যানিয়াহ…) ছাড়া সহিহ"
+    }
+  },
+  "narrators": {
+    "العباس بن عبد المطلب": {
+      "en": "Al-Abbas ibn Abdul Muttalib",
+      "fr": "Al-'Abbâs ibn Abd al-Mouttalib",
+      "tr": "Abbâs bin Abdülmuttalib",
+      "id": "Al-Abbas bin Abdul Muththalib",
+      "ur": "عباس بن عبد المطلب",
+      "bn": "আব্বাস ইবন আবদুল মুত্তালিব"
+    },
+    "أبي موسى الأشعري": {
+      "en": "Abu Musa al-Ash'ari",
+      "fr": "Abou Moussa al-Ach'arî",
+      "tr": "Ebû Mûsâ el-Eş'arî",
+      "id": "Abu Musa al-Asy'ari",
+      "ur": "ابو موسیٰ الاشعری",
+      "bn": "আবু মুসা আল-আশআরি"
+    },
+    "أبي موسى": {
+      "en": "Abu Musa",
+      "fr": "Abou Moussa",
+      "tr": "Ebû Mûsâ",
+      "id": "Abu Musa",
+      "ur": "ابو موسیٰ",
+      "bn": "আবু মুসা"
+    },
+    "أبي أيوب الأنصاري": {
+      "en": "Abu Ayyub al-Ansari",
+      "fr": "Abou Ayyoub al-Ansârî",
+      "tr": "Ebû Eyyûb el-Ensârî",
+      "id": "Abu Ayyub al-Anshari",
+      "ur": "ابو ایوب الانصاری",
+      "bn": "আবু আইয়ুব আল-আনসারি"
+    },
+    "عبد الله بن عباس": {
+      "en": "Abdullah ibn Abbas",
+      "fr": "Abdallah ibn 'Abbâs",
+      "tr": "Abdullah bin Abbâs",
+      "id": "Abdullah bin Abbas",
+      "ur": "عبد اللہ بن عباس",
+      "bn": "আবদুল্লাহ ইবন আব্বাস"
+    },
+    "عبد الله بن مسعود": {
+      "en": "Abdullah ibn Mas'ud",
+      "fr": "Abdallah ibn Mas'oud",
+      "tr": "Abdullah bin Mes'ûd",
+      "id": "Abdullah bin Mas'ud",
+      "ur": "عبد اللہ بن مسعود",
+      "bn": "আবদুল্লাহ ইবন মাসউদ"
+    },
+    "ثابت بن الضحاك": {
+      "en": "Thabit ibn ad-Dahhak",
+      "fr": "Thâbit ibn ad-Dahhâk",
+      "tr": "Sâbit bin Dahhâk",
+      "id": "Tsabit bin adh-Dhahhak",
+      "ur": "ثابت بن الضحاک",
+      "bn": "সাবিত ইবন আদ-দাহহাক"
+    },
+    "أبي واقد الحارث بن عوف": {
+      "en": "Abu Waqid al-Harith ibn Awf",
+      "fr": "Abou Wâqid al-Hârith ibn 'Awf",
+      "tr": "Ebû Vâkıd el-Hâris bin Avf",
+      "id": "Abu Waqid al-Harits bin Auf",
+      "ur": "ابو واقد الحارث بن عوف",
+      "bn": "আবু ওয়াকিদ আল-হারিস ইবন আউফ"
+    },
+    "أبي هريرة": {
+      "en": "Abu Hurayrah",
+      "fr": "Abou Hourayra",
+      "tr": "Ebû Hüreyre",
+      "id": "Abu Hurairah",
+      "ur": "ابو ہریرہ",
+      "bn": "আবু হুরায়রা"
+    },
+    "عبد الله بن عمر": {
+      "en": "Abdullah ibn Umar",
+      "fr": "Abdallah ibn 'Omar",
+      "tr": "Abdullah bin Ömer",
+      "id": "Abdullah bin Umar",
+      "ur": "عبد اللہ بن عمر",
+      "bn": "আবদুল্লাহ ইবন উমর"
+    },
+    "عائشة أم المؤمنين": {
+      "en": "Aishah Umm al-Mu'minin",
+      "fr": "Aïcha Oumm al-Mou'minîn",
+      "tr": "Âişe Ümmü'l-Mü'minîn",
+      "id": "Aisyah Ummul Mukminin",
+      "ur": "عائشہ ام المؤمنین",
+      "bn": "আয়িশা উম্মুল মুমিনিন"
+    },
+    "أنس بن مالك": {
+      "en": "Anas ibn Malik",
+      "fr": "Anas ibn Mâlik",
+      "tr": "Enes bin Mâlik",
+      "id": "Anas bin Malik",
+      "ur": "انس بن مالک",
+      "bn": "আনাস ইবন মালিক"
+    },
+    "عبد الله بن عمرو بن العاص": {
+      "en": "Abdullah ibn Amr ibn al-As",
+      "fr": "Abdallah ibn 'Amr ibn al-'Âs",
+      "tr": "Abdullah bin Amr bin Âs",
+      "id": "Abdullah bin Amr bin al-Ash",
+      "ur": "عبد اللہ بن عمرو بن العاص",
+      "bn": "আবদুল্লাহ ইবন আমর ইবন আল-আস"
+    },
+    "أبي طريف عدي بن حاتم": {
+      "en": "Abu Tarif Adi ibn Hatim",
+      "fr": "Abou Tarîf 'Adî ibn Hâtim",
+      "tr": "Ebû Tarîf Adî bin Hâtim",
+      "id": "Abu Tharif Adi bin Hatim",
+      "ur": "ابو طریف عدی بن حاتم",
+      "bn": "আবু তারিফ আদি ইবন হাতিম"
+    },
+    "غير مذكور على استقلال في المصدر": {
+      "en": "Not separately named in the source",
+      "fr": "Nom non indiqué séparément dans la source",
+      "tr": "Kaynakta ayrıca adı belirtilmemiş",
+      "id": "Nama tidak disebutkan secara terpisah dalam sumber",
+      "ur": "ماخذ میں الگ سے نام مذکور نہیں",
+      "bn": "উৎসে আলাদাভাবে নাম উল্লেখ নেই"
+    },
+    "أبي سليمان مالك بن الحويرث": {
+      "en": "Abu Sulayman Malik ibn al-Huwayrith",
+      "fr": "Abou Soulaymân Mâlik ibn al-Houwayrith",
+      "tr": "Ebû Süleyman Mâlik bin Huveyris",
+      "id": "Abu Sulaiman Malik bin al-Huwairits",
+      "ur": "ابو سلیمان مالک بن الحویرث",
+      "bn": "আবু সুলাইমান মালিক ইবন আল-হুওয়াইরিস"
+    },
+    "ابن عمر": {
+      "en": "Ibn Umar",
+      "fr": "Ibn 'Omar",
+      "tr": "İbn Ömer",
+      "id": "Ibnu Umar",
+      "ur": "ابن عمر",
+      "bn": "ইবন উমর"
+    },
+    "عبد الله بن زيد بن عاصم المازني": {
+      "en": "Abdullah ibn Zayd ibn Asim al-Mazini",
+      "fr": "Abdallah ibn Zayd ibn 'Âsim al-Mâzinî",
+      "tr": "Abdullah bin Zeyd bin Âsım el-Mâzinî",
+      "id": "Abdullah bin Zaid bin Ashim al-Mazini",
+      "ur": "عبد اللہ بن زید بن عاصم المازنی",
+      "bn": "আবদুল্লাহ ইবন যায়দ ইবন আসিম আল-মাযিনি"
+    },
+    "عائشة وعبد الله بن عمر وأنس بن مالك": {
+      "en": "Aishah, Abdullah ibn Umar and Anas ibn Malik",
+      "fr": "Aïcha, Abdallah ibn 'Omar et Anas ibn Mâlik",
+      "tr": "Âişe, Abdullah bin Ömer ve Enes bin Mâlik",
+      "id": "Aisyah, Abdullah bin Umar dan Anas bin Malik",
+      "ur": "عائشہ، عبد اللہ بن عمر اور انس بن مالک",
+      "bn": "আয়িশা, আবদুল্লাহ ইবন উমর ও আনাস ইবন মালিক"
+    },
+    "عائشة": {
+      "en": "Aishah",
+      "fr": "Aïcha",
+      "tr": "Âişe",
+      "id": "Aisyah",
+      "ur": "عائشہ",
+      "bn": "আয়িশা"
+    },
+    "أبي قتادة الأنصاري": {
+      "en": "Abu Qatadah al-Ansari",
+      "fr": "Abou Qatâda al-Ansârî",
+      "tr": "Ebû Katâde el-Ensârî",
+      "id": "Abu Qatadah al-Anshari",
+      "ur": "ابو قتادہ الانصاری",
+      "bn": "আবু কাতাদা আল-আনসারি"
+    },
+    "ابن مسعود": {
+      "en": "Ibn Mas'ud",
+      "fr": "Ibn Mas'oud",
+      "tr": "İbn Mes'ûd",
+      "id": "Ibnu Mas'ud",
+      "ur": "ابن مسعود",
+      "bn": "ইবন মাসউদ"
+    },
+    "ابن عباس": {
+      "en": "Ibn Abbas",
+      "fr": "Ibn 'Abbâs",
+      "tr": "İbn Abbâs",
+      "id": "Ibnu Abbas",
+      "ur": "ابن عباس",
+      "bn": "ইবন আব্বাস"
+    },
+    "معاذة": {
+      "en": "Mu'adhah",
+      "fr": "Mou'âdha",
+      "tr": "Muâze",
+      "id": "Mu'adzah",
+      "ur": "معاذہ",
+      "bn": "মুআযা"
+    },
+    "جابر بن عبد الله": {
+      "en": "Jabir ibn Abdullah",
+      "fr": "Jâbir ibn Abdallah",
+      "tr": "Câbir bin Abdullah",
+      "id": "Jabir bin Abdullah",
+      "ur": "جابر بن عبد اللہ",
+      "bn": "জাবির ইবন আবদুল্লাহ"
+    },
+    "معاذ بن جبل": {
+      "en": "Mu'adh ibn Jabal",
+      "fr": "Mou'âdh ibn Jabal",
+      "tr": "Muâz bin Cebel",
+      "id": "Mu'adz bin Jabal",
+      "ur": "معاذ بن جبل",
+      "bn": "মুআয ইবন জাবাল"
+    },
+    "حذيفة بن اليمان": {
+      "en": "Hudhayfah ibn al-Yaman",
+      "fr": "Houdhayfa ibn al-Yamân",
+      "tr": "Huzeyfe bin Yemân",
+      "id": "Hudzaifah bin al-Yaman",
+      "ur": "حذیفہ بن الیمان",
+      "bn": "হুযাইফা ইবন আল-ইয়ামান"
+    },
+    "علي بن أبي طالب": {
+      "en": "Ali ibn Abi Talib",
+      "fr": "'Alî ibn Abî Tâlib",
+      "tr": "Ali bin Ebû Tâlib",
+      "id": "Ali bin Abi Thalib",
+      "ur": "علی بن ابی طالب",
+      "bn": "আলি ইবন আবি তালিব"
+    },
+    "أبي أمامة": {
+      "en": "Abu Umamah",
+      "fr": "Abou Oumâma",
+      "tr": "Ebû Ümâme",
+      "id": "Abu Umamah",
+      "ur": "ابو امامہ",
+      "bn": "আবু উমামা"
+    },
+    "أنس": {
+      "en": "Anas",
+      "fr": "Anas",
+      "tr": "Enes",
+      "id": "Anas",
+      "ur": "انس",
+      "bn": "আনাস"
+    },
+    "طلحة بن عبيد الله": {
+      "en": "Talhah ibn Ubaydullah",
+      "fr": "Talha ibn 'Oubaydallah",
+      "tr": "Talha bin Ubeydullah",
+      "id": "Thalhah bin Ubaidillah",
+      "ur": "طلحہ بن عبید اللہ",
+      "bn": "তালহা ইবন উবাইদুল্লাহ"
+    },
+    "حكيم بن حزام": {
+      "en": "Hakim ibn Hizam",
+      "fr": "Hakîm ibn Hizâm",
+      "tr": "Hakîm bin Hizâm",
+      "id": "Hakim bin Hizam",
+      "ur": "حکیم بن حزام",
+      "bn": "হাকিম ইবন হিযাম"
+    },
+    "عبد الله بن عمرو": {
+      "en": "Abdullah ibn Amr",
+      "fr": "Abdallah ibn 'Amr",
+      "tr": "Abdullah bin Amr",
+      "id": "Abdullah bin Amr",
+      "ur": "عبد اللہ بن عمرو",
+      "bn": "আবদুল্লাহ ইবন আমর"
+    },
+    "زيد بن أرقم": {
+      "en": "Zayd ibn Arqam",
+      "fr": "Zayd ibn Arqam",
+      "tr": "Zeyd bin Erkam",
+      "id": "Zaid bin Arqam",
+      "ur": "زید بن ارقم",
+      "bn": "যায়দ ইবন আরকাম"
+    },
+    "أبي مسلم الخولاني،": {
+      "en": "Abu Muslim al-Khawlani",
+      "fr": "Abou Mouslim al-Khawlânî",
+      "tr": "Ebû Müslim el-Havlânî",
+      "id": "Abu Muslim al-Khaulani",
+      "ur": "ابو مسلم الخولانی",
+      "bn": "আবু মুসলিম আল-খাওলানি"
+    },
+    "عمرو بن عبسة": {
+      "en": "Amr ibn Abasah",
+      "fr": "'Amr ibn 'Abasa",
+      "tr": "Amr bin Abese",
+      "id": "Amr bin Abasah",
+      "ur": "عمرو بن عبسہ",
+      "bn": "আমর ইবন আবাসা"
+    },
+    "أبي قتادة الحارث بن ربعي": {
+      "en": "Abu Qatadah al-Harith ibn Rib'i",
+      "fr": "Abou Qatâda al-Hârith ibn Rib'î",
+      "tr": "Ebû Katâde el-Hâris bin Rib'î",
+      "id": "Abu Qatadah al-Harits bin Rib'i",
+      "ur": "ابو قتادہ الحارث بن ربعی",
+      "bn": "আবু কাতাদা আল-হারিস ইবন রিবঈ"
+    },
+    "أبي قتادة وأنس بن مالك": {
+      "en": "Abu Qatadah and Anas ibn Malik",
+      "fr": "Abou Qatâda et Anas ibn Mâlik",
+      "tr": "Ebû Katâde ve Enes bin Mâlik",
+      "id": "Abu Qatadah dan Anas bin Malik",
+      "ur": "ابو قتادہ اور انس بن مالک",
+      "bn": "আবু কাতাদা ও আনাস ইবন মালিক"
+    },
+    "أبي سعيد الخدري": {
+      "en": "Abu Sa'id al-Khudri",
+      "fr": "Abou Sa'îd al-Khoudrî",
+      "tr": "Ebû Saîd el-Hudrî",
+      "id": "Abu Sa'id al-Khudri",
+      "ur": "ابو سعید الخدری",
+      "bn": "আবু সাঈদ আল-খুদরি"
+    },
+    "عبد الله بن كعب بن مالك، وكان قائد كعب -": {
+      "en": "Abdullah ibn Ka'b ibn Malik",
+      "fr": "Abdallah ibn Ka'b ibn Mâlik",
+      "tr": "Abdullah bin Kâ'b bin Mâlik",
+      "id": "Abdullah bin Ka'b bin Malik",
+      "ur": "عبد اللہ بن کعب بن مالک",
+      "bn": "আবদুল্লাহ ইবন কাব ইবন মালিক"
+    },
+    "صالح بن خوات بن جبير": {
+      "en": "Salih ibn Khawwat ibn Jubayr",
+      "fr": "Sâlih ibn Khawwât ibn Joubayr",
+      "tr": "Sâlih bin Havvât bin Cübeyr",
+      "id": "Shalih bin Khawwat bin Jubair",
+      "ur": "صالح بن خوات بن جبیر",
+      "bn": "সালিহ ইবন খাওয়াত ইবন জুবাইর"
+    },
+    "عمرو بن شعيب عن أبيه عن جده": {
+      "en": "Amr ibn Shu'ayb, from his father, from his grandfather",
+      "fr": "'Amr ibn Chou'ayb, d'après son père, d'après son grand-père",
+      "tr": "Amr bin Şuayb, babasından, o da dedesinden",
+      "id": "Amr bin Syu'aib, dari ayahnya, dari kakeknya",
+      "ur": "عمرو بن شعیب، اپنے والد سے، وہ اپنے دادا سے",
+      "bn": "আমর ইবন শুআইব, তাঁর পিতা থেকে, তিনি তাঁর দাদা থেকে"
+    },
+    "مطرف بن عبد الله": {
+      "en": "Mutarrif ibn Abdullah",
+      "fr": "Moutarrif ibn Abdallah",
+      "tr": "Mutarrif bin Abdullah",
+      "id": "Mutharrif bin Abdullah",
+      "ur": "مطرف بن عبد اللہ",
+      "bn": "মুতাররিফ ইবন আবদুল্লাহ"
+    },
+    "أبي صرمة": {
+      "en": "Abu Sirmah",
+      "fr": "Abou Sirma",
+      "tr": "Ebû Sırme",
+      "id": "Abu Shirmah",
+      "ur": "ابو صرمہ",
+      "bn": "আবু সিরমা"
+    },
+    "عبادة بن الصامت": {
+      "en": "Ubadah ibn as-Samit",
+      "fr": "'Oubâda ibn as-Sâmit",
+      "tr": "Ubâde bin Sâmit",
+      "id": "Ubadah bin ash-Shamit",
+      "ur": "عبادہ بن الصامت",
+      "bn": "উবাদা ইবন আস-সামিত"
+    },
+    "أبي قلابة عبد الله بن زيد الجرمي البصري": {
+      "en": "Abu Qilabah Abdullah ibn Zayd al-Jarmi al-Basri",
+      "fr": "Abou Qilâba Abdallah ibn Zayd al-Jarmî al-Basrî",
+      "tr": "Ebû Kilâbe Abdullah bin Zeyd el-Cermî el-Basrî",
+      "id": "Abu Qilabah Abdullah bin Zaid al-Jarmi al-Bashri",
+      "ur": "ابو قلابہ عبد اللہ بن زید الجرمی البصری",
+      "bn": "আবু কিলাবা আবদুল্লাহ ইবন যায়দ আল-জারমি আল-বাসরি"
+    },
+    "البراء بن عازب": {
+      "en": "Al-Bara' ibn Azib",
+      "fr": "Al-Barâ' ibn 'Âzib",
+      "tr": "Berâ bin Âzib",
+      "id": "Al-Bara' bin Azib",
+      "ur": "براء بن عازب",
+      "bn": "আল-বারা ইবন আযিব"
+    },
+    "جندب بن عبد الله القسري": {
+      "en": "Jundub ibn Abdullah al-Qasri",
+      "fr": "Joundoub ibn Abdallah al-Qasrî",
+      "tr": "Cündeb bin Abdullah el-Kasrî",
+      "id": "Jundub bin Abdullah al-Qasri",
+      "ur": "جندب بن عبد اللہ القسری",
+      "bn": "জুনদুব ইবন আবদুল্লাহ আল-কাসরি"
+    },
+    "جرير بن عبد الله": {
+      "en": "Jarir ibn Abdullah",
+      "fr": "Jarîr ibn Abdallah",
+      "tr": "Cerîr bin Abdullah",
+      "id": "Jarir bin Abdullah",
+      "ur": "جریر بن عبد اللہ",
+      "bn": "জারির ইবন আবদুল্লাহ"
+    },
+    "عمر بن الخطاب": {
+      "en": "Umar ibn al-Khattab",
+      "fr": "'Omar ibn al-Khattâb",
+      "tr": "Ömer bin Hattâb",
+      "id": "Umar bin al-Khaththab",
+      "ur": "عمر بن الخطاب",
+      "bn": "উমর ইবন আল-খাত্তাব"
+    },
+    "سمرة بن جندب": {
+      "en": "Samurah ibn Jundub",
+      "fr": "Samoura ibn Joundoub",
+      "tr": "Semüre bin Cündeb",
+      "id": "Samurah bin Jundub",
+      "ur": "سمرہ بن جندب",
+      "bn": "সামুরা ইবন জুনদুব"
+    },
+    "جويرية أم المؤمنين": {
+      "en": "Juwayriyah Umm al-Mu'minin",
+      "fr": "Jouwayriya Oumm al-Mou'minîn",
+      "tr": "Cüveyriye Ümmü'l-Mü'minîn",
+      "id": "Juwairiyah Ummul Mukminin",
+      "ur": "جویریہ ام المؤمنین",
+      "bn": "জুওয়াইরিয়া উম্মুল মুমিনিন"
+    },
+    "أبي سعيد": {
+      "en": "Abu Sa'id",
+      "fr": "Abou Sa'îd",
+      "tr": "Ebû Saîd",
+      "id": "Abu Sa'id",
+      "ur": "ابو سعید",
+      "bn": "আবু সাঈদ"
+    },
+    "إياس بن عبد الله بن أبي ذباب": {
+      "en": "Iyas ibn Abdullah ibn Abi Dhubab",
+      "fr": "Iyâs ibn Abdallah ibn Abî Dhoubâb",
+      "tr": "İyâs bin Abdullah bin Ebû Zübâb",
+      "id": "Iyas bin Abdullah bin Abi Dzubab",
+      "ur": "ایاس بن عبد اللہ بن ابی ذباب",
+      "bn": "ইয়াস ইবন আবদুল্লাহ ইবন আবি যুবাব"
+    },
+    "أبي خبيب -بضم الخاء المعجمة- عبد الله بن الزبير": {
+      "en": "Abu Khubayb Abdullah ibn az-Zubayr",
+      "fr": "Abou Khoubayb Abdallah ibn az-Zoubayr",
+      "tr": "Ebû Hubeyb Abdullah bin Zübeyr",
+      "id": "Abu Khubaib Abdullah bin az-Zubair",
+      "ur": "ابو خبیب عبد اللہ بن الزبیر",
+      "bn": "আবু খুবাইব আবদুল্লাহ ইবন আজ-জুবাইর"
+    },
+    "أبي واقد الليثي": {
+      "en": "Abu Waqid al-Laythi",
+      "fr": "Abou Wâqid al-Laythî",
+      "tr": "Ebû Vâkıd el-Leysî",
+      "id": "Abu Waqid al-Laitsi",
+      "ur": "ابو واقد اللیثی",
+      "bn": "আবু ওয়াকিদ আল-লাইসি"
+    },
+    "‌أبي الزبير": {
+      "en": "Abu az-Zubayr",
+      "fr": "Abou az-Zoubayr",
+      "tr": "Ebû Zübeyr",
+      "id": "Abu az-Zubair",
+      "ur": "ابو الزبیر",
+      "bn": "আবু আজ-জুবাইর"
+    },
+    "الأسود بن يزيد": {
+      "en": "Al-Aswad ibn Yazid",
+      "fr": "Al-Aswad ibn Yazîd",
+      "tr": "Esved bin Yezîd",
+      "id": "Al-Aswad bin Yazid",
+      "ur": "اسود بن یزید",
+      "bn": "আল-আসওয়াদ ইবন ইয়াযিদ"
+    },
+    "عثمان": {
+      "en": "Uthman",
+      "fr": "'Outhmân",
+      "tr": "Osman",
+      "id": "Utsman",
+      "ur": "عثمان",
+      "bn": "উসমান"
+    },
+    "بريدة بن الحصيب": {
+      "en": "Buraydah ibn al-Husayb",
+      "fr": "Bourayda ibn al-Housayb",
+      "tr": "Büreyde bin Husayb",
+      "id": "Buraidah bin al-Hushaib",
+      "ur": "بریدہ بن الحصیب",
+      "bn": "বুরাইদা ইবন আল-হুসাইব"
+    },
+    "عوف بن مالك": {
+      "en": "Awf ibn Malik",
+      "fr": "'Awf ibn Mâlik",
+      "tr": "Avf bin Mâlik",
+      "id": "Auf bin Malik",
+      "ur": "عوف بن مالک",
+      "bn": "আউফ ইবন মালিক"
+    },
+    "أسامة بن زيد": {
+      "en": "Usamah ibn Zayd",
+      "fr": "Ousâma ibn Zayd",
+      "tr": "Üsâme bin Zeyd",
+      "id": "Usamah bin Zaid",
+      "ur": "اسامہ بن زید",
+      "bn": "উসামা ইবন যায়দ"
+    },
+    "طارق بن أشيم الأشجعي": {
+      "en": "Tariq ibn Ashyam al-Ashja'i",
+      "fr": "Târiq ibn Achyam al-Achja'î",
+      "tr": "Târık bin Eşyem el-Eşcaî",
+      "id": "Thariq bin Asyam al-Asyja'i",
+      "ur": "طارق بن اشیم الاشجعی",
+      "bn": "তারিক ইবন আশইয়াম আল-আশজাঈ"
+    },
+    "سهل بن سعد الساعدي": {
+      "en": "Sahl ibn Sa'd as-Sa'idi",
+      "fr": "Sahl ibn Sa'd as-Sâ'idî",
+      "tr": "Sehl bin Sa'd es-Sâidî",
+      "id": "Sahl bin Sa'd as-Sa'idi",
+      "ur": "سہل بن سعد الساعدی",
+      "bn": "সাহল ইবন সাদ আস-সাঈদি"
+    },
+    "عاصم الأحول، عن عبد الله بن سرجس": {
+      "en": "Asim al-Ahwal, from Abdullah ibn Sarjis",
+      "fr": "'Âsim al-Ahwal, d'après Abdallah ibn Sarjis",
+      "tr": "Âsım el-Ahvel, Abdullah bin Sercis'ten",
+      "id": "Ashim al-Ahwal, dari Abdullah bin Sarjis",
+      "ur": "عاصم الاحول، عبد اللہ بن سرجس سے",
+      "bn": "আসিম আল-আহওয়াল, আবদুল্লাহ ইবন সারজিস থেকে"
+    },
+    "الزبير بن العوام": {
+      "en": "Az-Zubayr ibn al-Awwam",
+      "fr": "Az-Zoubayr ibn al-'Awwâm",
+      "tr": "Zübeyr bin Avvâm",
+      "id": "Az-Zubair bin al-Awwam",
+      "ur": "زبیر بن العوام",
+      "bn": "আজ-জুবাইর ইবন আল-আওয়াম"
+    },
+    "أبي هريرة،": {
+      "en": "Abu Hurayrah",
+      "fr": "Abou Hourayra",
+      "tr": "Ebû Hüreyre",
+      "id": "Abu Hurairah",
+      "ur": "ابو ہریرہ",
+      "bn": "আবু হুরায়রা"
+    },
+    "زيد بن خالد الجهني": {
+      "en": "Zayd ibn Khalid al-Juhani",
+      "fr": "Zayd ibn Khâlid al-Jouhanî",
+      "tr": "Zeyd bin Hâlid el-Cühenî",
+      "id": "Zaid bin Khalid al-Juhani",
+      "ur": "زید بن خالد الجہنی",
+      "bn": "যায়দ ইবন খালিদ আল-জুহানি"
+    },
+    "كثير بن زياد،": {
+      "en": "Kathir ibn Ziyad",
+      "fr": "Kathîr ibn Ziyâd",
+      "tr": "Kesîr bin Ziyâd",
+      "id": "Katsir bin Ziyad",
+      "ur": "کثیر بن زیاد",
+      "bn": "কাসির ইবন যিয়াদ"
+    },
+    "حمنة بنت جحش": {
+      "en": "Hamnah bint Jahsh",
+      "fr": "Hamna bint Jahch",
+      "tr": "Hamne bint Cahş",
+      "id": "Hamnah binti Jahsy",
+      "ur": "حمنہ بنت جحش",
+      "bn": "হামনা বিনত জাহশ"
+    },
+    "سعد بن أبي وقاص": {
+      "en": "Sa'd ibn Abi Waqqas",
+      "fr": "Sa'd ibn Abî Waqqâs",
+      "tr": "Sa'd bin Ebû Vakkâs",
+      "id": "Sa'd bin Abi Waqqash",
+      "ur": "سعد بن ابی وقاص",
+      "bn": "সাদ ইবন আবি ওয়াক্কাস"
+    },
+    "عبد الله بن زيد": {
+      "en": "Abdullah ibn Zayd",
+      "fr": "Abdallah ibn Zayd",
+      "tr": "Abdullah bin Zeyd",
+      "id": "Abdullah bin Zaid",
+      "ur": "عبد اللہ بن زید",
+      "bn": "আবদুল্লাহ ইবন যায়দ"
+    },
+    "جعفر بن محمد، عن أبيه،": {
+      "en": "Ja'far ibn Muhammad, from his father",
+      "fr": "Ja'far ibn Mouhammad, d'après son père",
+      "tr": "Ca'fer bin Muhammed, babasından",
+      "id": "Ja'far bin Muhammad, dari ayahnya",
+      "ur": "جعفر بن محمد، اپنے والد سے",
+      "bn": "জাফর ইবন মুহাম্মদ, তাঁর পিতা থেকে"
+    },
+    "أبي ذر": {
+      "en": "Abu Dharr",
+      "fr": "Abou Dharr",
+      "tr": "Ebû Zer",
+      "id": "Abu Dzar",
+      "ur": "ابو ذر",
+      "bn": "আবু যর"
+    },
+    "أبي عزة الهذلي": {
+      "en": "Abu Izzah al-Hudhali",
+      "fr": "Abou 'Izza al-Houdhalî",
+      "tr": "Ebû İzze el-Hüzelî",
+      "id": "Abu Izzah al-Hudzali",
+      "ur": "ابو عزہ الہذلی",
+      "bn": "আবু ইজ্জা আল-হুযালি"
+    },
+    "حفصة": {
+      "en": "Hafsah",
+      "fr": "Hafsa",
+      "tr": "Hafsa",
+      "id": "Hafshah",
+      "ur": "حفصہ",
+      "bn": "হাফসা"
+    },
+    "علي": {
+      "en": "Ali",
+      "fr": "'Alî",
+      "tr": "Ali",
+      "id": "Ali",
+      "ur": "علی",
+      "bn": "আলি"
+    },
+    "أبي تميم الجيشاني": {
+      "en": "Abu Tamim al-Jayshani",
+      "fr": "Abou Tamîm al-Jaychânî",
+      "tr": "Ebû Temîm el-Ceyşânî",
+      "id": "Abu Tamim al-Jaisyani",
+      "ur": "ابو تمیم الجیشانی",
+      "bn": "আবু তামিম আল-জাইশানি"
+    },
+    "زيد بن ثابت": {
+      "en": "Zayd ibn Thabit",
+      "fr": "Zayd ibn Thâbit",
+      "tr": "Zeyd bin Sâbit",
+      "id": "Zaid bin Tsabit",
+      "ur": "زید بن ثابت",
+      "bn": "যায়দ ইবন সাবিত"
+    },
+    "أيوب، عن أبي قلابة، عن عمرو بن سلمة،": {
+      "en": "Ayyub, from Abu Qilabah, from Amr ibn Salamah",
+      "fr": "Ayyoub, d'après Abou Qilâba, d'après 'Amr ibn Salama",
+      "tr": "Eyyûb, Ebû Kilâbe'den, o da Amr bin Seleme'den",
+      "id": "Ayyub, dari Abu Qilabah, dari Amr bin Salamah",
+      "ur": "ایوب، ابو قلابہ سے، وہ عمرو بن سلمہ سے",
+      "bn": "আইয়ুব, আবু কিলাবা থেকে, তিনি আমর ইবন সালামা থেকে"
+    },
+    "علي بن أبي طالب، ومعاذ بن جبل": {
+      "en": "Ali ibn Abi Talib and Mu'adh ibn Jabal",
+      "fr": "'Alî ibn Abî Tâlib et Mou'âdh ibn Jabal",
+      "tr": "Ali bin Ebû Tâlib ve Muâz bin Cebel",
+      "id": "Ali bin Abi Thalib dan Mu'adz bin Jabal",
+      "ur": "علی بن ابی طالب اور معاذ بن جبل",
+      "bn": "আলি ইবন আবি তালিব ও মুআয ইবন জাবাল"
+    },
+    "ابن عباس،": {
+      "en": "Ibn Abbas",
+      "fr": "Ibn 'Abbâs",
+      "tr": "İbn Abbâs",
+      "id": "Ibnu Abbas",
+      "ur": "ابن عباس",
+      "bn": "ইবন আব্বাস"
+    },
+    "عمرو بن شعيب، عن أبيه، عن جده،": {
+      "en": "Amr ibn Shu'ayb, from his father, from his grandfather",
+      "fr": "'Amr ibn Chou'ayb, d'après son père, d'après son grand-père",
+      "tr": "Amr bin Şuayb, babasından, o da dedesinden",
+      "id": "Amr bin Syu'aib, dari ayahnya, dari kakeknya",
+      "ur": "عمرو بن شعیب، اپنے والد سے، وہ اپنے دادا سے",
+      "bn": "আমর ইবন শুআইব, তাঁর পিতা থেকে, তিনি তাঁর দাদা থেকে"
+    },
+    "عائشة، زوج النبي صلى الله عليه وسلم أنها": {
+      "en": "Aishah",
+      "fr": "Aïcha",
+      "tr": "Âişe",
+      "id": "Aisyah",
+      "ur": "عائشہ",
+      "bn": "আয়িশা"
+    },
+    "أبي مالك الأشعري": {
+      "en": "Abu Malik al-Ash'ari",
+      "fr": "Abou Mâlik al-Ach'arî",
+      "tr": "Ebû Mâlik el-Eş'arî",
+      "id": "Abu Malik al-Asy'ari",
+      "ur": "ابو مالک الاشعری",
+      "bn": "আবু মালিক আল-আশআরি"
+    },
+    "مطر بن عكامس": {
+      "en": "Matar ibn Ukamis",
+      "fr": "Matar ibn 'Oukâmis",
+      "tr": "Matar bin Ukâmis",
+      "id": "Mathar bin Ukamis",
+      "ur": "مطر بن عکامس",
+      "bn": "মাতার ইবন উকামিস"
+    },
+    "أبي العلاء بن الشخير": {
+      "en": "Abu al-Ala' ibn ash-Shikhkhir",
+      "fr": "Abou al-'Alâ' ibn ach-Chikhkhîr",
+      "tr": "Ebü'l-Alâ bin Şihhîr",
+      "id": "Abul Ala' bin asy-Syikhkhir",
+      "ur": "ابو العلاء بن الشخیر",
+      "bn": "আবুল আলা ইবন আশ-শিখখির"
+    },
+    "الحارث الأشعري أن النبي صلى الله عليه وسلم": {
+      "en": "Al-Harith al-Ash'ari",
+      "fr": "Al-Hârith al-Ach'arî",
+      "tr": "Hâris el-Eş'arî",
+      "id": "Al-Harits al-Asy'ari",
+      "ur": "الحارث الاشعری",
+      "bn": "আল-হারিস আল-আশআরি"
+    },
+    "‌ابن عباس": {
+      "en": "Ibn Abbas",
+      "fr": "Ibn 'Abbâs",
+      "tr": "İbn Abbâs",
+      "id": "Ibnu Abbas",
+      "ur": "ابن عباس",
+      "bn": "ইবন আব্বাস"
+    },
+    "‌ابن عمر": {
+      "en": "Ibn Umar",
+      "fr": "Ibn 'Omar",
+      "tr": "İbn Ömer",
+      "id": "Ibnu Umar",
+      "ur": "ابن عمر",
+      "bn": "ইবন উমর"
+    },
+    "‌أبي هريرة": {
+      "en": "Abu Hurayrah",
+      "fr": "Abou Hourayra",
+      "tr": "Ebû Hüreyre",
+      "id": "Abu Hurairah",
+      "ur": "ابو ہریرہ",
+      "bn": "আবু হুরায়রা"
+    },
+    "جابر": {
+      "en": "Jabir",
+      "fr": "Jâbir",
+      "tr": "Câbir",
+      "id": "Jabir",
+      "ur": "جابر",
+      "bn": "জাবির"
+    },
+    "بريدة": {
+      "en": "Buraydah",
+      "fr": "Bourayda",
+      "tr": "Büreyde",
+      "id": "Buraidah",
+      "ur": "بریدہ",
+      "bn": "বুরাইদা"
+    },
+    "عقبة بن عامر": {
+      "en": "Uqbah ibn Amir",
+      "fr": "'Ouqba ibn 'Âmir",
+      "tr": "Ukbe bin Âmir",
+      "id": "Uqbah bin Amir",
+      "ur": "عقبہ بن عامر",
+      "bn": "উকবা ইবন আমির"
+    },
+    "أبي أمامة الباهلي": {
+      "en": "Abu Umamah al-Bahili",
+      "fr": "Abou Oumâma al-Bâhilî",
+      "tr": "Ebû Ümâme el-Bâhilî",
+      "id": "Abu Umamah al-Bahili",
+      "ur": "ابو امامہ الباہلی",
+      "bn": "আবু উমামা আল-বাহিলি"
+    },
+    "عبد الله بن هشام،": {
+      "en": "Abdullah ibn Hisham",
+      "fr": "Abdallah ibn Hichâm",
+      "tr": "Abdullah bin Hişâm",
+      "id": "Abdullah bin Hisyam",
+      "ur": "عبد اللہ بن ہشام",
+      "bn": "আবদুল্লাহ ইবন হিশাম"
+    },
+    "أبي سعيد الخدري، أن رسول الله -صلى الله عليه وسلم-": {
+      "en": "Abu Sa'id al-Khudri",
+      "fr": "Abou Sa'îd al-Khoudrî",
+      "tr": "Ebû Saîd el-Hudrî",
+      "id": "Abu Sa'id al-Khudri",
+      "ur": "ابو سعید الخدری",
+      "bn": "আবু সাঈদ আল-খুদরি"
+    },
+    "عبد الله بن عمر أن رسول الله صلى الله عليه وسلم": {
+      "en": "Abdullah ibn Umar",
+      "fr": "Abdallah ibn 'Omar",
+      "tr": "Abdullah bin Ömer",
+      "id": "Abdullah bin Umar",
+      "ur": "عبد اللہ بن عمر",
+      "bn": "আবদুল্লাহ ইবন উমর"
+    },
+    "حذيفة بن اليمان،": {
+      "en": "Hudhayfah ibn al-Yaman",
+      "fr": "Houdhayfa ibn al-Yamân",
+      "tr": "Huzeyfe bin Yemân",
+      "id": "Hudzaifah bin al-Yaman",
+      "ur": "حذیفہ بن الیمان",
+      "bn": "হুযাইফা ইবন আল-ইয়ামান"
+    },
+    "أبي الطفيل،": {
+      "en": "Abu at-Tufayl",
+      "fr": "Abou at-Toufayl",
+      "tr": "Ebû Tufeyl",
+      "id": "Abu ath-Thufail",
+      "ur": "ابو الطفیل",
+      "bn": "আবু আত-তুফাইল"
+    },
+    "أسلم أبي عمران التجيبي،": {
+      "en": "Aslam Abu Imran at-Tujibi",
+      "fr": "Aslam Abou 'Imrân at-Toujîbî",
+      "tr": "Eslem Ebû İmrân et-Tücîbî",
+      "id": "Aslam Abu Imran at-Tujibi",
+      "ur": "اسلم ابو عمران التجیبی",
+      "bn": "আসলাম আবু ইমরান আত-তুজিবি"
+    },
+    "أبي يونس مولى عائشة، أنه": {
+      "en": "Abu Yunus, mawla of Aishah",
+      "fr": "Abou Younous, mawlâ de Aïcha",
+      "tr": "Âişe'nin mevlâsı Ebû Yûnus",
+      "id": "Abu Yunus, maula Aisyah",
+      "ur": "ابو یونس، عائشہ کے مولیٰ",
+      "bn": "আবু ইউনুস, আয়িশার মাওলা"
+    },
+    "شقيق بن عقبة عن البراء بن عازب": {
+      "en": "Shaqiq ibn Uqbah, from al-Bara' ibn Azib",
+      "fr": "Chaqîq ibn 'Ouqba, d'après al-Barâ' ibn 'Âzib",
+      "tr": "Şakîk bin Ukbe, Berâ bin Âzib'den",
+      "id": "Syaqiq bin Uqbah, dari al-Bara' bin Azib",
+      "ur": "شقیق بن عقبہ، براء بن عازب سے",
+      "bn": "শাকিক ইবন উকবা, আল-বারা ইবন আযিব থেকে"
+    },
+    "زر بن حبيش": {
+      "en": "Zirr ibn Hubaysh",
+      "fr": "Zirr ibn Houbaych",
+      "tr": "Zir bin Hubeyş",
+      "id": "Zirr bin Hubaisy",
+      "ur": "زر بن حبیش",
+      "bn": "যির ইবন হুবাইশ"
+    },
+    "أبي محذورة": {
+      "en": "Abu Mahdhurah",
+      "fr": "Abou Mahdhoûra",
+      "tr": "Ebû Mahzûre",
+      "id": "Abu Mahdzurah",
+      "ur": "ابو محذورہ",
+      "bn": "আবু মাহযুরা"
+    },
+    "أبي هريرة أن رسول الله صلى الله عليه وسلم": {
+      "en": "Abu Hurayrah",
+      "fr": "Abou Hourayra",
+      "tr": "Ebû Hüreyre",
+      "id": "Abu Hurairah",
+      "ur": "ابو ہریرہ",
+      "bn": "আবু হুরায়রা"
+    },
+    "سهل بن حنيف:": {
+      "en": "Sahl ibn Hunayf",
+      "fr": "Sahl ibn Hounayf",
+      "tr": "Sehl bin Huneyf",
+      "id": "Sahl bin Hunaif",
+      "ur": "سہل بن حنیف",
+      "bn": "সাহল ইবন হুনাইফ"
+    },
+    "عبد الله عن النبي صلى الله عليه وسلم": {
+      "en": "Abdullah",
+      "fr": "Abdallah",
+      "tr": "Abdullah",
+      "id": "Abdullah",
+      "ur": "عبد اللہ",
+      "bn": "আবদুল্লাহ"
+    },
+    "أبي بن كعب": {
+      "en": "Ubayy ibn Ka'b",
+      "fr": "Oubayy ibn Ka'b",
+      "tr": "Übey bin Kâ'b",
+      "id": "Ubay bin Ka'b",
+      "ur": "ابی بن کعب",
+      "bn": "উবাই ইবন কাব"
+    },
+    "عبد الرزاق": {
+      "en": "Abdur Razzaq",
+      "fr": "Abderrazzâq",
+      "tr": "Abdürrezzâk",
+      "id": "Abdurrazzaq",
+      "ur": "عبد الرزاق",
+      "bn": "আবদুর রাজ্জাক"
+    },
+    "نافع أن ابن عمر كان إذا دخل في الصلاة كبر ورفع يديه، وإذا ركع رفع يديه، وإذا": {
+      "en": "Nafi', from Ibn Umar",
+      "fr": "Nâfi', d'après Ibn 'Omar",
+      "tr": "Nâfi', İbn Ömer'den",
+      "id": "Nafi', dari Ibnu Umar",
+      "ur": "نافع، ابن عمر سے",
+      "bn": "নাফি, ইবন উমর থেকে"
+    },
+    "أبي حازم عن سهل بن سعد": {
+      "en": "Abu Hazim, from Sahl ibn Sa'd",
+      "fr": "Abou Hâzim, d'après Sahl ibn Sa'd",
+      "tr": "Ebû Hâzim, Sehl bin Sa'd'dan",
+      "id": "Abu Hazim, dari Sahl bin Sa'd",
+      "ur": "ابو حازم، سہل بن سعد سے",
+      "bn": "আবু হাযিম, সাহল ইবন সাদ থেকে"
+    },
+    "عبد الله بن عبد الله أنه كان يرى عبد الله بن عمر": {
+      "en": "Abdullah ibn Abdullah",
+      "fr": "Abdallah ibn Abdallah",
+      "tr": "Abdullah bin Abdullah",
+      "id": "Abdullah bin Abdullah",
+      "ur": "عبد اللہ بن عبد اللہ",
+      "bn": "আবদুল্লাহ ইবন আবদুল্লাহ"
+    },
+    "عبد الله بن الزبير": {
+      "en": "Abdullah ibn az-Zubayr",
+      "fr": "Abdallah ibn az-Zoubayr",
+      "tr": "Abdullah bin Zübeyr",
+      "id": "Abdullah bin az-Zubair",
+      "ur": "عبد اللہ بن الزبیر",
+      "bn": "আবদুল্লাহ ইবন আজ-জুবাইর"
+    },
+    "أبي بكر الصديق": {
+      "en": "Abu Bakr as-Siddiq",
+      "fr": "Abou Bakr as-Siddîq",
+      "tr": "Ebû Bekir es-Sıddîk",
+      "id": "Abu Bakar ash-Shiddiq",
+      "ur": "ابو بکر الصدیق",
+      "bn": "আবু বকর আস-সিদ্দিক"
+    },
+    "عبد الله بن عنمة،": {
+      "en": "Abdullah ibn Anamah",
+      "fr": "Abdallah ibn 'Anama",
+      "tr": "Abdullah bin Aneme",
+      "id": "Abdullah bin Anamah",
+      "ur": "عبد اللہ بن عنمہ",
+      "bn": "আবদুল্লাহ ইবন আনামা"
+    },
+    "أبي الدرداء": {
+      "en": "Abu ad-Darda'",
+      "fr": "Abou ad-Dardâ'",
+      "tr": "Ebü'd-Derdâ",
+      "id": "Abu ad-Darda'",
+      "ur": "ابو الدرداء",
+      "bn": "আবু আদ-দারদা"
+    },
+    "عبد الله بن مغفل": {
+      "en": "Abdullah ibn Mughaffal",
+      "fr": "Abdallah ibn Moughaffal",
+      "tr": "Abdullah bin Mugaffel",
+      "id": "Abdullah bin Mughaffal",
+      "ur": "عبد اللہ بن مغفل",
+      "bn": "আবদুল্লাহ ইবন মুগাফফাল"
+    },
+    "سهل بن سعد": {
+      "en": "Sahl ibn Sa'd",
+      "fr": "Sahl ibn Sa'd",
+      "tr": "Sehl bin Sa'd",
+      "id": "Sahl bin Sa'd",
+      "ur": "سہل بن سعد",
+      "bn": "সাহল ইবন সাদ"
+    },
+    "جابر بن سمرة": {
+      "en": "Jabir ibn Samurah",
+      "fr": "Jâbir ibn Samoura",
+      "tr": "Câbir bin Semüre",
+      "id": "Jabir bin Samurah",
+      "ur": "جابر بن سمرہ",
+      "bn": "জাবির ইবন সামুরা"
+    },
+    "أبي مسعود الأنصاري": {
+      "en": "Abu Mas'ud al-Ansari",
+      "fr": "Abou Mas'oud al-Ansârî",
+      "tr": "Ebû Mes'ûd el-Ensârî",
+      "id": "Abu Mas'ud al-Anshari",
+      "ur": "ابو مسعود الانصاری",
+      "bn": "আবু মাসউদ আল-আনসারি"
+    },
+    "خالد بن عدي الجهني": {
+      "en": "Khalid ibn Adi al-Juhani",
+      "fr": "Khâlid ibn 'Adî al-Jouhanî",
+      "tr": "Hâlid bin Adî el-Cühenî",
+      "id": "Khalid bin Adi al-Juhani",
+      "ur": "خالد بن عدی الجہنی",
+      "bn": "খালিদ ইবন আদি আল-জুহানি"
+    },
+    "‌عروة ‌بن ‌مضرس الطائي": {
+      "en": "Urwah ibn Mudarris at-Ta'i",
+      "fr": "'Ourwa ibn Moudarris at-Tâ'î",
+      "tr": "Urve bin Mudarris et-Tâî",
+      "id": "Urwah bin Mudharris ath-Tha'i",
+      "ur": "عروہ بن مضرس الطائی",
+      "bn": "উরওয়া ইবন মুদাররিস আত-তাঈ"
+    },
+    "عبادة بن الصامت عن النبي صلى الله عليه وسلم": {
+      "en": "Ubadah ibn as-Samit",
+      "fr": "'Oubâda ibn as-Sâmit",
+      "tr": "Ubâde bin Sâmit",
+      "id": "Ubadah bin ash-Shamit",
+      "ur": "عبادہ بن الصامت",
+      "bn": "উবাদা ইবন আস-সামিত"
+    },
+    "عبد الرحمن بن أبي عمرة": {
+      "en": "Abdur Rahman ibn Abi Amrah",
+      "fr": "Abderrahmane ibn Abî 'Amra",
+      "tr": "Abdurrahman bin Ebû Amre",
+      "id": "Abdurrahman bin Abi Amrah",
+      "ur": "عبد الرحمٰن بن ابی عمرہ",
+      "bn": "আবদুর রহমান ইবন আবি আমরা"
+    },
+    "عبد الله بن سرجس": {
+      "en": "Abdullah ibn Sarjis",
+      "fr": "Abdallah ibn Sarjis",
+      "tr": "Abdullah bin Sercis",
+      "id": "Abdullah bin Sarjis",
+      "ur": "عبد اللہ بن سرجس",
+      "bn": "আবদুল্লাহ ইবন সারজিস"
+    },
+    "أبي مسعود": {
+      "en": "Abu Mas'ud",
+      "fr": "Abou Mas'oud",
+      "tr": "Ebû Mes'ûd",
+      "id": "Abu Mas'ud",
+      "ur": "ابو مسعود",
+      "bn": "আবু মাসউদ"
+    },
+    "ابن عمر أنه أذن بالصلاة في ليلة ذات برد وريح، ثم": {
+      "en": "Ibn Umar",
+      "fr": "Ibn 'Omar",
+      "tr": "İbn Ömer",
+      "id": "Ibnu Umar",
+      "ur": "ابن عمر",
+      "bn": "ইবন উমর"
+    },
+    "كعب بن عجرة": {
+      "en": "Ka'b ibn Ujrah",
+      "fr": "Ka'b ibn 'Oujra",
+      "tr": "Kâ'b bin Ucre",
+      "id": "Ka'b bin Ujrah",
+      "ur": "کعب بن عجرہ",
+      "bn": "কাব ইবন উজরা"
+    },
+    "أبي بردة بن أبي موسى الأشعري": {
+      "en": "Abu Burdah ibn Abi Musa al-Ash'ari",
+      "fr": "Abou Bourda ibn Abî Moussa al-Ach'arî",
+      "tr": "Ebû Bürde bin Ebû Mûsâ el-Eş'arî",
+      "id": "Abu Burdah bin Abi Musa al-Asy'ari",
+      "ur": "ابو بردہ بن ابی موسیٰ الاشعری",
+      "bn": "আবু বুরদা ইবন আবি মুসা আল-আশআরি"
+    },
+    "طارق بن شهاب عن النبي صلى الله عليه وسلم": {
+      "en": "Tariq ibn Shihab",
+      "fr": "Târiq ibn Chihâb",
+      "tr": "Târık bin Şihâb",
+      "id": "Thariq bin Syihab",
+      "ur": "طارق بن شہاب",
+      "bn": "তারিক ইবন শিহাব"
+    },
+    "أم سلمة أم المؤمنين": {
+      "en": "Umm Salamah Umm al-Mu'minin",
+      "fr": "Oumm Salama Oumm al-Mou'minîn",
+      "tr": "Ümmü Seleme Ümmü'l-Mü'minîn",
+      "id": "Ummu Salamah Ummul Mukminin",
+      "ur": "ام سلمہ ام المؤمنین",
+      "bn": "উম্মে সালামা উম্মুল মুমিনিন"
+    },
+    "ابن شهاب": {
+      "en": "Ibn Shihab",
+      "fr": "Ibn Chihâb",
+      "tr": "İbn Şihâb",
+      "id": "Ibnu Syihab",
+      "ur": "ابن شہاب",
+      "bn": "ইবন শিহাব"
+    },
+    "أبي حازم": {
+      "en": "Abu Hazim",
+      "fr": "Abou Hâzim",
+      "tr": "Ebû Hâzim",
+      "id": "Abu Hazim",
+      "ur": "ابو حازم",
+      "bn": "আবু হাযিম"
+    },
+    "أبي هريرة أنه": {
+      "en": "Abu Hurayrah",
+      "fr": "Abou Hourayra",
+      "tr": "Ebû Hüreyre",
+      "id": "Abu Hurairah",
+      "ur": "ابو ہریرہ",
+      "bn": "আবু হুরায়রা"
+    },
+    "قيس بن عباد": {
+      "en": "Qays ibn Ubad",
+      "fr": "Qays ibn 'Oubâd",
+      "tr": "Kays bin Ubâd",
+      "id": "Qais bin Ubad",
+      "ur": "قیس بن عباد",
+      "bn": "কায়স ইবন উবাদ"
+    },
+    "عبد الله بن شقيق": {
+      "en": "Abdullah ibn Shaqiq",
+      "fr": "Abdallah ibn Chaqîq",
+      "tr": "Abdullah bin Şakîk",
+      "id": "Abdullah bin Syaqiq",
+      "ur": "عبد اللہ بن شقیق",
+      "bn": "আবদুল্লাহ ইবন শাকিক"
+    },
+    "أبي قتادة": {
+      "en": "Abu Qatadah",
+      "fr": "Abou Qatâda",
+      "tr": "Ebû Katâde",
+      "id": "Abu Qatadah",
+      "ur": "ابو قتادہ",
+      "bn": "আবু কাতাদা"
+    },
+    "عبد الرحمن بن كعب بن مالك عن أبيه أنه": {
+      "en": "Abdur Rahman ibn Ka'b ibn Malik, from his father",
+      "fr": "Abderrahmane ibn Ka'b ibn Mâlik, d'après son père",
+      "tr": "Abdurrahman bin Kâ'b bin Mâlik, babasından",
+      "id": "Abdurrahman bin Ka'b bin Malik, dari ayahnya",
+      "ur": "عبد الرحمٰن بن کعب بن مالک، اپنے والد سے",
+      "bn": "আবদুর রহমান ইবন কাব ইবন মালিক, তাঁর পিতা থেকে"
+    },
+    "فضالة بن عبيد عن رسول الله صلى الله عليه وسلم أنه": {
+      "en": "Fadalah ibn Ubayd",
+      "fr": "Fadâla ibn 'Oubayd",
+      "tr": "Fadâle bin Ubeyd",
+      "id": "Fadhalah bin Ubaid",
+      "ur": "فضالہ بن عبید",
+      "bn": "ফাদালা ইবন উবাইদ"
+    },
+    "عبد الله بن عمر أنه أمر رجلا إذا أخذ مضجعه": {
+      "en": "Abdullah ibn Umar",
+      "fr": "Abdallah ibn 'Omar",
+      "tr": "Abdullah bin Ömer",
+      "id": "Abdullah bin Umar",
+      "ur": "عبد اللہ بن عمر",
+      "bn": "আবদুল্লাহ ইবন উমর"
+    },
+    "أنس أن النبي صلى الله عليه وسلم رأى شيخا يهادى بين ابنيه، فقال: «ما بال هذا؟» قالوا: نذر أن يمشي،": {
+      "en": "Anas",
+      "fr": "Anas",
+      "tr": "Enes",
+      "id": "Anas",
+      "ur": "انس",
+      "bn": "আনাস"
+    },
+    "أبي العجفاء السلمي": {
+      "en": "Abu al-Ajfa' as-Sulami",
+      "fr": "Abou al-'Ajfâ' as-Soulamî",
+      "tr": "Ebü'l-Acfâ es-Sülemî",
+      "id": "Abul Ajfa' as-Sulami",
+      "ur": "ابو العجفاء السلمی",
+      "bn": "আবুল আজফা আস-সুলামি"
+    },
+    "معاذ بن عبد الله بن خبيب عن أبيه عن عمه، وهو يسار بن عبد الله الجهني،": {
+      "en": "Mu'adh ibn Abdullah ibn Khubayb, from his father, from his uncle Yasar ibn Abdullah al-Juhani",
+      "fr": "Mou'âdh ibn Abdallah ibn Khoubayb, d'après son père, d'après l'oncle de celui-ci, Yasâr ibn Abdallah al-Jouhanî",
+      "tr": "Muâz bin Abdullah bin Hubeyb, babasından, o da amcası Yesâr bin Abdullah el-Cühenî'den",
+      "id": "Mu'adz bin Abdullah bin Khubaib, dari ayahnya, dari pamannya, Yasar bin Abdullah al-Juhani",
+      "ur": "معاذ بن عبد اللہ بن خبیب، اپنے والد سے، وہ اپنے چچا یسار بن عبد اللہ الجہنی سے",
+      "bn": "মুআয ইবন আবদুল্লাহ ইবন খুবাইব, তাঁর পিতা থেকে, তিনি তাঁর চাচা ইয়াসার ইবন আবদুল্লাহ আল-জুহানি থেকে"
+    },
+    "جابر بن عبد الله أن النبي صلى الله عليه وسلم": {
+      "en": "Jabir ibn Abdullah",
+      "fr": "Jâbir ibn Abdallah",
+      "tr": "Câbir bin Abdullah",
+      "id": "Jabir bin Abdullah",
+      "ur": "جابر بن عبد اللہ",
+      "bn": "জাবির ইবন আবদুল্লাহ"
+    },
+    "أبي شريح": {
+      "en": "Abu Shurayh",
+      "fr": "Abou Chourayh",
+      "tr": "Ebû Şüreyh",
+      "id": "Abu Syuraih",
+      "ur": "ابو شریح",
+      "bn": "আবু শুরাইহ"
+    },
+    "كعب بن مالك أنه": {
+      "en": "Ka'b ibn Malik",
+      "fr": "Ka'b ibn Mâlik",
+      "tr": "Kâ'b bin Mâlik",
+      "id": "Ka'b bin Malik",
+      "ur": "کعب بن مالک",
+      "bn": "কাব ইবন মালিক"
+    },
+    "أنس بن مالك عن مالك بن صعصعة": {
+      "en": "Anas ibn Malik, from Malik ibn Sa'sa'ah",
+      "fr": "Anas ibn Mâlik, d'après Mâlik ibn Sa'sa'a",
+      "tr": "Enes bin Mâlik, Mâlik bin Sa'saa'dan",
+      "id": "Anas bin Malik, dari Malik bin Sha'sha'ah",
+      "ur": "انس بن مالک، مالک بن صعصعہ سے",
+      "bn": "আনাস ইবন মালিক, মালিক ইবন সাসাআ থেকে"
+    },
+    "أنس بن مالك أن رسول الله صلى الله عليه وسلم": {
+      "en": "Anas ibn Malik",
+      "fr": "Anas ibn Mâlik",
+      "tr": "Enes bin Mâlik",
+      "id": "Anas bin Malik",
+      "ur": "انس بن مالک",
+      "bn": "আনাস ইবন মালিক"
+    },
+    "سراقة بن جعشم": {
+      "en": "Suraqah ibn Ju'shum",
+      "fr": "Sourâqa ibn Jou'choum",
+      "tr": "Sürâka bin Cu'şüm",
+      "id": "Suraqah bin Ju'syum",
+      "ur": "سراقہ بن جعشم",
+      "bn": "সুরাকা ইবন জুশুম"
+    },
+    "عبد الله بن عباس أن علي بن أبي طالب": {
+      "en": "Abdullah ibn Abbas",
+      "fr": "Abdallah ibn 'Abbâs",
+      "tr": "Abdullah bin Abbâs",
+      "id": "Abdullah bin Abbas",
+      "ur": "عبد اللہ بن عباس",
+      "bn": "আবদুল্লাহ ইবন আব্বাস"
+    },
+    "أنس بن مالك: أن النبي صلى الله عليه وسلم وأبا بكر وعمر": {
+      "en": "Anas ibn Malik",
+      "fr": "Anas ibn Mâlik",
+      "tr": "Enes bin Mâlik",
+      "id": "Anas bin Malik",
+      "ur": "انس بن مالک",
+      "bn": "আনাস ইবন মালিক"
+    },
+    "أبي مالك الحارث بن عاصم الأشعري": {
+      "en": "Abu Malik al-Harith ibn Asim al-Ash'ari",
+      "fr": "Abou Mâlik al-Hârith ibn 'Âsim al-Ach'arî",
+      "tr": "Ebû Mâlik el-Hâris bin Âsım el-Eş'arî",
+      "id": "Abu Malik al-Harits bin Ashim al-Asy'ari",
+      "ur": "ابو مالک الحارث بن عاصم الاشعری",
+      "bn": "আবু মালিক আল-হারিস ইবন আসিম আল-আশআরি"
+    }
+  }
+}

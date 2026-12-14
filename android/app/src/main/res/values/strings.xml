@@ -1,14 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Default (English): used for every phone language the app has no folder for. Arabic is in values-ar. -->
 <resources>
-    <string name="app_name">محراب</string>
-    <string name="title_activity_main">محراب</string>
-    <string name="package_name">com.mihrab.mobile</string>
-    <string name="custom_url_scheme">com.mihrab.mobile</string>
-    <string name="prayer_widget_description">محراب: الصلاة القادمة وموعدها والوقت المتبقي من المواقيت المحفوظة.</string>
-    <string name="widget_preview">محراب · معاينة</string>
-    <string name="widget_next_prayer">الصلاة القادمة</string>
-    <string name="widget_example_prayer">صلاة الظهر</string>
-    <string name="widget_remaining">الوقت المتبقي</string>
-    <string name="widget_elapsed">مضى على الأذان</string>
-    <string name="widget_refresh">افتح محراب لتحديث المواقيت</string>
+    <string name="app_name">Mihrab</string>
+    <string name="prayer_widget_description">Mihrab: the next prayer, its time and the time left, from your saved prayer times.</string>
+    <string name="widget_preview">Mihrab · preview</string>
+    <string name="widget_next_prayer">Next prayer</string>
+    <string name="widget_example_prayer">Dhuhr</string>
+    <string name="widget_remaining">Time left</string>
+    <string name="widget_elapsed">Since adhan</string>
+    <string name="widget_refresh">Open Mihrab to update the times</string>
+    <string name="channel_adhan">Adhan</string>
+    <string name="channel_visible">Mihrab reminders</string>
+    <string name="channel_quiet">Quiet alerts</string>
+    <string name="notif_summary">Mihrab alerts</string>
+    <string name="widget_name_prayer">Prayer times</string>
+    <string name="widget_name_prayer_small">Next prayer</string>
+    <string name="widget_name_prayer_large">Prayer times (large)</string>
+    <string name="widget_name_tasbih">Tasbih</string>
+    <string name="widget_name_zakat">Zakat</string>
+    <string name="widget_tasbih_description">Mihrab: count tasbih with a tap.</string>
+    <string name="widget_zakat_description">Mihrab: days left until your hawl completes.</string>
+    <string name="widget_open_app">Open the app</string>
+    <string name="widget_reset">Reset</string>
+    <string name="widget_zakat_hawl">Zakat day</string>
+    <string name="widget_zakat_none">Set your zakat day in the app</string>
 </resources>

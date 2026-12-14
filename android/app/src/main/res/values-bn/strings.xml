@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="prayer_widget_description">মিহরাব: পরবর্তী নামাজ, এর সময় এবং সংরক্ষিত সময় থেকে বাকি সময়।</string>
-    <string name="widget_preview">মিহরাব · পূর্বরূপ</string>
-    <string name="widget_next_prayer">পরবর্তী প্রার্থনা</string>
-    <string name="widget_example_prayer">যোহর নামাজ</string>
-    <string name="widget_remaining">বাকি সময়</string>
-    <string name="widget_elapsed">আযানের পর সময় অতিক্রান্ত</string>
-    <string name="widget_refresh">নামাজের সময় আপডেট করতে মিহরাব খুলুন</string>
+    <!-- The name is not translated, only written in the language's script. -->
     <string name="app_name">মিহরাব</string>
-    <string name="title_activity_main">মিহরাব</string>
+    <string name="widget_name_prayer">নামাজের সময়</string>
+    <string name="widget_name_prayer_small">পরবর্তী নামাজ</string>
+    <string name="widget_name_prayer_large">নামাজের সময় (বড়)</string>
+    <string name="widget_name_tasbih">তাসবিহ</string>
+    <string name="widget_name_zakat">যাকাত</string>
+    <string name="widget_tasbih_description">মিহরাব: এক স্পর্শে তাসবিহ গুনুন।</string>
+    <string name="widget_zakat_description">মিহরাব: হাওল পূর্ণ হতে বাকি দিন।</string>
+    <string name="widget_open_app">অ্যাপ খুলুন</string>
+    <string name="widget_reset">রিসেট</string>
+    <string name="widget_zakat_hawl">যাকাতের দিন</string>
+    <string name="widget_zakat_none">অ্যাপে আপনার যাকাতের দিন ঠিক করুন</string>
 </resources>

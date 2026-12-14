@@ -1,0 +1,7873 @@
+{
+ "version": "nabra-intent-1",
+ "irSchema": "nabra-ir-1",
+ "validateStub": "valid -> {valid:true}; invalid -> {valid:false, diagnostic:\"stub: rejected \"+code.length}",
+ "cases": [
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر كل آية 3 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat each all ayah = 3",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر الآية 5 خمس مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 5 = 5",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 5,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 5
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 5,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 5
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر الآية 5 خمس مرات",
+   "validate": "invalid",
+   "reply": {
+    "kind": "invalid",
+    "lang": "ar",
+    "code": "repeat ayah 5 = 5",
+    "message": "لم يجتز الكود المقترح فحص المحلل: stub: rejected 17",
+    "pending": null,
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 5,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 5
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    }
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 5,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 5
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر السورة مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي السورة تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر كل صفحة 3 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat each all page = 3",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "page",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "page",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر سورة الملك 3 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "السورة 67 ليست ضمن وردك الحالي.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "surah",
+      "from": null,
+      "to": null,
+      "surahAbs": 67,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر من الآية 1 إلى الآية 10 ثلاث مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 1..10 = 3",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:\n\nالآيات 1–10 تُكرَّر كمقطع واحد متتابع.",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 1,
+       "to": 10,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [
+     {
+      "label": "كل آية على حدة",
+      "alternative": {
+       "schema": "nabra-ir-1",
+       "intent": "code_new",
+       "rules": [
+        {
+         "op": "repeat",
+         "unit": "ayah",
+         "from": 1,
+         "to": 10,
+         "surahAbs": null,
+         "all": false,
+         "relative": false,
+         "each": true,
+         "container": null,
+         "clip": false,
+         "count": 3
+        }
+       ],
+       "speed": null,
+       "speedTarget": null,
+       "automatic": false,
+       "bounds": null,
+       "missing": [],
+       "numbering": "auto"
+      }
+     }
+    ],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 1,
+      "to": 10,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر كل ربع مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat each all rub = 2",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "rub",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "rub",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر الحزب مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي الحزب تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر الآية العاشرة عشر مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 10 = 10",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 10,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 10
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 10,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 10
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "أبطئ السرعة إلى 0.75",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "set speed = 0.75",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [],
+     "speed": 0.75,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "speed": 0.75,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "السرعة 1.25 لسورة النبأ",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "السورة 78 ليست ضمن وردك الحالي.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "speed": 1.25,
+    "speedTarget": {
+     "unit": "surah",
+     "from": null,
+     "to": null,
+     "surahAbs": 78
+    },
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "توقف 5 ثواني بعد كل آية",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "pause between each all ayah = 5s",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "pause_between",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "each": true,
+       "all": true,
+       "container": null,
+       "seconds": 5
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "pause_between",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "each": true,
+      "all": true,
+      "container": null,
+      "seconds": 5
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر كل آية",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "كم مرة تريد التكرار؟ (من 1 إلى 10)",
+    "pending": {
+     "type": "count",
+     "scopeId": "hafs:surah:7:292",
+     "ir": {
+      "schema": "nabra-ir-1",
+      "intent": "code_new",
+      "rules": [
+       {
+        "op": "repeat",
+        "unit": "ayah",
+        "from": null,
+        "to": null,
+        "surahAbs": null,
+        "all": true,
+        "relative": false,
+        "each": true,
+        "container": null,
+        "clip": false,
+        "count": null
+       }
+      ],
+      "speed": null,
+      "speedTarget": null,
+      "automatic": false,
+      "bounds": null,
+      "missing": [
+       "count"
+      ],
+      "numbering": "auto"
+     }
+    }
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": null
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [
+     "count"
+    ],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "لم أتمكن من تحديد المطلوب بدقة. اذكر الوحدة ورقمها وعدد التكرار، مثل: «كرر الصفحة 3 مرتين» أو «كرر الآيات 1 إلى 5 من سورة الملك 3 مرات».",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "count"
+    ]
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر الآية 400 مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 400 = 2",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 400,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 400,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر سورة الجمر مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي السورة تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر كل آية ثلاث مرات ثم السورة مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي السورة تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "repeat each ayah 3 times",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "repeat each all ayah = 3",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "repeat each ayah 3 times",
+   "validate": "invalid",
+   "reply": {
+    "kind": "invalid",
+    "lang": "en",
+    "code": "repeat each all ayah = 3",
+    "message": "The proposed code did not pass the parser: stub: rejected 24",
+    "pending": null,
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    }
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "repeat surah al-mulk twice",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "en",
+    "message": "Which surah do you mean? Please give its number.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "repeat ayah 5 in page 2 = 4",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "en",
+    "message": "Number 2 could mean page 2 of your Wird or page 2 of the Mushaf. Which one?",
+    "pending": {
+     "type": "numbering",
+     "scopeId": "hafs:surah:7:292",
+     "ir": {
+      "schema": "nabra-ir-1",
+      "intent": "code_new",
+      "rules": [
+       {
+        "op": "repeat",
+        "unit": "ayah",
+        "from": 5,
+        "to": null,
+        "surahAbs": null,
+        "all": false,
+        "relative": false,
+        "each": false,
+        "container": {
+         "unit": "page",
+         "from": 2,
+         "surahAbs": null
+        },
+        "clip": false,
+        "count": 4
+       }
+      ],
+      "speed": null,
+      "speedTarget": null,
+      "automatic": false,
+      "bounds": null,
+      "missing": [],
+      "numbering": "auto"
+     }
+    },
+    "suggestions": [
+     {
+      "label": "page 2 of my Wird",
+      "prompt": "page 2 of my Wird (relative)"
+     },
+     {
+      "label": "page 2 of the Mushaf",
+      "prompt": "page 2 of the Mushaf (absolute)"
+     }
+    ]
+   },
+   "error": null,
+   "follow": {
+    "text": "page 2 of my Wird",
+    "reply": null
+   },
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 5,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": {
+       "unit": "page",
+       "from": 2,
+       "surahAbs": null
+      },
+      "clip": false,
+      "count": 4
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "set speed to 1.5",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "set speed = 1.5",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [],
+     "speed": 1.5,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "speed": 1.5,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "pause 2 seconds after each ayah",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "pause between each all ayah = 2s",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "pause_between",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "each": true,
+       "all": true,
+       "container": null,
+       "seconds": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "pause_between",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "each": true,
+      "all": true,
+      "container": null,
+      "seconds": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "repeat every page twice",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "repeat each all page = 2",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "page",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "page",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر الصفحة الثانية 4 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "الرقم 2 يحتمل الصفحة 2 من وردك أو الصفحة 2 في المصحف. أيهما تقصد؟",
+    "pending": {
+     "type": "numbering",
+     "scopeId": "hafs:surah:7:292",
+     "ir": {
+      "schema": "nabra-ir-1",
+      "intent": "code_new",
+      "rules": [
+       {
+        "op": "repeat",
+        "unit": "page",
+        "from": 2,
+        "to": null,
+        "surahAbs": null,
+        "all": false,
+        "relative": false,
+        "each": false,
+        "container": null,
+        "clip": false,
+        "count": 4
+       }
+      ],
+      "speed": null,
+      "speedTarget": null,
+      "automatic": false,
+      "bounds": null,
+      "missing": [],
+      "numbering": "auto"
+     }
+    },
+    "suggestions": [
+     {
+      "label": "الصفحة 2 من الوردي",
+      "prompt": "الصفحة 2 من الوردي (relative)"
+     },
+     {
+      "label": "الصفحة 2 في المصحف",
+      "prompt": "الصفحة 2 في المصحف (absolute)"
+     }
+    ]
+   },
+   "error": null,
+   "follow": {
+    "text": "الصفحة 2 من الوردي",
+    "reply": null
+   },
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "page",
+      "from": 2,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 4
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر الآية الأولى من كل صفحة مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "لم أتمكن من تحديد المطلوب بدقة. اذكر الوحدة ورقمها وعدد التكرار، مثل: «كرر الصفحة 3 مرتين» أو «كرر الآيات 1 إلى 5 من سورة الملك 3 مرات».",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "count"
+    ]
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "إلغاء",
+   "validate": "valid",
+   "reply": null,
+   "error": null,
+   "follow": null,
+   "ir": null
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "مرحبا",
+   "validate": "valid",
+   "reply": null,
+   "error": null,
+   "follow": null,
+   "ir": null
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "ما حكم النون الساكنة",
+   "validate": "valid",
+   "reply": null,
+   "error": null,
+   "follow": null,
+   "ir": null
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر آخر آية في السورة 7 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي الآية تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "كرر الآيات 3 4 5 مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "لم أتمكن من تحديد المطلوب بدقة. اذكر الوحدة ورقمها وعدد التكرار، مثل: «كرر الصفحة 3 مرتين» أو «كرر الآيات 1 إلى 5 من سورة الملك 3 مرات».",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "count"
+    ]
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "répète chaque verset 3 fois",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "fr",
+    "code": "repeat each all ayah = 3",
+    "message": "Voici un code proposé pour le Wird actuel ; il a passé l’analyseur :",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_baqarah",
+   "text": "her ayeti 3 kez tekrarla",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "tr",
+    "code": "repeat each all ayah = 3",
+    "message": "Mevcut vird için önerilen kod; ayrıştırıcıdan geçti:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر كل آية 3 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat each all ayah = 3",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر الآية 5 خمس مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 5 = 5",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 5,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 5
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 5,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 5
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر الآية 5 خمس مرات",
+   "validate": "invalid",
+   "reply": {
+    "kind": "invalid",
+    "lang": "ar",
+    "code": "repeat ayah 5 = 5",
+    "message": "لم يجتز الكود المقترح فحص المحلل: stub: rejected 17",
+    "pending": null,
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 5,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 5
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    }
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 5,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 5
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر السورة مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي السورة تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر كل صفحة 3 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat each all page = 3",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "page",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "page",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر سورة الملك 3 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat surah 1 = 3",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:\n\nسورة الملك هي السورة 1 في وردك.",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "surah",
+       "from": null,
+       "to": null,
+       "surahAbs": 67,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "surah",
+      "from": null,
+      "to": null,
+      "surahAbs": 67,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر من الآية 1 إلى الآية 10 ثلاث مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 1..10 = 3",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:\n\nالآيات 1–10 تُكرَّر كمقطع واحد متتابع.",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 1,
+       "to": 10,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [
+     {
+      "label": "كل آية على حدة",
+      "alternative": {
+       "schema": "nabra-ir-1",
+       "intent": "code_new",
+       "rules": [
+        {
+         "op": "repeat",
+         "unit": "ayah",
+         "from": 1,
+         "to": 10,
+         "surahAbs": null,
+         "all": false,
+         "relative": false,
+         "each": true,
+         "container": null,
+         "clip": false,
+         "count": 3
+        }
+       ],
+       "speed": null,
+       "speedTarget": null,
+       "automatic": false,
+       "bounds": null,
+       "missing": [],
+       "numbering": "auto"
+      }
+     }
+    ],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 1,
+      "to": 10,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر كل ربع مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat each all rub = 2",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "rub",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "rub",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر الحزب مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي الحزب تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر الآية العاشرة عشر مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 10 = 10",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 10,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 10
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 10,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 10
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "أبطئ السرعة إلى 0.75",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "set speed = 0.75",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [],
+     "speed": 0.75,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "speed": 0.75,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "السرعة 1.25 لسورة النبأ",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "set surah 12 speed = 1.25",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [],
+     "speed": 1.25,
+     "speedTarget": {
+      "unit": "surah",
+      "from": null,
+      "to": null,
+      "surahAbs": 78
+     },
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "speed": 1.25,
+    "speedTarget": {
+     "unit": "surah",
+     "from": null,
+     "to": null,
+     "surahAbs": 78
+    },
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "توقف 5 ثواني بعد كل آية",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "pause between each all ayah = 5s",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "pause_between",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "each": true,
+       "all": true,
+       "container": null,
+       "seconds": 5
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "pause_between",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "each": true,
+      "all": true,
+      "container": null,
+      "seconds": 5
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر كل آية",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "كم مرة تريد التكرار؟ (من 1 إلى 10)",
+    "pending": {
+     "type": "count",
+     "scopeId": "hafs:surah:5241:5711",
+     "ir": {
+      "schema": "nabra-ir-1",
+      "intent": "code_new",
+      "rules": [
+       {
+        "op": "repeat",
+        "unit": "ayah",
+        "from": null,
+        "to": null,
+        "surahAbs": null,
+        "all": true,
+        "relative": false,
+        "each": true,
+        "container": null,
+        "clip": false,
+        "count": null
+       }
+      ],
+      "speed": null,
+      "speedTarget": null,
+      "automatic": false,
+      "bounds": null,
+      "missing": [
+       "count"
+      ],
+      "numbering": "auto"
+     }
+    }
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": null
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [
+     "count"
+    ],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "لم أتمكن من تحديد المطلوب بدقة. اذكر الوحدة ورقمها وعدد التكرار، مثل: «كرر الصفحة 3 مرتين» أو «كرر الآيات 1 إلى 5 من سورة الملك 3 مرات».",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "count"
+    ]
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر الآية 400 مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 400 = 2",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 400,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 400,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر سورة الجمر مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي السورة تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر كل آية ثلاث مرات ثم السورة مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي السورة تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "repeat each ayah 3 times",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "repeat each all ayah = 3",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "repeat each ayah 3 times",
+   "validate": "invalid",
+   "reply": {
+    "kind": "invalid",
+    "lang": "en",
+    "code": "repeat each all ayah = 3",
+    "message": "The proposed code did not pass the parser: stub: rejected 24",
+    "pending": null,
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    }
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "repeat surah al-mulk twice",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "en",
+    "message": "Which surah do you mean? Please give its number.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "repeat ayah 5 in page 2 = 4",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "repeat ayah 5 in page 2 = 4",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 5,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": {
+        "unit": "page",
+        "from": 2,
+        "surahAbs": null
+       },
+       "clip": false,
+       "count": 4
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 5,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": {
+       "unit": "page",
+       "from": 2,
+       "surahAbs": null
+      },
+      "clip": false,
+      "count": 4
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "set speed to 1.5",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "set speed = 1.5",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [],
+     "speed": 1.5,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "speed": 1.5,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "pause 2 seconds after each ayah",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "pause between each all ayah = 2s",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "pause_between",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "each": true,
+       "all": true,
+       "container": null,
+       "seconds": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "pause_between",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "each": true,
+      "all": true,
+      "container": null,
+      "seconds": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "repeat every page twice",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "repeat each all page = 2",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "page",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "page",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر الصفحة الثانية 4 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat page 2 = 4",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "page",
+       "from": 2,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 4
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "page",
+      "from": 2,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 4
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر الآية الأولى من كل صفحة مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "لم أتمكن من تحديد المطلوب بدقة. اذكر الوحدة ورقمها وعدد التكرار، مثل: «كرر الصفحة 3 مرتين» أو «كرر الآيات 1 إلى 5 من سورة الملك 3 مرات».",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "count"
+    ]
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "إلغاء",
+   "validate": "valid",
+   "reply": null,
+   "error": null,
+   "follow": null,
+   "ir": null
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "مرحبا",
+   "validate": "valid",
+   "reply": null,
+   "error": null,
+   "follow": null,
+   "ir": null
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "ما حكم النون الساكنة",
+   "validate": "valid",
+   "reply": null,
+   "error": null,
+   "follow": null,
+   "ir": null
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر آخر آية في السورة 7 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي الآية تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "كرر الآيات 3 4 5 مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "لم أتمكن من تحديد المطلوب بدقة. اذكر الوحدة ورقمها وعدد التكرار، مثل: «كرر الصفحة 3 مرتين» أو «كرر الآيات 1 إلى 5 من سورة الملك 3 مرات».",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "count"
+    ]
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "répète chaque verset 3 fois",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "fr",
+    "code": "repeat each all ayah = 3",
+    "message": "Voici un code proposé pour le Wird actuel ; il a passé l’analyseur :",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "surah_mulk_to_naba",
+   "text": "her ayeti 3 kez tekrarla",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "tr",
+    "code": "repeat each all ayah = 3",
+    "message": "Mevcut vird için önerilen kod; ayrıştırıcıdan geçti:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر كل آية 3 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat each all ayah = 3",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر الآية 5 خمس مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 5 = 5",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 5,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 5
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 5,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 5
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر الآية 5 خمس مرات",
+   "validate": "invalid",
+   "reply": {
+    "kind": "invalid",
+    "lang": "ar",
+    "code": "repeat ayah 5 = 5",
+    "message": "لم يجتز الكود المقترح فحص المحلل: stub: rejected 17",
+    "pending": null,
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 5,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 5
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    }
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 5,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 5
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر السورة مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي السورة تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر كل صفحة 3 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat each all page = 3",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "page",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "page",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر سورة الملك 3 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "السورة 67 ليست ضمن وردك الحالي.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "surah",
+      "from": null,
+      "to": null,
+      "surahAbs": 67,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر من الآية 1 إلى الآية 10 ثلاث مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 1..10 = 3",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:\n\nالآيات 1–10 تُكرَّر كمقطع واحد متتابع.",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 1,
+       "to": 10,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [
+     {
+      "label": "كل آية على حدة",
+      "alternative": {
+       "schema": "nabra-ir-1",
+       "intent": "code_new",
+       "rules": [
+        {
+         "op": "repeat",
+         "unit": "ayah",
+         "from": 1,
+         "to": 10,
+         "surahAbs": null,
+         "all": false,
+         "relative": false,
+         "each": true,
+         "container": null,
+         "clip": false,
+         "count": 3
+        }
+       ],
+       "speed": null,
+       "speedTarget": null,
+       "automatic": false,
+       "bounds": null,
+       "missing": [],
+       "numbering": "auto"
+      }
+     }
+    ],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 1,
+      "to": 10,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر كل ربع مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat each all rub = 2",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "rub",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "rub",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر الحزب مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي الحزب تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر الآية العاشرة عشر مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 10 = 10",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 10,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 10
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 10,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 10
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "أبطئ السرعة إلى 0.75",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "set speed = 0.75",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [],
+     "speed": 0.75,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "speed": 0.75,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "السرعة 1.25 لسورة النبأ",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "set surah 1 speed = 1.25",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [],
+     "speed": 1.25,
+     "speedTarget": {
+      "unit": "surah",
+      "from": null,
+      "to": null,
+      "surahAbs": 78
+     },
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "speed": 1.25,
+    "speedTarget": {
+     "unit": "surah",
+     "from": null,
+     "to": null,
+     "surahAbs": 78
+    },
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "توقف 5 ثواني بعد كل آية",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "pause between each all ayah = 5s",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "pause_between",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "each": true,
+       "all": true,
+       "container": null,
+       "seconds": 5
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "pause_between",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "each": true,
+      "all": true,
+      "container": null,
+      "seconds": 5
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر كل آية",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "كم مرة تريد التكرار؟ (من 1 إلى 10)",
+    "pending": {
+     "type": "count",
+     "scopeId": "hafs:juz:5672:6235",
+     "ir": {
+      "schema": "nabra-ir-1",
+      "intent": "code_new",
+      "rules": [
+       {
+        "op": "repeat",
+        "unit": "ayah",
+        "from": null,
+        "to": null,
+        "surahAbs": null,
+        "all": true,
+        "relative": false,
+        "each": true,
+        "container": null,
+        "clip": false,
+        "count": null
+       }
+      ],
+      "speed": null,
+      "speedTarget": null,
+      "automatic": false,
+      "bounds": null,
+      "missing": [
+       "count"
+      ],
+      "numbering": "auto"
+     }
+    }
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": null
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [
+     "count"
+    ],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "لم أتمكن من تحديد المطلوب بدقة. اذكر الوحدة ورقمها وعدد التكرار، مثل: «كرر الصفحة 3 مرتين» أو «كرر الآيات 1 إلى 5 من سورة الملك 3 مرات».",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "count"
+    ]
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر الآية 400 مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 400 = 2",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 400,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 400,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر سورة الجمر مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي السورة تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر كل آية ثلاث مرات ثم السورة مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي السورة تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "repeat each ayah 3 times",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "repeat each all ayah = 3",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "repeat each ayah 3 times",
+   "validate": "invalid",
+   "reply": {
+    "kind": "invalid",
+    "lang": "en",
+    "code": "repeat each all ayah = 3",
+    "message": "The proposed code did not pass the parser: stub: rejected 24",
+    "pending": null,
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    }
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "repeat surah al-mulk twice",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "en",
+    "message": "Which surah do you mean? Please give its number.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "repeat ayah 5 in page 2 = 4",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "repeat ayah 5 in page 2 = 4",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 5,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": {
+        "unit": "page",
+        "from": 2,
+        "surahAbs": null
+       },
+       "clip": false,
+       "count": 4
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 5,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": {
+       "unit": "page",
+       "from": 2,
+       "surahAbs": null
+      },
+      "clip": false,
+      "count": 4
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "set speed to 1.5",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "set speed = 1.5",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [],
+     "speed": 1.5,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "speed": 1.5,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "pause 2 seconds after each ayah",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "pause between each all ayah = 2s",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "pause_between",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "each": true,
+       "all": true,
+       "container": null,
+       "seconds": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "pause_between",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "each": true,
+      "all": true,
+      "container": null,
+      "seconds": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "repeat every page twice",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "repeat each all page = 2",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "page",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "page",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر الصفحة الثانية 4 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat page 2 = 4",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "page",
+       "from": 2,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 4
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "page",
+      "from": 2,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 4
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر الآية الأولى من كل صفحة مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "لم أتمكن من تحديد المطلوب بدقة. اذكر الوحدة ورقمها وعدد التكرار، مثل: «كرر الصفحة 3 مرتين» أو «كرر الآيات 1 إلى 5 من سورة الملك 3 مرات».",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "count"
+    ]
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "إلغاء",
+   "validate": "valid",
+   "reply": null,
+   "error": null,
+   "follow": null,
+   "ir": null
+  },
+  {
+   "wird": "juz_30",
+   "text": "مرحبا",
+   "validate": "valid",
+   "reply": null,
+   "error": null,
+   "follow": null,
+   "ir": null
+  },
+  {
+   "wird": "juz_30",
+   "text": "ما حكم النون الساكنة",
+   "validate": "valid",
+   "reply": null,
+   "error": null,
+   "follow": null,
+   "ir": null
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر آخر آية في السورة 7 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي الآية تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "كرر الآيات 3 4 5 مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "لم أتمكن من تحديد المطلوب بدقة. اذكر الوحدة ورقمها وعدد التكرار، مثل: «كرر الصفحة 3 مرتين» أو «كرر الآيات 1 إلى 5 من سورة الملك 3 مرات».",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "count"
+    ]
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "répète chaque verset 3 fois",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "fr",
+    "code": "repeat each all ayah = 3",
+    "message": "Voici un code proposé pour le Wird actuel ; il a passé l’analyseur :",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "juz_30",
+   "text": "her ayeti 3 kez tekrarla",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "tr",
+    "code": "repeat each all ayah = 3",
+    "message": "Mevcut vird için önerilen kod; ayrıştırıcıdan geçti:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر كل آية 3 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat each all ayah = 3",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر الآية 5 خمس مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 5 = 5",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 5,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 5
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 5,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 5
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر الآية 5 خمس مرات",
+   "validate": "invalid",
+   "reply": {
+    "kind": "invalid",
+    "lang": "ar",
+    "code": "repeat ayah 5 = 5",
+    "message": "لم يجتز الكود المقترح فحص المحلل: stub: rejected 17",
+    "pending": null,
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 5,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 5
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    }
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 5,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 5
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر السورة مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي السورة تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر كل صفحة 3 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat each all page = 3",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "page",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "page",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر سورة الملك 3 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "السورة 67 ليست ضمن وردك الحالي.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "surah",
+      "from": null,
+      "to": null,
+      "surahAbs": 67,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر من الآية 1 إلى الآية 10 ثلاث مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 1..10 = 3",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:\n\nالآيات 1–10 تُكرَّر كمقطع واحد متتابع.",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 1,
+       "to": 10,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [
+     {
+      "label": "كل آية على حدة",
+      "alternative": {
+       "schema": "nabra-ir-1",
+       "intent": "code_new",
+       "rules": [
+        {
+         "op": "repeat",
+         "unit": "ayah",
+         "from": 1,
+         "to": 10,
+         "surahAbs": null,
+         "all": false,
+         "relative": false,
+         "each": true,
+         "container": null,
+         "clip": false,
+         "count": 3
+        }
+       ],
+       "speed": null,
+       "speedTarget": null,
+       "automatic": false,
+       "bounds": null,
+       "missing": [],
+       "numbering": "auto"
+      }
+     }
+    ],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 1,
+      "to": 10,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر كل ربع مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat each all rub = 2",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "rub",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "rub",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر الحزب مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي الحزب تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر الآية العاشرة عشر مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 10 = 10",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 10,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 10
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 10,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 10
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "أبطئ السرعة إلى 0.75",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "set speed = 0.75",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [],
+     "speed": 0.75,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "speed": 0.75,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "السرعة 1.25 لسورة النبأ",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "السورة 78 ليست ضمن وردك الحالي.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "speed": 1.25,
+    "speedTarget": {
+     "unit": "surah",
+     "from": null,
+     "to": null,
+     "surahAbs": 78
+    },
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "توقف 5 ثواني بعد كل آية",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "pause between each all ayah = 5s",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "pause_between",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "each": true,
+       "all": true,
+       "container": null,
+       "seconds": 5
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "pause_between",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "each": true,
+      "all": true,
+      "container": null,
+      "seconds": 5
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر كل آية",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "كم مرة تريد التكرار؟ (من 1 إلى 10)",
+    "pending": {
+     "type": "count",
+     "scopeId": "hafs:hizb:259:306",
+     "ir": {
+      "schema": "nabra-ir-1",
+      "intent": "code_new",
+      "rules": [
+       {
+        "op": "repeat",
+        "unit": "ayah",
+        "from": null,
+        "to": null,
+        "surahAbs": null,
+        "all": true,
+        "relative": false,
+        "each": true,
+        "container": null,
+        "clip": false,
+        "count": null
+       }
+      ],
+      "speed": null,
+      "speedTarget": null,
+      "automatic": false,
+      "bounds": null,
+      "missing": [
+       "count"
+      ],
+      "numbering": "auto"
+     }
+    }
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": null
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [
+     "count"
+    ],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "لم أتمكن من تحديد المطلوب بدقة. اذكر الوحدة ورقمها وعدد التكرار، مثل: «كرر الصفحة 3 مرتين» أو «كرر الآيات 1 إلى 5 من سورة الملك 3 مرات».",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "count"
+    ]
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر الآية 400 مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 400 = 2",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 400,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 400,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر سورة الجمر مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي السورة تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر كل آية ثلاث مرات ثم السورة مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي السورة تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "repeat each ayah 3 times",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "repeat each all ayah = 3",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "repeat each ayah 3 times",
+   "validate": "invalid",
+   "reply": {
+    "kind": "invalid",
+    "lang": "en",
+    "code": "repeat each all ayah = 3",
+    "message": "The proposed code did not pass the parser: stub: rejected 24",
+    "pending": null,
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    }
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "repeat surah al-mulk twice",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "en",
+    "message": "Which surah do you mean? Please give its number.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "repeat ayah 5 in page 2 = 4",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "repeat ayah 5 in page 2 = 4",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 5,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": {
+        "unit": "page",
+        "from": 2,
+        "surahAbs": null
+       },
+       "clip": false,
+       "count": 4
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 5,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": {
+       "unit": "page",
+       "from": 2,
+       "surahAbs": null
+      },
+      "clip": false,
+      "count": 4
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "set speed to 1.5",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "set speed = 1.5",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [],
+     "speed": 1.5,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "speed": 1.5,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "pause 2 seconds after each ayah",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "pause between each all ayah = 2s",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "pause_between",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "each": true,
+       "all": true,
+       "container": null,
+       "seconds": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "pause_between",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "each": true,
+      "all": true,
+      "container": null,
+      "seconds": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "repeat every page twice",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "repeat each all page = 2",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "page",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "page",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر الصفحة الثانية 4 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat page 2 = 4",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "page",
+       "from": 2,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 4
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "page",
+      "from": 2,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 4
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر الآية الأولى من كل صفحة مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "لم أتمكن من تحديد المطلوب بدقة. اذكر الوحدة ورقمها وعدد التكرار، مثل: «كرر الصفحة 3 مرتين» أو «كرر الآيات 1 إلى 5 من سورة الملك 3 مرات».",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "count"
+    ]
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "إلغاء",
+   "validate": "valid",
+   "reply": null,
+   "error": null,
+   "follow": null,
+   "ir": null
+  },
+  {
+   "wird": "hizb_5",
+   "text": "مرحبا",
+   "validate": "valid",
+   "reply": null,
+   "error": null,
+   "follow": null,
+   "ir": null
+  },
+  {
+   "wird": "hizb_5",
+   "text": "ما حكم النون الساكنة",
+   "validate": "valid",
+   "reply": null,
+   "error": null,
+   "follow": null,
+   "ir": null
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر آخر آية في السورة 7 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي الآية تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "كرر الآيات 3 4 5 مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "لم أتمكن من تحديد المطلوب بدقة. اذكر الوحدة ورقمها وعدد التكرار، مثل: «كرر الصفحة 3 مرتين» أو «كرر الآيات 1 إلى 5 من سورة الملك 3 مرات».",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "count"
+    ]
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "répète chaque verset 3 fois",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "fr",
+    "code": "repeat each all ayah = 3",
+    "message": "Voici un code proposé pour le Wird actuel ; il a passé l’analyseur :",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "hizb_5",
+   "text": "her ayeti 3 kez tekrarla",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "tr",
+    "code": "repeat each all ayah = 3",
+    "message": "Mevcut vird için önerilen kod; ayrıştırıcıdan geçti:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر كل آية 3 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat each all ayah = 3",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر الآية 5 خمس مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 5 = 5",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 5,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 5
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 5,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 5
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر الآية 5 خمس مرات",
+   "validate": "invalid",
+   "reply": {
+    "kind": "invalid",
+    "lang": "ar",
+    "code": "repeat ayah 5 = 5",
+    "message": "لم يجتز الكود المقترح فحص المحلل: stub: rejected 17",
+    "pending": null,
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 5,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 5
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    }
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 5,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 5
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر السورة مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي السورة تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر كل صفحة 3 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat each all page = 3",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "page",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "page",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر سورة الملك 3 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "السورة 67 ليست ضمن وردك الحالي.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "surah",
+      "from": null,
+      "to": null,
+      "surahAbs": 67,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر من الآية 1 إلى الآية 10 ثلاث مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 1..10 = 3",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:\n\nالآيات 1–10 تُكرَّر كمقطع واحد متتابع.",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 1,
+       "to": 10,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [
+     {
+      "label": "كل آية على حدة",
+      "alternative": {
+       "schema": "nabra-ir-1",
+       "intent": "code_new",
+       "rules": [
+        {
+         "op": "repeat",
+         "unit": "ayah",
+         "from": 1,
+         "to": 10,
+         "surahAbs": null,
+         "all": false,
+         "relative": false,
+         "each": true,
+         "container": null,
+         "clip": false,
+         "count": 3
+        }
+       ],
+       "speed": null,
+       "speedTarget": null,
+       "automatic": false,
+       "bounds": null,
+       "missing": [],
+       "numbering": "auto"
+      }
+     }
+    ],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 1,
+      "to": 10,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر كل ربع مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat each all rub = 2",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "rub",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "rub",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر الحزب مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي الحزب تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر الآية العاشرة عشر مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 10 = 10",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 10,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 10
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 10,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 10
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "أبطئ السرعة إلى 0.75",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "set speed = 0.75",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [],
+     "speed": 0.75,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "speed": 0.75,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "السرعة 1.25 لسورة النبأ",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "السورة 78 ليست ضمن وردك الحالي.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "speed": 1.25,
+    "speedTarget": {
+     "unit": "surah",
+     "from": null,
+     "to": null,
+     "surahAbs": 78
+    },
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "توقف 5 ثواني بعد كل آية",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "pause between each all ayah = 5s",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "pause_between",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "each": true,
+       "all": true,
+       "container": null,
+       "seconds": 5
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "pause_between",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "each": true,
+      "all": true,
+      "container": null,
+      "seconds": 5
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر كل آية",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "كم مرة تريد التكرار؟ (من 1 إلى 10)",
+    "pending": {
+     "type": "count",
+     "scopeId": "hafs:page:0:22",
+     "ir": {
+      "schema": "nabra-ir-1",
+      "intent": "code_new",
+      "rules": [
+       {
+        "op": "repeat",
+        "unit": "ayah",
+        "from": null,
+        "to": null,
+        "surahAbs": null,
+        "all": true,
+        "relative": false,
+        "each": true,
+        "container": null,
+        "clip": false,
+        "count": null
+       }
+      ],
+      "speed": null,
+      "speedTarget": null,
+      "automatic": false,
+      "bounds": null,
+      "missing": [
+       "count"
+      ],
+      "numbering": "auto"
+     }
+    }
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": null
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [
+     "count"
+    ],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "لم أتمكن من تحديد المطلوب بدقة. اذكر الوحدة ورقمها وعدد التكرار، مثل: «كرر الصفحة 3 مرتين» أو «كرر الآيات 1 إلى 5 من سورة الملك 3 مرات».",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "count"
+    ]
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر الآية 400 مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat ayah 400 = 2",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 400,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 400,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر سورة الجمر مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي السورة تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر كل آية ثلاث مرات ثم السورة مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي السورة تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "repeat each ayah 3 times",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "repeat each all ayah = 3",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "repeat each ayah 3 times",
+   "validate": "invalid",
+   "reply": {
+    "kind": "invalid",
+    "lang": "en",
+    "code": "repeat each all ayah = 3",
+    "message": "The proposed code did not pass the parser: stub: rejected 24",
+    "pending": null,
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    }
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "repeat surah al-mulk twice",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "en",
+    "message": "Which surah do you mean? Please give its number.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "repeat ayah 5 in page 2 = 4",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "repeat ayah 5 in page 2 = 4",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": 5,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": {
+        "unit": "page",
+        "from": 2,
+        "surahAbs": null
+       },
+       "clip": false,
+       "count": 4
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": 5,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": {
+       "unit": "page",
+       "from": 2,
+       "surahAbs": null
+      },
+      "clip": false,
+      "count": 4
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "set speed to 1.5",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "set speed = 1.5",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [],
+     "speed": 1.5,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "speed": 1.5,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "pause 2 seconds after each ayah",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "pause between each all ayah = 2s",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "pause_between",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "each": true,
+       "all": true,
+       "container": null,
+       "seconds": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "pause_between",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "each": true,
+      "all": true,
+      "container": null,
+      "seconds": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "repeat every page twice",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "en",
+    "code": "repeat each all page = 2",
+    "message": "Here is proposed code for the current Wird; it passed the parser:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "page",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 2
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "page",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 2
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر الصفحة الثانية 4 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "ar",
+    "code": "repeat page 2 = 4",
+    "message": "هذا كود مقترح للورد الحالي، وقد اجتاز فحص المحلل:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "page",
+       "from": 2,
+       "to": null,
+       "surahAbs": null,
+       "all": false,
+       "relative": false,
+       "each": false,
+       "container": null,
+       "clip": false,
+       "count": 4
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "page",
+      "from": 2,
+      "to": null,
+      "surahAbs": null,
+      "all": false,
+      "relative": false,
+      "each": false,
+      "container": null,
+      "clip": false,
+      "count": 4
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر الآية الأولى من كل صفحة مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "لم أتمكن من تحديد المطلوب بدقة. اذكر الوحدة ورقمها وعدد التكرار، مثل: «كرر الصفحة 3 مرتين» أو «كرر الآيات 1 إلى 5 من سورة الملك 3 مرات».",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "count"
+    ]
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "إلغاء",
+   "validate": "valid",
+   "reply": null,
+   "error": null,
+   "follow": null,
+   "ir": null
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "مرحبا",
+   "validate": "valid",
+   "reply": null,
+   "error": null,
+   "follow": null,
+   "ir": null
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "ما حكم النون الساكنة",
+   "validate": "valid",
+   "reply": null,
+   "error": null,
+   "follow": null,
+   "ir": null
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر آخر آية في السورة 7 مرات",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "أي الآية تقصد؟ اذكر رقمها.",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "unit_number"
+    ]
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "كرر الآيات 3 4 5 مرتين",
+   "validate": "valid",
+   "reply": {
+    "kind": "clarify",
+    "lang": "ar",
+    "message": "لم أتمكن من تحديد المطلوب بدقة. اذكر الوحدة ورقمها وعدد التكرار، مثل: «كرر الصفحة 3 مرتين» أو «كرر الآيات 1 إلى 5 من سورة الملك 3 مرات».",
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [],
+    "missing": [
+     "count"
+    ]
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "répète chaque verset 3 fois",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "fr",
+    "code": "repeat each all ayah = 3",
+    "message": "Voici un code proposé pour le Wird actuel ; il a passé l’analyseur :",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  },
+  {
+   "wird": "pages_1_3",
+   "text": "her ayeti 3 kez tekrarla",
+   "validate": "valid",
+   "reply": {
+    "kind": "code",
+    "lang": "tr",
+    "code": "repeat each all ayah = 3",
+    "message": "Mevcut vird için önerilen kod; ayrıştırıcıdan geçti:",
+    "ir": {
+     "schema": "nabra-ir-1",
+     "intent": "code_new",
+     "rules": [
+      {
+       "op": "repeat",
+       "unit": "ayah",
+       "from": null,
+       "to": null,
+       "surahAbs": null,
+       "all": true,
+       "relative": false,
+       "each": true,
+       "container": null,
+       "clip": false,
+       "count": 3
+      }
+     ],
+     "speed": null,
+     "speedTarget": null,
+     "automatic": false,
+     "bounds": null,
+     "missing": [],
+     "numbering": "auto"
+    },
+    "suggestions": [],
+    "pending": null
+   },
+   "error": null,
+   "follow": null,
+   "ir": {
+    "schema": "nabra-ir-1",
+    "intent": "code_new",
+    "rules": [
+     {
+      "op": "repeat",
+      "unit": "ayah",
+      "from": null,
+      "to": null,
+      "surahAbs": null,
+      "all": true,
+      "relative": false,
+      "each": true,
+      "container": null,
+      "clip": false,
+      "count": 3
+     }
+    ],
+    "speed": null,
+    "speedTarget": null,
+    "automatic": false,
+    "bounds": null,
+    "missing": [],
+    "numbering": "auto"
+   }
+  }
+ ]
+}

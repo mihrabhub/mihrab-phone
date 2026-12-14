@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="prayer_widget_description">Mihrab : Prochaine prière, son heure et le temps restant parmi les horaires enregistrés.</string>
-    <string name="widget_preview">Mihrab · Aperçu</string>
-    <string name="widget_next_prayer">Prière suivante</string>
-    <string name="widget_example_prayer">Prière de Dhohr</string>
-    <string name="widget_remaining">Temps restant</string>
-    <string name="widget_elapsed">Temps écoulé depuis l\'Adhan</string>
-    <string name="widget_refresh">Ouvrir Mihrab pour mettre à jour les horaires de prière</string>
+    <!-- The name is not translated, only written in the language's script. -->
     <string name="app_name">Mihrab</string>
-    <string name="title_activity_main">Mihrab</string>
+    <string name="widget_name_prayer">Horaires de prière</string>
+    <string name="widget_name_prayer_small">Prochaine prière</string>
+    <string name="widget_name_prayer_large">Horaires de prière (grand)</string>
+    <string name="widget_name_tasbih">Tasbih</string>
+    <string name="widget_name_zakat">Zakat</string>
+    <string name="widget_tasbih_description">Mihrab : comptez le tasbih d’un toucher.</string>
+    <string name="widget_zakat_description">Mihrab : jours restants avant la fin du hawl.</string>
+    <string name="widget_open_app">Ouvrir l’app</string>
+    <string name="widget_reset">Remettre à zéro</string>
+    <string name="widget_zakat_hawl">Jour de zakat</string>
+    <string name="widget_zakat_none">Fixez votre jour de zakat dans l’app</string>
 </resources>

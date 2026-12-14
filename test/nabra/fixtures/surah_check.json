@@ -1,0 +1,444 @@
+{
+ "version": "surah-check-2",
+ "limits": {
+  "juz": 30,
+  "hizb": 60,
+  "rub": 240,
+  "page": 604,
+  "surah": 114,
+  "ayahs": [
+   7,
+   286,
+   200,
+   176,
+   120,
+   165,
+   206,
+   75,
+   129,
+   109,
+   123,
+   111,
+   43,
+   52,
+   99,
+   128,
+   111,
+   110,
+   98,
+   135,
+   112,
+   78,
+   118,
+   64,
+   77,
+   227,
+   93,
+   88,
+   69,
+   60,
+   34,
+   30,
+   73,
+   54,
+   45,
+   83,
+   182,
+   88,
+   75,
+   85,
+   54,
+   53,
+   89,
+   59,
+   37,
+   35,
+   38,
+   29,
+   18,
+   45,
+   60,
+   49,
+   62,
+   55,
+   78,
+   96,
+   29,
+   22,
+   24,
+   13,
+   14,
+   11,
+   11,
+   18,
+   12,
+   12,
+   30,
+   52,
+   52,
+   44,
+   28,
+   28,
+   20,
+   56,
+   40,
+   31,
+   50,
+   40,
+   46,
+   42,
+   29,
+   19,
+   36,
+   25,
+   22,
+   17,
+   19,
+   26,
+   30,
+   20,
+   15,
+   21,
+   11,
+   8,
+   8,
+   19,
+   5,
+   8,
+   8,
+   11,
+   11,
+   8,
+   3,
+   9,
+   5,
+   4,
+   7,
+   3,
+   6,
+   3,
+   5,
+   4,
+   5,
+   6
+  ]
+ },
+ "cases": [
+  {
+   "text": "سورة الجمر",
+   "lang": "ar",
+   "out": {
+    "reason": "near",
+    "word": "الجمر",
+    "suggestions": [
+     "الزمر",
+     "القمر",
+     "الحجر"
+    ],
+    "message": "لا توجد سورة باسم «الجمر» في المصحف الكريم. هل تقصد: الزمر، القمر، الحجر؟"
+   }
+  },
+  {
+   "text": "سورة الرحمان",
+   "lang": "ar",
+   "out": null
+  },
+  {
+   "text": "سورة 120",
+   "lang": "ar",
+   "out": {
+    "reason": "number",
+    "number": 120,
+    "message": "لا توجد سورة بالرقم 120 في المصحف الكريم؛ السور مرقمة من 1 إلى 114."
+   }
+  },
+  {
+   "text": "surah 120",
+   "lang": "ar",
+   "out": {
+    "reason": "number",
+    "number": 120,
+    "message": "لا توجد سورة بالرقم 120 في المصحف الكريم؛ السور مرقمة من 1 إلى 114."
+   }
+  },
+  {
+   "text": "سورة البقره",
+   "lang": "ar",
+   "out": null
+  },
+  {
+   "text": "كرر سورة الملكة",
+   "lang": "ar",
+   "out": {
+    "reason": "near",
+    "word": "الملكة",
+    "suggestions": [
+     "الملك"
+    ],
+    "message": "لا توجد سورة باسم «الملكة» في المصحف الكريم. هل تقصد: الملك؟"
+   }
+  },
+  {
+   "text": "سورة الملك",
+   "lang": "ar",
+   "out": null
+  },
+  {
+   "text": "الجزء 31",
+   "lang": "ar",
+   "out": {
+    "reason": "unit",
+    "unit": "juz",
+    "number": 31,
+    "max": 30,
+    "message": "لا يوجد جزء بالرقم 31 في المصحف؛ الحد من 1 إلى 30."
+   }
+  },
+  {
+   "text": "الحزب 61",
+   "lang": "ar",
+   "out": {
+    "reason": "unit",
+    "unit": "hizb",
+    "number": 61,
+    "max": 60,
+    "message": "لا يوجد حزب بالرقم 61 في المصحف؛ الحد من 1 إلى 60."
+   }
+  },
+  {
+   "text": "الصفحة 605",
+   "lang": "ar",
+   "out": {
+    "reason": "unit",
+    "unit": "page",
+    "number": 605,
+    "max": 604,
+    "message": "لا يوجد صفحة بالرقم 605 في المصحف؛ الحد من 1 إلى 604."
+   }
+  },
+  {
+   "text": "الآية 300 من سورة الفاتحة",
+   "lang": "ar",
+   "out": {
+    "reason": "ayah",
+    "unit": "ayah",
+    "number": 300,
+    "max": 7,
+    "surah": 1,
+    "message": "سورة الفاتحة فيها 7 آيات فقط، فلا توجد الآية 300."
+   }
+  },
+  {
+   "text": "surah al-mulk",
+   "lang": "ar",
+   "out": null
+  },
+  {
+   "text": "surah al-mulq",
+   "lang": "ar",
+   "out": null
+  },
+  {
+   "text": "كرر سورة يس",
+   "lang": "ar",
+   "out": null
+  },
+  {
+   "text": "مرحبا",
+   "lang": "ar",
+   "out": null
+  },
+  {
+   "text": "سورة النور الآية 70",
+   "lang": "ar",
+   "out": {
+    "reason": "ayah",
+    "unit": "ayah",
+    "number": 70,
+    "max": 64,
+    "surah": 24,
+    "message": "سورة النور فيها 64 آية فقط، فلا توجد الآية 70."
+   }
+  },
+  {
+   "text": "juz 40",
+   "lang": "ar",
+   "out": {
+    "reason": "unit",
+    "unit": "juz",
+    "number": 40,
+    "max": 30,
+    "message": "لا يوجد جزء بالرقم 40 في المصحف؛ الحد من 1 إلى 30."
+   }
+  },
+  {
+   "text": "page 700",
+   "lang": "ar",
+   "out": {
+    "reason": "unit",
+    "unit": "page",
+    "number": 700,
+    "max": 604,
+    "message": "لا يوجد صفحة بالرقم 700 في المصحف؛ الحد من 1 إلى 604."
+   }
+  },
+  {
+   "text": "سورة الجمر",
+   "lang": "en",
+   "out": {
+    "reason": "near",
+    "word": "الجمر",
+    "suggestions": [
+     "الزمر",
+     "القمر",
+     "الحجر"
+    ],
+    "message": "There is no surah named “الجمر” in the Quran. Did you mean: الزمر, القمر, الحجر?"
+   }
+  },
+  {
+   "text": "سورة الرحمان",
+   "lang": "en",
+   "out": null
+  },
+  {
+   "text": "سورة 120",
+   "lang": "en",
+   "out": {
+    "reason": "number",
+    "number": 120,
+    "message": "There is no surah number 120 in the Quran; surahs are numbered 1 to 114."
+   }
+  },
+  {
+   "text": "surah 120",
+   "lang": "en",
+   "out": {
+    "reason": "number",
+    "number": 120,
+    "message": "There is no surah number 120 in the Quran; surahs are numbered 1 to 114."
+   }
+  },
+  {
+   "text": "سورة البقره",
+   "lang": "en",
+   "out": null
+  },
+  {
+   "text": "كرر سورة الملكة",
+   "lang": "en",
+   "out": {
+    "reason": "near",
+    "word": "الملكة",
+    "suggestions": [
+     "الملك"
+    ],
+    "message": "There is no surah named “الملكة” in the Quran. Did you mean: الملك?"
+   }
+  },
+  {
+   "text": "سورة الملك",
+   "lang": "en",
+   "out": null
+  },
+  {
+   "text": "الجزء 31",
+   "lang": "en",
+   "out": {
+    "reason": "unit",
+    "unit": "juz",
+    "number": 31,
+    "max": 30,
+    "message": "There is no juz 31 in the Mushaf; the limit is 1 to 30."
+   }
+  },
+  {
+   "text": "الحزب 61",
+   "lang": "en",
+   "out": {
+    "reason": "unit",
+    "unit": "hizb",
+    "number": 61,
+    "max": 60,
+    "message": "There is no hizb 61 in the Mushaf; the limit is 1 to 60."
+   }
+  },
+  {
+   "text": "الصفحة 605",
+   "lang": "en",
+   "out": {
+    "reason": "unit",
+    "unit": "page",
+    "number": 605,
+    "max": 604,
+    "message": "There is no page 605 in the Mushaf; the limit is 1 to 604."
+   }
+  },
+  {
+   "text": "الآية 300 من سورة الفاتحة",
+   "lang": "en",
+   "out": {
+    "reason": "ayah",
+    "unit": "ayah",
+    "number": 300,
+    "max": 7,
+    "surah": 1,
+    "message": "Surah الفاتحة has only 7 ayahs, so there is no ayah 300."
+   }
+  },
+  {
+   "text": "surah al-mulk",
+   "lang": "en",
+   "out": null
+  },
+  {
+   "text": "surah al-mulq",
+   "lang": "en",
+   "out": null
+  },
+  {
+   "text": "كرر سورة يس",
+   "lang": "en",
+   "out": null
+  },
+  {
+   "text": "مرحبا",
+   "lang": "en",
+   "out": null
+  },
+  {
+   "text": "سورة النور الآية 70",
+   "lang": "en",
+   "out": {
+    "reason": "ayah",
+    "unit": "ayah",
+    "number": 70,
+    "max": 64,
+    "surah": 24,
+    "message": "Surah النور has only 64 ayahs, so there is no ayah 70."
+   }
+  },
+  {
+   "text": "juz 40",
+   "lang": "en",
+   "out": {
+    "reason": "unit",
+    "unit": "juz",
+    "number": 40,
+    "max": 30,
+    "message": "There is no juz 40 in the Mushaf; the limit is 1 to 30."
+   }
+  },
+  {
+   "text": "page 700",
+   "lang": "en",
+   "out": {
+    "reason": "unit",
+    "unit": "page",
+    "number": 700,
+    "max": 604,
+    "message": "There is no page 700 in the Mushaf; the limit is 1 to 604."
+   }
+  }
+ ]
+}
