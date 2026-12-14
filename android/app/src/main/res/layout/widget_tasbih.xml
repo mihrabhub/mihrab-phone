@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tasbih widget: a tap anywhere counts; the ring, the number, the reset button and "open the app". -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_root"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="rtl">
+    <ImageView android:id="@+id/widget_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:src="@drawable/prayer_widget_emerald_dark" android:importantForAccessibility="no"/>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent" android:paddingBottom="22dp">
+        <ImageView android:id="@+id/tasbih_ring" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="12dp" android:scaleType="fitCenter" android:importantForAccessibility="no"/>
+        <TextView android:id="@+id/tasbih_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="0"
+            android:textColor="#FFE9FFF6" android:textSize="40sp" android:fontFamily="sans-serif-light" android:textDirection="ltr"/>
+    </FrameLayout>
+    <ImageView android:id="@+id/tasbih_reset" android:layout_width="30dp" android:layout_height="30dp" android:layout_gravity="top|end" android:layout_margin="10dp"
+        android:background="@drawable/widget_round_button" android:padding="6dp" android:src="@drawable/widget_ic_reset" android:contentDescription="@string/widget_reset"/>
+    <TextView android:id="@+id/tasbih_open" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="9dp"
+        android:background="@drawable/widget_pill_outline" android:paddingStart="10dp" android:paddingEnd="10dp" android:paddingTop="2dp" android:paddingBottom="2dp"
+        android:text="@string/widget_open_app" android:textColor="#B3FFFFFF" android:textSize="11sp" android:maxLines="1"/>
+</FrameLayout>

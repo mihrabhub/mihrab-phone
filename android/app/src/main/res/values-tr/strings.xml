@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="prayer_widget_description">Mihrab: Sonraki namaz, vakti ve kaydedilen vakitlerden kalan süre.</string>
-    <string name="widget_preview">Mihrab · Önizleme</string>
-    <string name="widget_next_prayer">Sonraki namaz</string>
-    <string name="widget_example_prayer">Zuhr namazı</string>
-    <string name="widget_remaining">Kalan süre</string>
-    <string name="widget_elapsed">Ezan üzerinden geçen süre</string>
-    <string name="widget_refresh">Namaz vakitlerini güncellemek için Mihrab\'ı açın</string>
+    <!-- The name is not translated, only written in the language's script. -->
     <string name="app_name">Mihrab</string>
-    <string name="title_activity_main">Mihrab</string>
+    <string name="widget_name_prayer">Namaz vakitleri</string>
+    <string name="widget_name_prayer_small">Sonraki namaz</string>
+    <string name="widget_name_prayer_large">Namaz vakitleri (büyük)</string>
+    <string name="widget_name_tasbih">Tesbih</string>
+    <string name="widget_name_zakat">Zekât</string>
+    <string name="widget_tasbih_description">Mihrab: dokunarak tesbih sayın.</string>
+    <string name="widget_zakat_description">Mihrab: havlin dolmasına kalan gün.</string>
+    <string name="widget_open_app">Uygulamayı aç</string>
+    <string name="widget_reset">Sıfırla</string>
+    <string name="widget_zakat_hawl">Zekat günü</string>
+    <string name="widget_zakat_none">Zekât gününüzü uygulamada belirleyin</string>
 </resources>

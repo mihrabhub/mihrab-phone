@@ -1,0 +1,805 @@
+{
+ "trust": [
+  {
+   "provider": "openai",
+   "model": "gpt-4o",
+   "endpoint": null,
+   "out": "trusted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-4o",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "trusted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-4o",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-4o",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-4o",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-3.5-turbo",
+   "endpoint": null,
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-3.5-turbo",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-3.5-turbo",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-3.5-turbo",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-3.5-turbo",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-oss-120b",
+   "endpoint": null,
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-oss-120b",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-oss-120b",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-oss-120b",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-oss-120b",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "o3-mini",
+   "endpoint": null,
+   "out": "trusted"
+  },
+  {
+   "provider": "openai",
+   "model": "o3-mini",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "trusted"
+  },
+  {
+   "provider": "openai",
+   "model": "o3-mini",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "o3-mini",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "o3-mini",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-5.1",
+   "endpoint": null,
+   "out": "trusted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-5.1",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "trusted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-5.1",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-5.1",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-5.1",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "openai/gpt-4o",
+   "endpoint": null,
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "openai/gpt-4o",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "openai/gpt-4o",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "openai/gpt-4o",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "openai/gpt-4o",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "gemini",
+   "model": "gemini-2.5-flash",
+   "endpoint": null,
+   "out": "restricted"
+  },
+  {
+   "provider": "gemini",
+   "model": "gemini-2.5-flash",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "gemini",
+   "model": "gemini-2.5-flash",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "gemini",
+   "model": "gemini-2.5-flash",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "gemini",
+   "model": "gemini-2.5-flash",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "gemini",
+   "model": "models/gemini-3.5-flash",
+   "endpoint": null,
+   "out": "trusted"
+  },
+  {
+   "provider": "gemini",
+   "model": "models/gemini-3.5-flash",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "gemini",
+   "model": "models/gemini-3.5-flash",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "gemini",
+   "model": "models/gemini-3.5-flash",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "gemini",
+   "model": "models/gemini-3.5-flash",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "trusted"
+  },
+  {
+   "provider": "gemini",
+   "model": "gemini-4-pro",
+   "endpoint": null,
+   "out": "trusted"
+  },
+  {
+   "provider": "gemini",
+   "model": "gemini-4-pro",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "gemini",
+   "model": "gemini-4-pro",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "gemini",
+   "model": "gemini-4-pro",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "gemini",
+   "model": "gemini-4-pro",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "trusted"
+  },
+  {
+   "provider": "gemini",
+   "model": "gemini-3.5-pro",
+   "endpoint": null,
+   "out": "restricted"
+  },
+  {
+   "provider": "gemini",
+   "model": "gemini-3.5-pro",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "gemini",
+   "model": "gemini-3.5-pro",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "gemini",
+   "model": "gemini-3.5-pro",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "gemini",
+   "model": "gemini-3.5-pro",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-sonnet-4-5",
+   "endpoint": null,
+   "out": "trusted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-sonnet-4-5",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-sonnet-4-5",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-sonnet-4-5",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-sonnet-4-5",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-3-5-sonnet",
+   "endpoint": null,
+   "out": "trusted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-3-5-sonnet",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-3-5-sonnet",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-3-5-sonnet",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-3-5-sonnet",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-haiku-4-5",
+   "endpoint": null,
+   "out": "trusted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-haiku-4-5",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-haiku-4-5",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-haiku-4-5",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-haiku-4-5",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-3-haiku",
+   "endpoint": null,
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-3-haiku",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-3-haiku",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-3-haiku",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-3-haiku",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-opus-5-5",
+   "endpoint": null,
+   "out": "trusted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-opus-5-5",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-opus-5-5",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-opus-5-5",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-opus-5-5",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-fable-5-2",
+   "endpoint": null,
+   "out": "trusted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-fable-5-2",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-fable-5-2",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-fable-5-2",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "anthropic",
+   "model": "claude-fable-5-2",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "anthropic/claude-sonnet-4.5",
+   "endpoint": null,
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "anthropic/claude-sonnet-4.5",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "anthropic/claude-sonnet-4.5",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "anthropic/claude-sonnet-4.5",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "anthropic/claude-sonnet-4.5",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "google/gemini-2.0-flash",
+   "endpoint": null,
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "google/gemini-2.0-flash",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "google/gemini-2.0-flash",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "google/gemini-2.0-flash",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "google/gemini-2.0-flash",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "meta/llama-3",
+   "endpoint": null,
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "meta/llama-3",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "meta/llama-3",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "meta/llama-3",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "meta/llama-3",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "openai/gpt-4o:free",
+   "endpoint": null,
+   "out": "trusted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "openai/gpt-4o:free",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "openai/gpt-4o:free",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "openai/gpt-4o:free",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "trusted"
+  },
+  {
+   "provider": "openrouter",
+   "model": "openai/gpt-4o:free",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "groq",
+   "model": "llama-3.3-70b",
+   "endpoint": null,
+   "out": "restricted"
+  },
+  {
+   "provider": "groq",
+   "model": "llama-3.3-70b",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "groq",
+   "model": "llama-3.3-70b",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "groq",
+   "model": "llama-3.3-70b",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "groq",
+   "model": "llama-3.3-70b",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "deepseek",
+   "model": "deepseek-chat",
+   "endpoint": null,
+   "out": "restricted"
+  },
+  {
+   "provider": "deepseek",
+   "model": "deepseek-chat",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "deepseek",
+   "model": "deepseek-chat",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "deepseek",
+   "model": "deepseek-chat",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "deepseek",
+   "model": "deepseek-chat",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "custom",
+   "model": "gpt-4o",
+   "endpoint": null,
+   "out": "restricted"
+  },
+  {
+   "provider": "custom",
+   "model": "gpt-4o",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "custom",
+   "model": "gpt-4o",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "custom",
+   "model": "gpt-4o",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "custom",
+   "model": "gpt-4o",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  },
+  {
+   "provider": "nabra",
+   "model": "",
+   "endpoint": null,
+   "out": "local-trained"
+  },
+  {
+   "provider": "nabra",
+   "model": "",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "local-trained"
+  },
+  {
+   "provider": "nabra",
+   "model": "",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "local-trained"
+  },
+  {
+   "provider": "nabra",
+   "model": "",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "local-trained"
+  },
+  {
+   "provider": "nabra",
+   "model": "",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "local-trained"
+  },
+  {
+   "provider": "openai",
+   "model": "",
+   "endpoint": null,
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "",
+   "endpoint": "https://api.openai.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "",
+   "endpoint": "https://proxy.example.com/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "",
+   "endpoint": "https://openrouter.ai/api/v1",
+   "out": "restricted"
+  },
+  {
+   "provider": "openai",
+   "model": "",
+   "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "out": "restricted"
+  }
+ ],
+ "extractJson": [
+  {
+   "in": "{\"action\":\"reply\",\"message\":\"hi\"}",
+   "out": {
+    "action": "reply",
+    "message": "hi"
+   }
+  },
+  {
+   "in": "```json\n{\"action\":\"repair\",\"code\":\"x\"}\n```",
+   "out": {
+    "action": "repair",
+    "code": "x"
+   }
+  },
+  {
+   "in": "Sure! {\"action\":\"clarify\",\"text\":\"which?\"} done",
+   "out": {
+    "action": "clarify",
+    "text": "which?"
+   }
+  },
+  {
+   "in": "no json here",
+   "out": null
+  },
+  {
+   "in": "{\"a\":{\"b\":1}} tail",
+   "out": {
+    "a": {
+     "b": 1
+    }
+   }
+  },
+  {
+   "in": "{\"bad\":1,}",
+   "out": {
+    "bad": 1
+   }
+  },
+  {
+   "in": "text {\"k\":\"v\\\"q\"} more",
+   "out": {
+    "k": "v\"q"
+   }
+  },
+  {
+   "in": "{\"m\":\"\\u12\"}",
+   "out": null
+  }
+ ]
+}

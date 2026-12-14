@@ -1,39 +1,71 @@
-node_modules/
-web/
-.gradle/
-**/build/
-android/.gradle/
-android/.idea/
-android/.kotlin/
-android/local.properties
-android/keystore.properties
-android/signing/
-android/capacitor-cordova-android-plugins/
-android/app/src/main/assets/
-*.apk
-*.aab
-*.jks
-*.keystore
+# Miscellaneous
+*.class
 *.log
-.env*
-tests/
-test-*.js
-docs/
-custom-cache/
-active-theme/
-data/hadith-cache.json
-data/youtube-cache.json
-data/user-config.json
-data/network-usage.json
-data/personal-data(do_not_read_this_throw_network).json
-
-store-descriptions/
-
-# Local tools, caches & promo assets (not part of app source)
-AGENTS.md
-.hydrogen/
-android/app/.cxx/
-modern_generic_smartphone.glb
-promo-video/
-**/__pycache__/
 *.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Widget Preview related
+.widget_preview/
+
+# Translation bot logs (status, report, events)
+.translation-logs/
+
+# Local zakat fiqh editor and its data: never pushed
+tools/zakat-fiqh/
+docs/zakat-fiqh.*
+
+# Notes, plans and reports stay local: only the project README is published.
+# Vendored Rust crates keep their own files (cargo checks them).
+*.md
+!/README.md
+!/CHANGELOG.md
+!/native/vendor/**
+
+# Local working material, never pushed
+/agy_reports/
+/design-reference/
+/store-assets/
+/mihrab_native.dll
+
+# Rust build output
+/native/target*/

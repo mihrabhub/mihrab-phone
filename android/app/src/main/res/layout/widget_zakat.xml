@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Zakat widget: "hawl completes", the days left, and the Hijri date. No amounts. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_root"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="rtl">
+    <ImageView android:id="@+id/widget_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:src="@drawable/prayer_widget_emerald_dark" android:importantForAccessibility="no"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center_vertical" android:padding="16dp">
+        <TextView android:id="@+id/zakat_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/widget_zakat_hawl"
+            android:textColor="#D9FFFFFF" android:textSize="12sp" android:maxLines="1"/>
+        <TextView android:id="@+id/zakat_days" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+            android:textColor="#FFFFFFFF" android:textSize="24sp" android:textStyle="bold" android:maxLines="2"/>
+        <TextView android:id="@+id/zakat_hijri" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+            android:textColor="#D9FFFFFF" android:textSize="12sp" android:maxLines="1"/>
+    </LinearLayout>
+</FrameLayout>

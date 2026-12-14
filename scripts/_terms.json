@@ -1,0 +1,2290 @@
+{
+ "_about": "Key-level tags for fixed religious terms (definitions: translation-bot/terms.json). Only tagged keys are checked. 'surahNames' are locked transliterations. '_review' lists keys whose Arabic contains an ambiguous word (e.g. ظهر 'appeared', عصر 'era'): move them to 'keys' only if the word is the religious term.",
+ "keys": {
+  "about.description": [
+   "adhan",
+   "ahadith",
+   "awrad"
+  ],
+  "about.desktopDescription": [
+   "adhan",
+   "ahadith",
+   "awrad"
+  ],
+  "about.features": [
+   "adhkar",
+   "ahadith",
+   "awrad"
+  ],
+  "about.hadithCredit": [
+   "ahadith"
+  ],
+  "about.localStorage": [
+   "ahadith",
+   "awrad"
+  ],
+  "about.mobilePrivacy": [
+   "awrad"
+  ],
+  "about.offline": [
+   "adhkar",
+   "ahadith",
+   "awrad"
+  ],
+  "about.purpose": [
+   "dhikr"
+  ],
+  "about.quranSource": [
+   "mushaf"
+  ],
+  "about.source.adhkar": [
+   "adhkar",
+   "dua"
+  ],
+  "about.source.hadith": [
+   "ahadith"
+  ],
+  "about.source.hafsPartitions": [
+   "mushaf"
+  ],
+  "about.source.tajweed": [
+   "tajweed"
+  ],
+  "aboutqibladialogs.FromSettingsDeviceLinkShare9f19099": [
+   "awrad"
+  ],
+  "aboutqibladialogs.PlayRecitationWithinYourRoutineb6bcbc0": [
+   "ayah",
+   "rub",
+   "surah",
+   "wird"
+  ],
+  "aboutqibladialogs.PrayerCalculationsQuranRoutinesLocalf92e11d": [
+   "adhkar",
+   "ahadith",
+   "awrad"
+  ],
+  "aboutqibladialogs.SettingsRoutineProgressAndCached975a203": [
+   "awrad"
+  ],
+  "adhkar.evening": [
+   "adhkar"
+  ],
+  "adhkar.label.03f35f2a40090745": [
+   "dua"
+  ],
+  "adhkar.label.0405cb5d7e3fe36f": [
+   "dua"
+  ],
+  "adhkar.label.04159c5d038b7338": [
+   "dua"
+  ],
+  "adhkar.label.04c8dcaaef637776": [
+   "dua"
+  ],
+  "adhkar.label.05133c5df66067e4": [
+   "tasbih"
+  ],
+  "adhkar.label.071c794b36ca793d": [
+   "dua"
+  ],
+  "adhkar.label.0d5ead04674deb14": [
+   "witr"
+  ],
+  "adhkar.label.0f38fefa1505d6e7": [
+   "dhikr"
+  ],
+  "adhkar.label.12a9aebac8eafd06": [
+   "dua"
+  ],
+  "adhkar.label.1b2d33aacbb3ffaa": [
+   "adhan"
+  ],
+  "adhkar.label.2004a9de720887b1": [
+   "dua"
+  ],
+  "adhkar.label.213d94a31abc9f33": [
+   "dua"
+  ],
+  "adhkar.label.21d93f3ef486f783": [
+   "dua"
+  ],
+  "adhkar.label.2226d2860b8fe755": [
+   "dua"
+  ],
+  "adhkar.label.227a1050b6e4f5fc": [
+   "dua"
+  ],
+  "adhkar.label.23487d3aa40e70d2": [
+   "dua"
+  ],
+  "adhkar.label.2dace0e035768ec1": [
+   "dua"
+  ],
+  "adhkar.label.35bc738359072829": [
+   "dua"
+  ],
+  "adhkar.label.3691349cc926d7f1": [
+   "dua"
+  ],
+  "adhkar.label.3b711744da8ec41f": [
+   "dua"
+  ],
+  "adhkar.label.3c864551c7fa1129": [
+   "adhkar"
+  ],
+  "adhkar.label.3d43507518fa0d5a": [
+   "dua"
+  ],
+  "adhkar.label.3ff1d7cf6bba280c": [
+   "dua"
+  ],
+  "adhkar.label.484556c34fd528f4": [
+   "dua"
+  ],
+  "adhkar.label.487e0057274a01d6": [
+   "dua"
+  ],
+  "adhkar.label.4c67483c974794f0": [
+   "dua"
+  ],
+  "adhkar.label.4d394b1d28734211": [
+   "dua"
+  ],
+  "adhkar.label.4e276e2de05e48c1": [
+   "dua"
+  ],
+  "adhkar.label.51b3c9327b943894": [
+   "dua"
+  ],
+  "adhkar.label.559d03730aa4d07e": [
+   "adhkar"
+  ],
+  "adhkar.label.5847d5cd9725cdcd": [
+   "dua"
+  ],
+  "adhkar.label.5915487f2cd89803": [
+   "adhkar"
+  ],
+  "adhkar.label.5a1c6d71b50e5446": [
+   "dua"
+  ],
+  "adhkar.label.5b2e5874c92d9a7c": [
+   "dua"
+  ],
+  "adhkar.label.5b4d02b1b0b0db1c": [
+   "dua"
+  ],
+  "adhkar.label.5ea0d81861db4bb2": [
+   "dua"
+  ],
+  "adhkar.label.605800d2d0973b63": [
+   "dua"
+  ],
+  "adhkar.label.62e7c17badefbead": [
+   "dua"
+  ],
+  "adhkar.label.634c24b7b68c8558": [
+   "dua"
+  ],
+  "adhkar.label.646c068ac2c08fd8": [
+   "dua"
+  ],
+  "adhkar.label.64c6998642345b2d": [
+   "dua"
+  ],
+  "adhkar.label.669578083ef33064": [
+   "dua"
+  ],
+  "adhkar.label.68c9d524645aa98b": [
+   "dua"
+  ],
+  "adhkar.label.6a9b604d2f2c7fd6": [
+   "dua"
+  ],
+  "adhkar.label.6dcefaa04f344d51": [
+   "dua"
+  ],
+  "adhkar.label.6e40a3afb8409d97": [
+   "dhikr"
+  ],
+  "adhkar.label.71f958933deb0baf": [
+   "dua"
+  ],
+  "adhkar.label.75e2eb0a9db65023": [
+   "dua"
+  ],
+  "adhkar.label.787b431da0bf0faf": [
+   "dua"
+  ],
+  "adhkar.label.79930417f7985ebc": [
+   "dua"
+  ],
+  "adhkar.label.7a344c055cff72b3": [
+   "dua"
+  ],
+  "adhkar.label.7af3c85780e2d838": [
+   "dua"
+  ],
+  "adhkar.label.7b1fbc99b2f03c5b": [
+   "dua"
+  ],
+  "adhkar.label.7e357eea181cb035": [
+   "dua"
+  ],
+  "adhkar.label.854de761e1b3dfdf": [
+   "dua"
+  ],
+  "adhkar.label.88c12c0620c4344d": [
+   "dua"
+  ],
+  "adhkar.label.8a475a6574109f74": [
+   "dua"
+  ],
+  "adhkar.label.8fdb619517097094": [
+   "dua",
+   "witr"
+  ],
+  "adhkar.label.90ec8d2089971d0d": [
+   "dhikr"
+  ],
+  "adhkar.label.922192988c281be6": [
+   "dua"
+  ],
+  "adhkar.label.924a58da0f5d6ccf": [
+   "dua"
+  ],
+  "adhkar.label.92b1c3c13483f64b": [
+   "dua"
+  ],
+  "adhkar.label.93d4073e38f6ef7d": [
+   "hajj",
+   "umrah"
+  ],
+  "adhkar.label.93e6a981e8e77871": [
+   "dua"
+  ],
+  "adhkar.label.9835625bce11eafe": [
+   "dua"
+  ],
+  "adhkar.label.991341c8fcb5a558": [
+   "adhkar"
+  ],
+  "adhkar.label.9cd95ccf280394d6": [
+   "dua"
+  ],
+  "adhkar.label.9fecc12c7cfe2b3a": [
+   "dua"
+  ],
+  "adhkar.label.a492b37c47ff1bd3": [
+   "dua"
+  ],
+  "adhkar.label.a6abee69f3285892": [
+   "dua"
+  ],
+  "adhkar.label.a952e98fff47d21a": [
+   "dua"
+  ],
+  "adhkar.label.a9fc100ec9968903": [
+   "dua"
+  ],
+  "adhkar.label.acc3765bcebbcb2e": [
+   "dua"
+  ],
+  "adhkar.label.ad3058a197b3fdcd": [
+   "dua"
+  ],
+  "adhkar.label.addbbb17979ef692": [
+   "dua"
+  ],
+  "adhkar.label.af42e747784414f0": [
+   "tasbih"
+  ],
+  "adhkar.label.b0d8ecd77f4dcf24": [
+   "dua"
+  ],
+  "adhkar.label.b131422ba3192b48": [
+   "dua"
+  ],
+  "adhkar.label.b44f35775bd45a51": [
+   "dua"
+  ],
+  "adhkar.label.b54dadb9a40dc2a6": [
+   "dua"
+  ],
+  "adhkar.label.b8aaa8c529c1d753": [
+   "dua"
+  ],
+  "adhkar.label.bd484bfed8631ae1": [
+   "adhan",
+   "adhkar"
+  ],
+  "adhkar.label.bd94c87f54f5d4d8": [
+   "dua"
+  ],
+  "adhkar.label.bdb472cd5b4fa613": [
+   "dua"
+  ],
+  "adhkar.label.bdc9bc802246da90": [
+   "adhkar"
+  ],
+  "adhkar.label.bde1b47f5332391c": [
+   "dua"
+  ],
+  "adhkar.label.bf95a80126413258": [
+   "dua"
+  ],
+  "adhkar.label.c28bd959e322b9b1": [
+   "dua"
+  ],
+  "adhkar.label.c2cc89796c2da717": [
+   "dua"
+  ],
+  "adhkar.label.c82b5b075ad96d87": [
+   "dua"
+  ],
+  "adhkar.label.d01f3edd4dfb1038": [
+   "dhikr"
+  ],
+  "adhkar.label.d1795560db55d9b3": [
+   "dua"
+  ],
+  "adhkar.label.d2dbf14f41c34a86": [
+   "dua"
+  ],
+  "adhkar.label.d4ad8ef139f42609": [
+   "dhikr"
+  ],
+  "adhkar.label.d519a085482739ca": [
+   "dua"
+  ],
+  "adhkar.label.d668e77c76354761": [
+   "dua"
+  ],
+  "adhkar.label.d9e8889644c3cf14": [
+   "hajj",
+   "umrah"
+  ],
+  "adhkar.label.e1cdf4928dfb16c7": [
+   "dhikr",
+   "witr"
+  ],
+  "adhkar.label.e21fafc70790efce": [
+   "dua"
+  ],
+  "adhkar.label.e266cb8f23cca5aa": [
+   "dua"
+  ],
+  "adhkar.label.e535e84f7b5a7696": [
+   "dua"
+  ],
+  "adhkar.label.e5db02672a8249f9": [
+   "dua"
+  ],
+  "adhkar.label.e86bcd43b78e0525": [
+   "dua"
+  ],
+  "adhkar.label.e8ee758dc3e1d309": [
+   "tasbih"
+  ],
+  "adhkar.label.eafb595527fc3e7c": [
+   "dhikr"
+  ],
+  "adhkar.label.ed4db08429314cb6": [
+   "dhikr"
+  ],
+  "adhkar.label.f0bce8ff9ff61797": [
+   "dua"
+  ],
+  "adhkar.label.f1d9c371d770cdc2": [
+   "adhkar"
+  ],
+  "adhkar.label.f304e3e386611e18": [
+   "dua"
+  ],
+  "adhkar.label.f682d22c4987ad62": [
+   "adhkar"
+  ],
+  "adhkar.label.f9be9b8d956e02b5": [
+   "adhkar"
+  ],
+  "adhkar.morning": [
+   "adhkar"
+  ],
+  "adhkar.position": [
+   "dhikr"
+  ],
+  "adhkar.propheticSupplications": [
+   "dua"
+  ],
+  "adhkar.resetCurrent": [
+   "dhikr"
+  ],
+  "adhkar.source": [
+   "dhikr"
+  ],
+  "adhkarflow.NoAdhkarEntriesAvailableInc2890be": [
+   "adhkar"
+  ],
+  "app.tagline": [
+   "awrad"
+  ],
+  "audit.021c74d5d86cfd": [
+   "surah"
+  ],
+  "audit.04919a77898ab5": [
+   "ayah",
+   "surah"
+  ],
+  "audit.09b81188deba79": [
+   "ayah"
+  ],
+  "audit.0b4ec9c9300728": [
+   "tajweed"
+  ],
+  "audit.0b9f8aa1bfc3d5": [
+   "ahadith"
+  ],
+  "audit.0cf705abd28f5a": [
+   "mushaf"
+  ],
+  "audit.0d40be3cf1b5f8": [
+   "mushaf"
+  ],
+  "audit.135b3b995ed8ae": [
+   "ahadith"
+  ],
+  "audit.18a4c96da11218": [
+   "tajweed"
+  ],
+  "audit.1a78d3ad7704d1": [
+   "mushaf"
+  ],
+  "audit.1d4833c76ba1a0": [
+   "mushaf"
+  ],
+  "audit.1de14b5064d52c": [
+   "surah"
+  ],
+  "audit.1f608bf086dbb6": [
+   "mushaf"
+  ],
+  "audit.234499ceb1d677": [
+   "surah"
+  ],
+  "audit.2394167c9aefc2": [
+   "wird"
+  ],
+  "audit.28f0f04c4428dd": [
+   "hadith"
+  ],
+  "audit.28fb3ecccf4e1e": [
+   "ayah",
+   "surah"
+  ],
+  "audit.29521a90dc857e": [
+   "mushaf",
+   "surah"
+  ],
+  "audit.299f6ce0a56273": [
+   "ayah"
+  ],
+  "audit.29b06d8965f5fe": [
+   "mushaf",
+   "wird"
+  ],
+  "audit.2a34dcfd1933bf": [
+   "ahadith"
+  ],
+  "audit.2cb52e55b22d57": [
+   "ayah",
+   "surah"
+  ],
+  "audit.2e00007a403c57": [
+   "fajr"
+  ],
+  "audit.361fe2a86640d6": [
+   "wird"
+  ],
+  "audit.36e9cfea9854d7": [
+   "ahadith"
+  ],
+  "audit.3859f2a0fb16a6": [
+   "hadith"
+  ],
+  "audit.3a967cb1ac6771": [
+   "tajweed"
+  ],
+  "audit.3eb464e407888e": [
+   "surah"
+  ],
+  "audit.3f3a81cd8110ab": [
+   "wird"
+  ],
+  "audit.408c26448cec3c": [
+   "nabra"
+  ],
+  "audit.4445be95805cfe": [
+   "ahadith"
+  ],
+  "audit.4623ebf7b06791": [
+   "ahadith",
+   "tajweed"
+  ],
+  "audit.470f6eaa20ad90": [
+   "hadith"
+  ],
+  "audit.47fdcd1d0dcce1": [
+   "ayah",
+   "surah"
+  ],
+  "audit.4a08931232bf54": [
+   "ahadith"
+  ],
+  "audit.4b53c26ecdd84d": [
+   "nabra"
+  ],
+  "audit.4c2d55c9ee4a47": [
+   "wird"
+  ],
+  "audit.4c5f37ab2f120d": [
+   "hadith"
+  ],
+  "audit.4dfabc42b7b062": [
+   "surah"
+  ],
+  "audit.4dfdb41c342308": [
+   "mushaf",
+   "surah"
+  ],
+  "audit.4ea5823ce92de1": [
+   "adhan"
+  ],
+  "audit.54287de5ca01ab": [
+   "ayah"
+  ],
+  "audit.56787fe39e8313": [
+   "surah"
+  ],
+  "audit.5fba1a5bfea21f": [
+   "adhan"
+  ],
+  "audit.6071143730a8b3": [
+   "nabra"
+  ],
+  "audit.635b6d5a717212": [
+   "wird"
+  ],
+  "audit.69d9ece2232d7a": [
+   "nabra"
+  ],
+  "audit.6a524816fcd1ab": [
+   "ahadith"
+  ],
+  "audit.6aff6327d5dada": [
+   "ahadith"
+  ],
+  "audit.6caddc0397cb73": [
+   "adhkar",
+   "mushaf"
+  ],
+  "audit.6cf3fb8b7f0265": [
+   "surah"
+  ],
+  "audit.6dee953ec236e6": [
+   "hadith"
+  ],
+  "audit.6ebdfd456cf017": [
+   "ayah"
+  ],
+  "audit.7064dca170f12a": [
+   "wird"
+  ],
+  "audit.734570ed5001be": [
+   "mushaf"
+  ],
+  "audit.7465e8187f42a3": [
+   "juz"
+  ],
+  "audit.74aaaefb4ca899": [
+   "ayah"
+  ],
+  "audit.808583667e260a": [
+   "wird"
+  ],
+  "audit.80b07b54e9a99e": [
+   "nabra"
+  ],
+  "audit.80ddc450c2c9f9": [
+   "tajweed"
+  ],
+  "audit.8284182bdcf053": [
+   "wird"
+  ],
+  "audit.89b819835e286a": [
+   "wird"
+  ],
+  "audit.8ac1b9d1b961ce": [
+   "ayah"
+  ],
+  "audit.8aef0490801443": [
+   "mushaf",
+   "surah"
+  ],
+  "audit.8eff9c34ec95de": [
+   "mushaf",
+   "tajweed"
+  ],
+  "audit.90e858841d34ef": [
+   "hadith"
+  ],
+  "audit.9277f6c48ad900": [
+   "ahadith"
+  ],
+  "audit.942b8007b7ef73": [
+   "wird"
+  ],
+  "audit.a0af7507550b0a": [
+   "tajweed"
+  ],
+  "audit.a2d38083139639": [
+   "tajweed"
+  ],
+  "audit.a39b62bfd36a27": [
+   "tajweed"
+  ],
+  "audit.a7e0716d031c90": [
+   "surah"
+  ],
+  "audit.a8f86c439c7979": [
+   "hadith"
+  ],
+  "audit.ac22ae3e60d834": [
+   "ayah"
+  ],
+  "audit.aeaa44c7fbb999": [
+   "hadith"
+  ],
+  "audit.af079de5c5e0f2": [
+   "tajweed"
+  ],
+  "audit.af6a63a4daf037": [
+   "hadith"
+  ],
+  "audit.b1bbdbda42b59d": [
+   "ayah",
+   "surah",
+   "tajweed"
+  ],
+  "audit.b21b7f13f60246": [
+   "ayah"
+  ],
+  "audit.b8c830801eec65": [
+   "ahadith"
+  ],
+  "audit.b94e1636c497da": [
+   "tajweed"
+  ],
+  "audit.b9cb0e9d5f765f": [
+   "ahadith"
+  ],
+  "audit.ba63f8faae81c5": [
+   "surah"
+  ],
+  "audit.bb63119f394849": [
+   "hadith"
+  ],
+  "audit.bce5e3179f784d": [
+   "adhan"
+  ],
+  "audit.bef763f8a0b425": [
+   "surah"
+  ],
+  "audit.c1d0f0e9d5ddfb": [
+   "wird"
+  ],
+  "audit.c64b1fa6be2b6d": [
+   "ayah"
+  ],
+  "audit.c9043d84a4df38": [
+   "ayah"
+  ],
+  "audit.cde9bc75ab8e05": [
+   "ahadith"
+  ],
+  "audit.d16a582fae4255": [
+   "surah"
+  ],
+  "audit.d26a92d0e56d86": [
+   "wird"
+  ],
+  "audit.d42e1ffc998d60": [
+   "hadith"
+  ],
+  "audit.d4435356fcedb1": [
+   "ahadith"
+  ],
+  "audit.d7816ba112b966": [
+   "mushaf"
+  ],
+  "audit.d901cd66c960e1": [
+   "ayah"
+  ],
+  "audit.df1463528f5f9e": [
+   "mushaf"
+  ],
+  "audit.e932c711b0e2af": [
+   "mushaf",
+   "wird"
+  ],
+  "audit.ee2f4c5b6b8c04": [
+   "wird"
+  ],
+  "audit.f04d726a258ab6": [
+   "hadith"
+  ],
+  "audit.f1507a380fd8e7": [
+   "awrad"
+  ],
+  "audit.f1ffb77fd09827": [
+   "nabra"
+  ],
+  "audit.f41d6de8327ae1": [
+   "wird"
+  ],
+  "audit.f5a5a755b0da23": [
+   "hadith"
+  ],
+  "audit.f5d1f24bc4eced": [
+   "wird"
+  ],
+  "audit.f6ec2e271b3756": [
+   "ayah"
+  ],
+  "audit.f8470c76233050": [
+   "wird"
+  ],
+  "audit.ff8a2f6b2674ee": [
+   "hadith"
+  ],
+  "booksshelfview.EGAqeedahMutunStudya749a22": [
+   "wird"
+  ],
+  "bugreportpanel.AdhkarContentffe89f6": [
+   "adhkar"
+  ],
+  "bugreportpanel.AdhkarCountercebbe06": [
+   "adhkar"
+  ],
+  "bugreportpanel.HadithContent1b66663": [
+   "ahadith"
+  ],
+  "bugreportpanel.HadithLibraryd577479": [
+   "ahadith"
+  ],
+  "bugreportpanel.MushafWirdLayout36aaf7c": [
+   "mushaf",
+   "wird"
+  ],
+  "bugreportpanel.NotificationsAdhan69fd027": [
+   "adhan"
+  ],
+  "bugreportpanel.QuranTextTajweed97ad8d9": [
+   "tajweed"
+  ],
+  "bugreportpanel.WirdProgress27d9865": [
+   "wird"
+  ],
+  "confirm.reader": [
+   "ayah"
+  ],
+  "error.hadithRefresh": [
+   "hadith"
+  ],
+  "error.wirdReminder": [
+   "wird"
+  ],
+  "feedback.prompt.adhkar-content": [
+   "dhikr"
+  ],
+  "feedback.prompt.adhkar-counter": [
+   "dhikr"
+  ],
+  "feedback.prompt.hadith-content": [
+   "hadith"
+  ],
+  "feedback.prompt.hadith-fetch": [
+   "hadith"
+  ],
+  "feedback.prompt.hadith-image-export": [
+   "hadith"
+  ],
+  "feedback.prompt.mushaf-wird-layout": [
+   "ayah",
+   "surah"
+  ],
+  "feedback.prompt.quran-text-tajweed": [
+   "ayah",
+   "surah"
+  ],
+  "feedback.prompt.quran-translation": [
+   "ayah",
+   "surah"
+  ],
+  "feedback.prompt.quran-translation-display": [
+   "ayah"
+  ],
+  "feedback.prompt.wird-progress": [
+   "wird"
+  ],
+  "feedback.section.adhkar-content": [
+   "adhkar"
+  ],
+  "feedback.section.adhkar-counter": [
+   "adhkar"
+  ],
+  "feedback.section.hadith-content": [
+   "hadith"
+  ],
+  "feedback.section.hadith-fetch": [
+   "ahadith"
+  ],
+  "feedback.section.hadith-image-export": [
+   "hadith"
+  ],
+  "feedback.section.mushaf-wird-layout": [
+   "mushaf",
+   "wird"
+  ],
+  "feedback.section.notifications-adhan": [
+   "adhan"
+  ],
+  "feedback.section.quran-text-tajweed": [
+   "tajweed"
+  ],
+  "feedback.section.quran-translation-display": [
+   "ayah"
+  ],
+  "feedback.section.wird-progress": [
+   "awrad"
+  ],
+  "hadith.another": [
+   "hadith"
+  ],
+  "hadith.copy": [
+   "hadith"
+  ],
+  "hadith.grade": [
+   "hadith"
+  ],
+  "hadith.library": [
+   "ahadith"
+  ],
+  "hadith.prayer": [
+   "hadith"
+  ],
+  "hadith.previewImage": [
+   "hadith"
+  ],
+  "hadith.reference": [
+   "hadith"
+  ],
+  "hadith.showAnother": [
+   "hadith"
+  ],
+  "hadith.title": [
+   "ahadith"
+  ],
+  "hadith.today": [
+   "hadith"
+  ],
+  "hadith.todayAndPrayers": [
+   "ahadith"
+  ],
+  "hadithcard.ClosestHadithGotWords5060768": [
+   "hadith"
+  ],
+  "hadithcard.DevHadithByLengthb7c1f45": [
+   "hadith"
+  ],
+  "hadithcard.HadithCopied5c42c36": [
+   "hadith"
+  ],
+  "hadithcard.HadithImageCopiedToClipboard0e07882": [
+   "hadith"
+  ],
+  "hadithcard.HadithImageSavedToGalleryc811d94": [
+   "hadith"
+  ],
+  "hadithcard.HadithOfAbout14d3522": [
+   "hadith"
+  ],
+  "hadithcard.NoHadithsStored44320bc": [
+   "ahadith"
+  ],
+  "hadithcard.NoSavedCommentaryIsAvailable023adc4": [
+   "hadith"
+  ],
+  "hadithcard.SearchYourLibraryOrEntera298773": [
+   "ahadith"
+  ],
+  "hadithcard.SourceHadeethencCom12c9f93": [
+   "ahadith"
+  ],
+  "lessons.context.ctx_14": [
+   "dhikr"
+  ],
+  "lessons.context.ctx_28": [
+   "hajj"
+  ],
+  "lessons.context.ctx_35": [
+   "jumuah"
+  ],
+  "lessons.context.ctx_dua": [
+   "dua"
+  ],
+  "lessons.context.ctx_duha": [
+   "duha"
+  ],
+  "lessons.context.ctx_protection": [
+   "adhkar"
+  ],
+  "lessons.context.ctx_umrah": [
+   "umrah"
+  ],
+  "method.asr": [
+   "asr"
+  ],
+  "method.evFajrDocumented": [
+   "fajr"
+  ],
+  "method.ishaMinutes": [
+   "ramadan"
+  ],
+  "method.noteHighLatitude": [
+   "fajr",
+   "isha"
+  ],
+  "mushafreaderui.Tajweed845696d": [
+   "tajweed"
+  ],
+  "nav.adhkar": [
+   "adhkar"
+  ],
+  "nav.hadith": [
+   "hadith"
+  ],
+  "nav.hadithLong": [
+   "ahadith"
+  ],
+  "nav.quranWird": [
+   "wird"
+  ],
+  "nav.wird": [
+   "wird"
+  ],
+  "notice.adhanDue": [
+   "adhan"
+  ],
+  "notice.adhkarBody": [
+   "adhkar"
+  ],
+  "notice.adhkarReminder": [
+   "adhkar"
+  ],
+  "notice.asrName": [
+   "asr"
+  ],
+  "notice.dailyReading": [
+   "wird"
+  ],
+  "notice.delayed": [
+   "adhan"
+  ],
+  "notice.desktopAdhan": [
+   "adhan"
+  ],
+  "notice.dhuhrName": [
+   "dhuhr"
+  ],
+  "notice.fajrName": [
+   "fajr"
+  ],
+  "notice.hadithBody": [
+   "hadith"
+  ],
+  "notice.hadithReminder": [
+   "hadith"
+  ],
+  "notice.ishaName": [
+   "isha"
+  ],
+  "notice.maghribName": [
+   "maghrib"
+  ],
+  "notice.minutesUntil": [
+   "adhan"
+  ],
+  "notice.mobileAdhanChannel": [
+   "adhan"
+  ],
+  "notice.openAdhkar": [
+   "adhkar"
+  ],
+  "notice.openHadith": [
+   "hadith"
+  ],
+  "notice.prayerPrep": [
+   "adhan"
+  ],
+  "notice.reading": [
+   "wird"
+  ],
+  "notice.readingBody": [
+   "wird"
+  ],
+  "notice.reviewBody": [
+   "wird"
+  ],
+  "notice.reviewDesktop": [
+   "wird"
+  ],
+  "notice.silent": [
+   "adhan"
+  ],
+  "notice.wirdBody": [
+   "wird"
+  ],
+  "notificationspanel.AllowAppNotificationsInSystem50e6d37": [
+   "adhan",
+   "awrad"
+  ],
+  "notificationspanel.AllowTheAdhanAtItse938157": [
+   "adhan"
+  ],
+  "notificationspanel.ManageAdhanWirdAndLessonbfa6533": [
+   "adhan",
+   "awrad"
+  ],
+  "notificationspanel.MemorizationWirdOnlya8baef7": [
+   "wird"
+  ],
+  "notificationspanel.NoWirdReminders9d23e14": [
+   "awrad"
+  ],
+  "notificationspanel.ReadingWirdOnly724875e": [
+   "wird"
+  ],
+  "notificationspanel.TheAdhanFiresAtItsdeadfc2": [
+   "adhan"
+  ],
+  "notificationspanel.TheAdhanMayBeAa1d4394": [
+   "adhan"
+  ],
+  "playlistsheets.NewPlaylistName75bf71e": [
+   "fajr"
+  ],
+  "prayer.adhan": [
+   "adhan"
+  ],
+  "prayer.asr": [
+   "asr"
+  ],
+  "prayer.dhuhr": [
+   "dhuhr"
+  ],
+  "prayer.fajr": [
+   "fajr"
+  ],
+  "prayer.friday": [
+   "jumuah"
+  ],
+  "prayer.isha": [
+   "isha"
+  ],
+  "prayer.maghrib": [
+   "maghrib"
+  ],
+  "prayer.sunriseNoAdhan": [
+   "adhan"
+  ],
+  "preparation.description": [
+   "adhan"
+  ],
+  "qibla.title": [
+   "qibla"
+  ],
+  "qiblacompassscreen.PreciseGpsRequiredForQiblae8817e3": [
+   "qibla"
+  ],
+  "qiblacompassscreen.TheCompassRequiresPreciseDevice8797569": [
+   "qibla"
+  ],
+  "reader.findVerse": [
+   "ayah"
+  ],
+  "reader.indexDetails": [
+   "surah"
+  ],
+  "reader.mushafPage": [
+   "mushaf"
+  ],
+  "reader.noSearchResults": [
+   "wird"
+  ],
+  "reader.pageFrame": [
+   "mushaf"
+  ],
+  "reader.pageFrameHide": [
+   "mushaf"
+  ],
+  "reader.pageFrameShow": [
+   "mushaf"
+  ],
+  "reader.rangeEndsHere": [
+   "wird"
+  ],
+  "reader.rangeStartsHere": [
+   "wird"
+  ],
+  "reader.recitationDownloads.complete": [
+   "mushaf"
+  ],
+  "reader.recitationDownloads.confirm": [
+   "mushaf"
+  ],
+  "reader.recitationDownloads.noMatch": [
+   "surah"
+  ],
+  "reader.recitationDownloads.ready": [
+   "mushaf"
+  ],
+  "reader.recitationDownloads.searchPlaceholder": [
+   "surah"
+  ],
+  "reader.recitationDownloads.total": [
+   "mushaf"
+  ],
+  "reader.recitationExplain.allAyahs": [
+   "ayah"
+  ],
+  "reader.recitationExplain.allNumberedAyahs": [
+   "ayah"
+  ],
+  "reader.recitationExplain.allNumberedRange": [
+   "ayah"
+  ],
+  "reader.recitationExplain.automatic": [
+   "ayah"
+  ],
+  "reader.recitationExplain.ayah": [
+   "ayah"
+  ],
+  "reader.recitationExplain.ayahInUnit": [
+   "ayah"
+  ],
+  "reader.recitationExplain.eachTarget": [
+   "ayah"
+  ],
+  "reader.recitationExplain.firstAyah": [
+   "ayah"
+  ],
+  "reader.recitationExplain.firstNumberedAyah": [
+   "ayah"
+  ],
+  "reader.recitationExplain.firstNumberedRange": [
+   "ayah"
+  ],
+  "reader.recitationExplain.global": [
+   "mushaf"
+  ],
+  "reader.recitationExplain.hizb": [
+   "hizb"
+  ],
+  "reader.recitationExplain.juz": [
+   "juz"
+  ],
+  "reader.recitationExplain.relativeAyah": [
+   "ayah"
+  ],
+  "reader.recitationExplain.relativeAyahs": [
+   "ayah"
+  ],
+  "reader.recitationExplain.rub": [
+   "rub"
+  ],
+  "reader.recitationExplain.surah": [
+   "surah"
+  ],
+  "reader.recitationExplain.wird": [
+   "wird"
+  ],
+  "reader.searchAyah": [
+   "ayah"
+  ],
+  "reader.searchSurah": [
+   "surah"
+  ],
+  "reader.selectVerse": [
+   "ayah"
+  ],
+  "reader.settings": [
+   "mushaf"
+  ],
+  "reader.showVerseTranslation": [
+   "ayah"
+  ],
+  "reader.surah": [
+   "surah"
+  ],
+  "reader.surahIndex": [
+   "wird"
+  ],
+  "reader.tajweedColors": [
+   "tajweed"
+  ],
+  "reader.tajweedOff": [
+   "tajweed"
+  ],
+  "reader.tajweedOn": [
+   "tajweed"
+  ],
+  "reader.title": [
+   "mushaf",
+   "wird"
+  ],
+  "reader.translationEnabled": [
+   "ayah"
+  ],
+  "reader.translationLanguage": [
+   "ayah"
+  ],
+  "reader.verse": [
+   "ayah"
+  ],
+  "reader.verseReference": [
+   "ayah"
+  ],
+  "recitation.assistant.draftChanged": [
+   "wird"
+  ],
+  "recitation.assistant.inDevelopmentIntro": [
+   "nabra"
+  ],
+  "recitation.assistant.input": [
+   "nabra"
+  ],
+  "recitation.assistant.title": [
+   "nabra"
+  ],
+  "recitation.assistant.unavailable": [
+   "nabra"
+  ],
+  "recitation.ayahTab": [
+   "ayah"
+  ],
+  "recitation.guide.all": [
+   "ayah",
+   "wird"
+  ],
+  "recitation.guide.allHelp": [
+   "ayah",
+   "wird"
+  ],
+  "recitation.guide.ambiguity": [
+   "surah"
+  ],
+  "recitation.guide.ambiguityHelp": [
+   "ayah",
+   "surah"
+  ],
+  "recitation.guide.auto": [
+   "ayah"
+  ],
+  "recitation.guide.autoBlock": [
+   "ayah"
+  ],
+  "recitation.guide.autoBlockHelp": [
+   "ayah"
+  ],
+  "recitation.guide.autoHelp": [
+   "ayah"
+  ],
+  "recitation.guide.autoIntro": [
+   "ayah"
+  ],
+  "recitation.guide.betweenHelp": [
+   "ayah"
+  ],
+  "recitation.guide.blockEach": [
+   "ayah"
+  ],
+  "recitation.guide.blockEachHelp": [
+   "ayah"
+  ],
+  "recitation.guide.blockHelp": [
+   "ayah"
+  ],
+  "recitation.guide.blockPagesHelp": [
+   "ayah"
+  ],
+  "recitation.guide.boundedHelp": [
+   "ayah"
+  ],
+  "recitation.guide.boundsHelp": [
+   "ayah",
+   "surah",
+   "wird"
+  ],
+  "recitation.guide.clipHelp": [
+   "surah"
+  ],
+  "recitation.guide.each": [
+   "ayah"
+  ],
+  "recitation.guide.eachHelp": [
+   "ayah"
+  ],
+  "recitation.guide.eachIntro": [
+   "ayah"
+  ],
+  "recitation.guide.firstHelp": [
+   "wird"
+  ],
+  "recitation.guide.fixedHelp": [
+   "ayah",
+   "surah"
+  ],
+  "recitation.guide.i0": [
+   "nabra",
+   "wird"
+  ],
+  "recitation.guide.i1": [
+   "wird"
+  ],
+  "recitation.guide.i2": [
+   "ayah",
+   "hizb",
+   "juz",
+   "rub",
+   "surah"
+  ],
+  "recitation.guide.i3": [
+   "ayah"
+  ],
+  "recitation.guide.i5": [
+   "ayah"
+  ],
+  "recitation.guide.i6": [
+   "ayah"
+  ],
+  "recitation.guide.i7": [
+   "ayah"
+  ],
+  "recitation.guide.localHelp": [
+   "rub",
+   "wird"
+  ],
+  "recitation.guide.m_automatic": [
+   "ayah"
+  ],
+  "recitation.guide.m_each": [
+   "ayah"
+  ],
+  "recitation.guide.m_global": [
+   "mushaf",
+   "wird"
+  ],
+  "recitation.guide.m_relative": [
+   "ayah"
+  ],
+  "recitation.guide.multiplyHelp": [
+   "ayah"
+  ],
+  "recitation.guide.numbersHelp": [
+   "ayah",
+   "mushaf",
+   "surah",
+   "wird"
+  ],
+  "recitation.guide.overview.controls.body": [
+   "ayah",
+   "surah"
+  ],
+  "recitation.guide.overview.nabra.body": [
+   "nabra"
+  ],
+  "recitation.guide.overview.nabra.title": [
+   "nabra"
+  ],
+  "recitation.guide.overview.scoped.body": [
+   "mushaf",
+   "wird"
+  ],
+  "recitation.guide.overview.scoped.title": [
+   "wird"
+  ],
+  "recitation.guide.pauseIntro": [
+   "ayah"
+  ],
+  "recitation.guide.relativeHelp": [
+   "ayah",
+   "surah"
+  ],
+  "recitation.guide.replyHelp": [
+   "ayah"
+  ],
+  "recitation.guide.scopeIntro": [
+   "wird"
+  ],
+  "recitation.guide.smallerHelp": [
+   "ayah"
+  ],
+  "recitation.guide.speedHelp": [
+   "ayah",
+   "wird"
+  ],
+  "recitation.guide.surahWins": [
+   "surah"
+  ],
+  "recitation.guide.surahWinsHelp": [
+   "ayah",
+   "hizb",
+   "juz",
+   "rub",
+   "surah"
+  ],
+  "recitation.guide.t3": [
+   "ayah"
+  ],
+  "recitation.guide.togetherHelp": [
+   "ayah"
+  ],
+  "recitation.guide.u_ayah": [
+   "ayah"
+  ],
+  "recitation.guide.u_ayahs": [
+   "ayah"
+  ],
+  "recitation.guide.u_hizb": [
+   "hizb"
+  ],
+  "recitation.guide.u_juz": [
+   "juz"
+  ],
+  "recitation.guide.u_rub": [
+   "rub"
+  ],
+  "recitation.guide.u_surah": [
+   "surah"
+  ],
+  "recitation.guide.u_wird": [
+   "wird"
+  ],
+  "recitation.guide.ui.fits": [
+   "wird"
+  ],
+  "recitation.guide.ui.invalid": [
+   "wird"
+  ],
+  "recitation.guide.ui.preview": [
+   "wird"
+  ],
+  "recitation.guide.unitsIntro": [
+   "ayah",
+   "hizb",
+   "juz",
+   "rub",
+   "surah"
+  ],
+  "recitation.provider.externalHelp": [
+   "wird"
+  ],
+  "recitation.provider.nabraHelp": [
+   "nabra"
+  ],
+  "recitation.provider.testHelp": [
+   "wird"
+  ],
+  "recitation.rangeAyah": [
+   "ayah"
+  ],
+  "recitation.smartCeiling": [
+   "ayah"
+  ],
+  "recitation.smartHint": [
+   "ayah"
+  ],
+  "reminder.wird": [
+   "awrad"
+  ],
+  "settings.hadithFontSize": [
+   "hadith"
+  ],
+  "ui.00bedeb4fd9641c9": [
+   "ahadith"
+  ],
+  "ui.019c0239f9b82a85": [
+   "hadith"
+  ],
+  "ui.031a6006933df0ed": [
+   "fajr"
+  ],
+  "ui.03bf9e7a8e4967f5": [
+   "adhan"
+  ],
+  "ui.04e7ba314993f63c": [
+   "wird"
+  ],
+  "ui.074e758ba015bbd7": [
+   "ahadith"
+  ],
+  "ui.08d2b8b68e25297a": [
+   "ahadith"
+  ],
+  "ui.0d0db8e7381cf501": [
+   "adhan"
+  ],
+  "ui.0df3c1ad9c617088": [
+   "adhan"
+  ],
+  "ui.1093a4fd6fee592e": [
+   "wird"
+  ],
+  "ui.10bf997b08d47d65": [
+   "jumuah"
+  ],
+  "ui.10ed66dae38eb714": [
+   "hadith"
+  ],
+  "ui.114965a4f876975c": [
+   "awrad"
+  ],
+  "ui.13f1c5b91227d170": [
+   "wird"
+  ],
+  "ui.16fed48fe9713357": [
+   "hadith"
+  ],
+  "ui.17e1fed519498bb5": [
+   "adhan"
+  ],
+  "ui.1818dfa8e1b3e5d1": [
+   "wird"
+  ],
+  "ui.18f38080a05b5df1": [
+   "awrad"
+  ],
+  "ui.193cd66c9ee55d2f": [
+   "hadith"
+  ],
+  "ui.1e30b5159e98f591": [
+   "mushaf"
+  ],
+  "ui.1f06199123ae180a": [
+   "ayah"
+  ],
+  "ui.1ff28bdafa89935f": [
+   "fajr"
+  ],
+  "ui.20ab162df5df9a55": [
+   "mushaf"
+  ],
+  "ui.20b32a13d78dd59c": [
+   "asr"
+  ],
+  "ui.215b477f92b46cfd": [
+   "awrad"
+  ],
+  "ui.22a2eaffe50f9283": [
+   "hadith"
+  ],
+  "ui.2318618e1fba61ba": [
+   "surah"
+  ],
+  "ui.245cd48d7fffc82c": [
+   "dhikr"
+  ],
+  "ui.266fb4aed592dab1": [
+   "surah",
+   "wird"
+  ],
+  "ui.284d15d134f280b4": [
+   "adhan"
+  ],
+  "ui.2b368b0d658b2148": [
+   "adhkar",
+   "ahadith",
+   "awrad"
+  ],
+  "ui.2f13379bf81e8543": [
+   "dhikr"
+  ],
+  "ui.310ed75cff2a4cf5": [
+   "hadith"
+  ],
+  "ui.311d0632ef1c9274": [
+   "wird"
+  ],
+  "ui.319900d1bcf9bb3a": [
+   "wird"
+  ],
+  "ui.32df006242dc8f0b": [
+   "mushaf"
+  ],
+  "ui.35e9ee2c1775b47d": [
+   "jumuah"
+  ],
+  "ui.364499b861f133dc": [
+   "ahadith"
+  ],
+  "ui.366beae12cdac4b6": [
+   "ahadith"
+  ],
+  "ui.38588017d1ab1355": [
+   "wird"
+  ],
+  "ui.3b6d1ad9f7cbf935": [
+   "adhan"
+  ],
+  "ui.3b75fce72f101221": [
+   "isha"
+  ],
+  "ui.3f2b034ef116b2b7": [
+   "ayah",
+   "hadith"
+  ],
+  "ui.3faae60d75db3a5e": [
+   "adhan"
+  ],
+  "ui.3ffccec55d75f4f6": [
+   "adhan"
+  ],
+  "ui.45adf3b21284bbd9": [
+   "hizb"
+  ],
+  "ui.4b5d33ddf974fee1": [
+   "hizb",
+   "rub"
+  ],
+  "ui.4c101b4dad6bf935": [
+   "wird"
+  ],
+  "ui.4e32bc17d918a564": [
+   "tajweed"
+  ],
+  "ui.501d17f3eb0bb3f8": [
+   "adhan"
+  ],
+  "ui.5072618f7d64a72a": [
+   "wird"
+  ],
+  "ui.53567dd0f4d6665a": [
+   "hadith"
+  ],
+  "ui.54ce5a6f0cee219b": [
+   "tajweed"
+  ],
+  "ui.56fa81bdf283d412": [
+   "adhan"
+  ],
+  "ui.591a8f5babf79cf9": [
+   "adhkar"
+  ],
+  "ui.59cc6942d5f42055": [
+   "adhan"
+  ],
+  "ui.5d19a1102074985d": [
+   "dhikr"
+  ],
+  "ui.5ee1a6e8d815b7aa": [
+   "wird"
+  ],
+  "ui.5f6a38ee8feb3b56": [
+   "adhan"
+  ],
+  "ui.642c83b5575fb979": [
+   "wird"
+  ],
+  "ui.65404bb7b624c8ef": [
+   "adhan"
+  ],
+  "ui.676866ff25b8b920": [
+   "wird"
+  ],
+  "ui.68f1e35b555b13c7": [
+   "adhan"
+  ],
+  "ui.6932bfc10a3385e8": [
+   "ahadith"
+  ],
+  "ui.6a1356af14bda62d": [
+   "ahadith"
+  ],
+  "ui.6a550a55335f0526": [
+   "ahadith"
+  ],
+  "ui.6bda0ea251c4dc66": [
+   "jumuah"
+  ],
+  "ui.6c354e65f770831e": [
+   "wird"
+  ],
+  "ui.6f76ba6e920c49d8": [
+   "adhan"
+  ],
+  "ui.76a3ff0d0400f7f3": [
+   "adhan"
+  ],
+  "ui.76ee5e9c7789250a": [
+   "adhan"
+  ],
+  "ui.797cefc52f151ac6": [
+   "wird"
+  ],
+  "ui.79e752aece11c38c": [
+   "isha"
+  ],
+  "ui.7e3a103ee7415691": [
+   "wird"
+  ],
+  "ui.7feae85fd776d47e": [
+   "ahadith"
+  ],
+  "ui.84bb69010bf8b7df": [
+   "wird"
+  ],
+  "ui.8ba8b810284eed62": [
+   "ahadith"
+  ],
+  "ui.8c211094786b4863": [
+   "hadith"
+  ],
+  "ui.8eb6ceab71cf58e1": [
+   "adhkar"
+  ],
+  "ui.902bc5ab0bc888b5": [
+   "wird"
+  ],
+  "ui.91656c3bc2e03380": [
+   "adhkar",
+   "dhikr"
+  ],
+  "ui.9baf689bea9d83ef": [
+   "adhkar",
+   "mushaf"
+  ],
+  "ui.9d71df93017e487a": [
+   "awrad"
+  ],
+  "ui.a176b1ff4655a425": [
+   "adhkar",
+   "ahadith",
+   "awrad"
+  ],
+  "ui.a1e43e2005f43ddf": [
+   "adhan"
+  ],
+  "ui.a272e6208bc94ff4": [
+   "hadith"
+  ],
+  "ui.a4444ed668d09727": [
+   "adhan"
+  ],
+  "ui.a491b054b4b37049": [
+   "wird"
+  ],
+  "ui.a872f97aa8de3dd7": [
+   "adhkar"
+  ],
+  "ui.aa2283699af602ad": [
+   "wird"
+  ],
+  "ui.ab862714beb29a10": [
+   "ahadith"
+  ],
+  "ui.ac1092ea254ccce3": [
+   "wird"
+  ],
+  "ui.ac43eb235fcec9f8": [
+   "ahadith"
+  ],
+  "ui.ad20ee26db6a6d29": [
+   "wird"
+  ],
+  "ui.af59d5ec14a32c9e": [
+   "awrad",
+   "ayah",
+   "hadith"
+  ],
+  "ui.b166b5a71dec2522": [
+   "wird"
+  ],
+  "ui.b36e86980a7e86b0": [
+   "ahadith"
+  ],
+  "ui.b4c9cfeffc6cfd37": [
+   "adhan"
+  ],
+  "ui.bb513645fdc6c80d": [
+   "wird"
+  ],
+  "ui.bba6fd4f1692fbcc": [
+   "ahadith"
+  ],
+  "ui.bf18ce0dc32b7d6d": [
+   "maghrib"
+  ],
+  "ui.bfdc4b0359500f68": [
+   "ahadith"
+  ],
+  "ui.c7940d0960f760b6": [
+   "hadith"
+  ],
+  "ui.cb736889337a4954": [
+   "adhan"
+  ],
+  "ui.ccdc64160a797205": [
+   "dhikr"
+  ],
+  "ui.cce1200df061ef87": [
+   "wird"
+  ],
+  "ui.ce197ad81fc42de7": [
+   "hadith"
+  ],
+  "ui.ce2aef4a484a29d3": [
+   "hadith"
+  ],
+  "ui.d16adee32d01cca3": [
+   "dhuhr",
+   "jumuah"
+  ],
+  "ui.d2402074b83cabb7": [
+   "adhan"
+  ],
+  "ui.d3479ecb4967b08c": [
+   "wird"
+  ],
+  "ui.d39123f768875067": [
+   "hadith"
+  ],
+  "ui.d41a97a8d4f47964": [
+   "adhan"
+  ],
+  "ui.da3c7da99718b9be": [
+   "ahadith"
+  ],
+  "ui.da9d29604684357f": [
+   "awrad",
+   "ayah",
+   "mushaf",
+   "wird"
+  ],
+  "ui.db02604802d80edd": [
+   "awrad"
+  ],
+  "ui.db2e0c99a0c3cb82": [
+   "awrad"
+  ],
+  "ui.dc07f291d418ff0e": [
+   "juz"
+  ],
+  "ui.dcd299b35ed787df": [
+   "adhan"
+  ],
+  "ui.dd8e2aef297e57e7": [
+   "hadith"
+  ],
+  "ui.deb700ad594b2680": [
+   "wird"
+  ],
+  "ui.decd960fdfa9f7bd": [
+   "hadith"
+  ],
+  "ui.df0a11f1675c7653": [
+   "wird"
+  ],
+  "ui.e2b5cb902a84805f": [
+   "adhan"
+  ],
+  "ui.e520d61547256ad4": [
+   "wird"
+  ],
+  "ui.e5961aa64564213d": [
+   "fajr"
+  ],
+  "ui.e85915968c23d2cf": [
+   "adhan",
+   "ahadith"
+  ],
+  "ui.e86ea03a456c624a": [
+   "hadith"
+  ],
+  "ui.e9aabfb439af5d67": [
+   "surah",
+   "wird"
+  ],
+  "ui.ec229f0bce5fd8d3": [
+   "adhan",
+   "awrad"
+  ],
+  "ui.ecf0d761f18a9b1e": [
+   "hadith"
+  ],
+  "ui.ef444ebbcb574cc2": [
+   "adhan"
+  ],
+  "ui.ef46d26e98084632": [
+   "mushaf"
+  ],
+  "ui.f0faa64461026602": [
+   "isha"
+  ],
+  "ui.f1817a594f06bb97": [
+   "wird"
+  ],
+  "ui.f24cb3c105f67c7a": [
+   "tajweed"
+  ],
+  "ui.f38be6932481917a": [
+   "ahadith"
+  ],
+  "ui.f405f2929a78ba0e": [
+   "tajweed"
+  ],
+  "ui.f92e85ac54b3adae": [
+   "hadith"
+  ],
+  "ui.f94f636bff35d3bf": [
+   "ahadith"
+  ],
+  "ui.fa35e221b8445b45": [
+   "jumuah"
+  ],
+  "ui.ff2c3b12cc7807bb": [
+   "ahadith"
+  ],
+  "ui.ffe1eee5ffb0ec04": [
+   "dhikr"
+  ],
+  "update.release103.adhkar": [
+   "adhkar"
+  ],
+  "update.release103.translation": [
+   "mushaf"
+  ],
+  "update.release104.downloads.detail": [
+   "surah"
+  ],
+  "update.release104.mushaf.title": [
+   "mushaf"
+  ],
+  "update.release104.nabra.detail": [
+   "tajweed"
+  ],
+  "update.release104.nabra.title": [
+   "nabra",
+   "tajweed"
+  ],
+  "update.release104.prayer.detail": [
+   "qibla"
+  ],
+  "update.release104.prayer.title": [
+   "qibla"
+  ],
+  "update.release104.recitation.detail": [
+   "ayah",
+   "rub",
+   "surah",
+   "wird"
+  ],
+  "update.release104.settings.detail": [
+   "hadith"
+  ],
+  "usage.category.hadith": [
+   "ahadith"
+  ],
+  "wird.amount": [
+   "wird"
+  ],
+  "wird.end": [
+   "wird"
+  ],
+  "wird.fromVerse": [
+   "ayah"
+  ],
+  "wird.fullReview": [
+   "wird"
+  ],
+  "wird.memorization": [
+   "wird"
+  ],
+  "wird.openReading": [
+   "wird"
+  ],
+  "wird.openReview": [
+   "wird"
+  ],
+  "wird.outside": [
+   "wird"
+  ],
+  "wird.random": [
+   "wird"
+  ],
+  "wird.rangePosition": [
+   "wird"
+  ],
+  "wird.reading": [
+   "wird"
+  ],
+  "wird.reminderOff": [
+   "wird"
+  ],
+  "wird.savedVerse": [
+   "ayah"
+  ],
+  "wird.selected": [
+   "wird"
+  ],
+  "wird.settings": [
+   "wird"
+  ],
+  "wird.toVerse": [
+   "ayah"
+  ],
+  "wird.unit.hizb": [
+   "hizb"
+  ],
+  "wird.unit.juz": [
+   "juz"
+  ],
+  "wird.unit.rub": [
+   "rub"
+  ],
+  "wird.unit.surah": [
+   "surah"
+  ],
+  "wirdscreen.AnotherRandomPortion391c961": [
+   "wird"
+  ],
+  "wirdscreen.CompletedMemorizationNext40e72f4": [
+   "wird"
+  ],
+  "wirdscreen.LoadingRoutine626b990": [
+   "wird"
+  ],
+  "wirdscreen.NotificationPermissionIsBlockedIne138675": [
+   "wird"
+  ]
+ },
+ "surahNames": [
+  "audit.d4697657de2047",
+  "surah.name.1",
+  "surah.name.10",
+  "surah.name.100",
+  "surah.name.101",
+  "surah.name.102",
+  "surah.name.103",
+  "surah.name.104",
+  "surah.name.105",
+  "surah.name.106",
+  "surah.name.107",
+  "surah.name.108",
+  "surah.name.109",
+  "surah.name.11",
+  "surah.name.110",
+  "surah.name.111",
+  "surah.name.112",
+  "surah.name.113",
+  "surah.name.114",
+  "surah.name.12",
+  "surah.name.13",
+  "surah.name.14",
+  "surah.name.15",
+  "surah.name.16",
+  "surah.name.17",
+  "surah.name.18",
+  "surah.name.19",
+  "surah.name.2",
+  "surah.name.20",
+  "surah.name.21",
+  "surah.name.22",
+  "surah.name.23",
+  "surah.name.24",
+  "surah.name.25",
+  "surah.name.26",
+  "surah.name.27",
+  "surah.name.28",
+  "surah.name.29",
+  "surah.name.3",
+  "surah.name.30",
+  "surah.name.31",
+  "surah.name.32",
+  "surah.name.33",
+  "surah.name.34",
+  "surah.name.35",
+  "surah.name.36",
+  "surah.name.37",
+  "surah.name.38",
+  "surah.name.39",
+  "surah.name.4",
+  "surah.name.40",
+  "surah.name.41",
+  "surah.name.42",
+  "surah.name.43",
+  "surah.name.44",
+  "surah.name.45",
+  "surah.name.46",
+  "surah.name.47",
+  "surah.name.48",
+  "surah.name.49",
+  "surah.name.5",
+  "surah.name.50",
+  "surah.name.51",
+  "surah.name.52",
+  "surah.name.53",
+  "surah.name.54",
+  "surah.name.55",
+  "surah.name.56",
+  "surah.name.57",
+  "surah.name.58",
+  "surah.name.59",
+  "surah.name.6",
+  "surah.name.60",
+  "surah.name.61",
+  "surah.name.62",
+  "surah.name.63",
+  "surah.name.64",
+  "surah.name.65",
+  "surah.name.66",
+  "surah.name.67",
+  "surah.name.68",
+  "surah.name.69",
+  "surah.name.7",
+  "surah.name.70",
+  "surah.name.71",
+  "surah.name.72",
+  "surah.name.73",
+  "surah.name.74",
+  "surah.name.75",
+  "surah.name.76",
+  "surah.name.77",
+  "surah.name.78",
+  "surah.name.79",
+  "surah.name.8",
+  "surah.name.80",
+  "surah.name.81",
+  "surah.name.82",
+  "surah.name.83",
+  "surah.name.84",
+  "surah.name.85",
+  "surah.name.86",
+  "surah.name.87",
+  "surah.name.88",
+  "surah.name.89",
+  "surah.name.9",
+  "surah.name.90",
+  "surah.name.91",
+  "surah.name.92",
+  "surah.name.93",
+  "surah.name.94",
+  "surah.name.95",
+  "surah.name.96",
+  "surah.name.97",
+  "surah.name.98",
+  "surah.name.99",
+  "tajweed.transliteration.mushaddadat"
+ ],
+ "_review": {},
+ "excluded": {
+  "ui.658b9489f6bcf458": {
+   "ar": "المظهر العصري",
+   "why": "not the religious term here (asr)"
+  },
+  "ui.ce5a582d9219fd69": {
+   "ar": "محراب وقفٌ خالصٌ للمسلمين في شتى بقاع الأرض، طُوّر ابتغاءَ و",
+   "why": "ذكره = remembrance of Allah in general, not the dhikr term"
+  },
+  "ui.85f24ace9c10ce4e": {
+   "ar": "يجب نسبة الكود الأصلي إلى مطوّره الأصلي وذكر اسم مشروع «محرا",
+   "why": "not the religious term here (dhikr)"
+  },
+  "ui.530e56716206a125": {
+   "ar": "معاينة بطاقة الويدجيت، صلاة الظهر والوقت المتبقي",
+   "why": "not the religious term here (dhuhr)"
+  },
+  "feedback.prompt.notifications-adhan": {
+   "ar": "ما الصلاة أو التنبيه؟ هل ظهر الإشعار أو اشتغل الصوت؟",
+   "why": "not the religious term here (dhuhr)"
+  },
+  "feedback.prompt.mushaf-wird-layout": {
+   "ar": "ما السورة والآية والرواية والصفحة؟ ماذا ظهر على الشاشة؟",
+   "why": "not the religious term here (dhuhr)"
+  },
+  "feedback.prompt.hadith-image-export": {
+   "ar": "ما الحديث وما الإجراء الذي تعذّر؟ هل ظهر طلب إذن أو خطأ؟",
+   "why": "not the religious term here (dhuhr)"
+  },
+  "feedback.prompt.hadith-fetch": {
+   "ar": "ما عبارة البحث أو رابط الحديث؟ ماذا ظهر بعد الجلب؟",
+   "why": "not the religious term here (dhuhr)"
+  },
+  "feedback.prompt.storage-performance": {
+   "ar": "أين ظهر البطء أو اختلاف القياس؟ هل يتكرر بعد إعادة فتح التطب",
+   "why": "not the religious term here (dhuhr)"
+  },
+  "reader.recitationExplain.clippedTarget": {
+   "ar": "الجزء المتقاطع فقط من {target} داخل الحدود المسموحة",
+   "why": "not the religious term here (juz)"
+  },
+  "recitation.guide.clipHelp": {
+   "ar": "الصفحة 3 تعبر حدود السورة، فيأخذ clip جزءها الواقع داخلها فق",
+   "why": "not the religious term here (juz)"
+  },
+  "audit.a339c1bfd67d41": {
+   "ar": "لام التعريف تُظهر عند أربعة عشر حرفًا مجموعة في «ابغ حجك وخف",
+   "why": "not the religious term here (hajj)"
+  },
+  "audit.39f5be0b6d799d": {
+   "ar": "النص طويل جداً لصورة واحدة؛ لم يُقص أي جزء منه.",
+   "why": "not the religious term here (juz)"
+  },
+  "audit.55aed9ad270bb4": {
+   "ar": "**تم إخفاء جزء من رد النموذج لعدم التزامه بالقواعد:** كود لا",
+   "why": "not the religious term here (juz)"
+  },
+  "recitation.guide.noClipHelp": {
+   "ar": "السطر نفسه دون clip مرفوض برسالة تذكر الجزء الواقع داخل الحا",
+   "why": "not the religious term here (juz)"
+  },
+  "recitation.guide.i0": {
+   "ar": "لغة التكرار طريقة قصيرة ودقيقة لتقول لمحراب كيف تريد أن تستم",
+   "why": "not the religious term here (juz)"
+  },
+  "recitation.guide.m_clip": {
+   "ar": "clip: يأخذ الجزء الواقع داخل الحاوية فقط.",
+   "why": "not the religious term here (juz)"
+  },
+  "method.nameMorocco": {
+   "ar": "إعداد المغرب",
+   "why": "not the religious term here (maghrib)"
+  },
+  "theme.modernStyle": {
+   "ar": "المظهر العصري",
+   "why": "not the religious term here (asr)"
+  },
+  "aboutqibladialogs.DerivativeWorksMustRetainAttributiond9c20a5": {
+   "ar": "يجب نسبة الكود الأصلي إلى مطوّره الأصلي وذكر اسم مشروع «محرا",
+   "why": "not the religious term here (dhikr)"
+  },
+  "about.source.quranText": {
+   "ar": "النص القرآني وخطوطه (حفص وورش) · مجمع الملك فهد لطباعة المصح",
+   "why": "official institution name"
+  },
+  "audioplayerwidgets.PlaybackSpeedPitchPreserved0696924": {
+   "ar": "سرعة التشغيل (مع حفظ نبرة الصوت)",
+   "why": "نبرة الصوت = voice pitch, not the Nabra brand"
+  }
+ }
+}

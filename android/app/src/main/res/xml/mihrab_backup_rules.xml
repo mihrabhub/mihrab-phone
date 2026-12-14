@@ -2,4 +2,6 @@
 <full-backup-content>
     <exclude domain="sharedpref" path="mihrab.local-sync.v1.xml"/>
     <exclude domain="sharedpref" path="mihrab.assistant.vault.v1.xml"/>
+    <!-- Sealed by a Keystore key, which never leaves the phone: useless elsewhere. -->
+    <exclude domain="sharedpref" path="mihrab_vault.xml"/>
 </full-backup-content>

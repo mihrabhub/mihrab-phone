@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">محراب</string>
+    <string name="prayer_widget_description">محراب: الصلاة القادمة وموعدها والوقت المتبقي من المواقيت المحفوظة.</string>
+    <string name="widget_preview">محراب · معاينة</string>
+    <string name="widget_next_prayer">الصلاة القادمة</string>
+    <string name="widget_example_prayer">صلاة الظهر</string>
+    <string name="widget_remaining">الوقت المتبقي</string>
+    <string name="widget_elapsed">مضى على الأذان</string>
+    <string name="widget_refresh">افتح محراب لتحديث المواقيت</string>
+    <string name="channel_adhan">الأذان</string>
+    <string name="channel_visible">تذكيرات محراب</string>
+    <string name="channel_quiet">تنبيهات هادئة</string>
+    <string name="notif_summary">تنبيهات محراب</string>
+    <string name="widget_name_prayer">مواقيت الصلاة</string>
+    <string name="widget_name_prayer_small">الصلاة القادمة</string>
+    <string name="widget_name_prayer_large">مواقيت الصلاة (كبير)</string>
+    <string name="widget_name_tasbih">التسبيح</string>
+    <string name="widget_name_zakat">الزكاة</string>
+    <string name="widget_tasbih_description">محراب: عدّ التسبيح بلمسة.</string>
+    <string name="widget_zakat_description">محراب: الأيام الباقية على حولان الحول.</string>
+    <string name="widget_open_app">فتح التطبيق</string>
+    <string name="widget_reset">تصفير</string>
+    <string name="widget_zakat_hawl">يوم الزكاة</string>
+    <string name="widget_zakat_none">حدّد يوم زكاتك من التطبيق</string>
+</resources>

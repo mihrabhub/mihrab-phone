@@ -1,0 +1,336 @@
+{
+  "v": 2,
+  "_doc": "Engine parameters for money zakat (cash, gold, silver, trade goods, receivables, jewelry). One value per madhhab = the relied-upon (mu'tamad) view. Sources: docs/zakat-fiqh.zubda.md. status: pending = not confirmed from the madhhab's own texts.",
+  "madhhabs": [
+    "hanafi",
+    "maliki",
+    "shafii",
+    "hanbali"
+  ],
+  "common": {
+    "gold_nisab_g": 85,
+    "silver_nisab_g": 595,
+    "rate": 0.025,
+    "hawl": "lunar",
+    "lunar_year_days": 354.367,
+    "personal_use_assets": "exempt",
+    "savings_for_needs": "due",
+    "fixed_business_assets": "exempt",
+    "haram_jewelry": "due",
+    "trade_goods_join_metals_and_cash": true,
+    "cash_is_like_gold_silver": true,
+    "cash_nisab": "lower_of_gold_silver",
+    "currencies_combine": "by_value"
+  },
+  "rules": {
+    "inaccessible_wealth": {
+      "_q": "Lost, seized or frozen money recovered after years",
+      "values": {
+        "hanafi": "new_hawl_from_recovery",
+        "maliki": "one_year_on_recovery",
+        "shafii": "all_past_years",
+        "hanbali": "all_past_years"
+      }
+    },
+    "impure_metal": {
+      "values": {
+        "hanafi": "majority_rule",
+        "maliki": "circulating_as_pure",
+        "shafii": "pure_content_only",
+        "hanbali": "pure_content_only"
+      },
+      "_defs": {
+        "majority_rule": "pure > 50%: whole weight counts as pure; else pure content only (whole value if held for trade)",
+        "circulating_as_pure": "circulating coin counts as pure; otherwise pure content",
+        "pure_content_only": "pure = weight * karat / 24"
+      }
+    },
+    "combine_gold_silver": {
+      "values": {
+        "hanafi": "by_value_best_for_poor",
+        "maliki": "by_parts",
+        "shafii": "none",
+        "hanbali": "by_parts"
+      },
+      "_defs": {
+        "by_parts": "gold_g/85 + silver_g/595 >= 1",
+        "by_value_best_for_poor": "value one metal in the other, whichever makes nisab reached",
+        "none": "each metal must reach its own nisab; cash and trade goods still join each"
+      }
+    },
+    "nisab_continuity": {
+      "_q": "Must nisab exist the whole hawl?",
+      "values": {
+        "hanafi": "endpoints",
+        "maliki": "whole_year_profit_completes",
+        "shafii": "whole_year",
+        "hanbali": "whole_year_tolerate_trivial"
+      },
+      "_defs": {
+        "endpoints": "nisab at start and end; a dip in between is ignored unless wealth vanished entirely",
+        "whole_year": "any dip below nisab breaks the hawl; restart when nisab is reached again",
+        "whole_year_profit_completes": "profit/growth counts with the base hawl even if base < nisab; a new income that restores nisab moves the hawl to its date",
+        "whole_year_tolerate_trivial": "as whole_year, a trivial dip is forgiven"
+      }
+    },
+    "trade_goods_nisab_check": {
+      "values": {
+        "hanafi": "endpoints",
+        "maliki": "end_of_year",
+        "shafii": "end_of_year",
+        "hanbali": "whole_year"
+      }
+    },
+    "growth_income": {
+      "_q": "Profit of trade",
+      "values": {
+        "hanafi": "join_base_hawl",
+        "maliki": "join_base_hawl",
+        "shafii": "join_base_hawl",
+        "hanbali": "join_base_hawl"
+      }
+    },
+    "new_income": {
+      "_q": "Salary, gift, inheritance received during the hawl",
+      "values": {
+        "hanafi": "join_base_hawl",
+        "maliki": "own_hawl",
+        "shafii": "own_hawl_join_nisab",
+        "hanbali": "own_hawl_join_nisab"
+      },
+      "_defs": {
+        "join_base_hawl": "zakat on all at the base hawl date",
+        "own_hawl": "each income has its own hawl from receipt",
+        "own_hawl_join_nisab": "own hawl, but counts toward nisab with the base"
+      }
+    },
+    "early_payment": {
+      "_q": "Paying before the hawl ends (used to pay all incomes at one date)",
+      "values": {
+        "hanafi": "years",
+        "maliki": "about_one_month",
+        "shafii": "one_year",
+        "hanbali": "two_years"
+      },
+      "_ui": "maliki: the app must track each income's hawl; cannot advance-pay months ahead"
+    },
+    "own_debt_deduction": {
+      "values": {
+        "hanafi": "any_human_claim_due_or_deferred",
+        "maliki": "due_or_deferred_after_offset",
+        "shafii": "none",
+        "hanbali": "human_debt_due_or_deferred_after_offset"
+      },
+      "_defs": {
+        "after_offset": "first set the debt against surplus non-zakatable assets (beyond basic needs); deduct only the remainder"
+      }
+    },
+    "receivable_solvent": {
+      "values": {
+        "hanafi": "yearly_pay_on_receipt",
+        "maliki": "trade_yearly_loan_one_year_on_receipt",
+        "shafii": "yearly_pay_now",
+        "hanbali": "yearly_pay_on_receipt"
+      },
+      "_hanafi_detail": "strong (loan, trade price) and medium (price of personal goods): past years on receipt; weak (dower, inheritance, compensation): new hawl from receipt"
+    },
+    "receivable_doubtful": {
+      "_q": "Debt on an insolvent, denier or procrastinator",
+      "values": {
+        "hanafi": "new_hawl_from_receipt",
+        "maliki": "one_year_on_receipt",
+        "shafii": "all_past_years_on_receipt",
+        "hanbali": "all_past_years_on_receipt"
+      }
+    },
+    "jewelry_personal": {
+      "values": {
+        "hanafi": "due",
+        "maliki": "exempt",
+        "shafii": "exempt",
+        "hanbali": "exempt"
+      }
+    },
+    "jewelry_stored_or_for_rent": {
+      "values": {
+        "hanafi": "due",
+        "maliki": "stored_due_rental_exempt",
+        "shafii": "due",
+        "hanbali": "due"
+      }
+    },
+    "jewelry_valuation": {
+      "values": {
+        "hanafi": "weight",
+        "maliki": "weight",
+        "shafii": "weight_nisab_value_payment",
+        "hanbali": "weight_nisab_value_payment"
+      },
+      "_note": "jewelry held for trade: market value for nisab and payment in all four"
+    },
+    "trade_goods_valuation": {
+      "values": {
+        "hanafi": "market_value_at_hawl",
+        "maliki": "manager_yearly_hoarder_on_sale",
+        "shafii": "market_value_at_hawl",
+        "hanbali": "market_value_at_hawl"
+      },
+      "_defs": {
+        "manager_yearly_hoarder_on_sale": "regular trader values stock every hawl; a trader who waits for price rises pays once, for one year, when he sells"
+      }
+    },
+    "trade_goods_acquisition": {
+      "values": {
+        "hanafi": "intent_at_purchase",
+        "maliki": "intent_and_exchange",
+        "shafii": "intent_and_exchange",
+        "hanbali": "intent_and_own_act"
+      },
+      "_note": "inheritance never becomes trade goods by intention alone (except hanafi/hanbali minority)"
+    },
+    "excess_over_nisab": {
+      "values": {
+        "hanafi": "steps_of_fifth_nisab",
+        "maliki": "pro_rata",
+        "shafii": "pro_rata",
+        "hanbali": "pro_rata"
+      },
+      "_defs": {
+        "steps_of_fifth_nisab": "nothing on the excess until it reaches 1/5 nisab (40 dirham / 4 mithqal), then per full fifth"
+      }
+    },
+    "pay_in_other_form": {
+      "values": {
+        "hanafi": "any_value",
+        "maliki": "gold_silver_interchangeable_cash_ok",
+        "shafii": "same_kind_only",
+        "hanbali": "gold_silver_interchangeable"
+      },
+      "source": {
+        "hanbali": "Kashshaf 2/233 shamela 21642/737"
+      }
+    }
+  },
+  "country_overrides": {
+    "_doc": "Optional per-country settings shown as 'common practice in your country'. Not verified against official bodies yet.",
+    "_override_doc": "A value '<madhhab>+overrides:<body>' means: apply the base madhhab, and wherever the official body's documented preference differs, apply that preference instead. Purely contemporary items follow contemporary_reference as for every country.",
+    "default_madhhab": {
+      "MA": "maliki",
+      "DZ": "maliki",
+      "TN": "maliki",
+      "LY": "maliki",
+      "MR": "maliki",
+      "SD": "maliki",
+      "EG": "hanafi+overrides:dar_alifta_eg",
+      "SY": "hanafi",
+      "JO": "shafii",
+      "PS": "shafii",
+      "LB": "shafii",
+      "YE": "shafii",
+      "SO": "shafii",
+      "SA": "hanbali",
+      "QA": "hanbali",
+      "KW": "maliki",
+      "AE": "maliki",
+      "BH": "maliki",
+      "TR": "hanafi",
+      "PK": "hanafi",
+      "AF": "hanafi",
+      "IN": "hanafi",
+      "BD": "hanafi",
+      "ID": "shafii",
+      "MY": "shafii",
+      "BN": "shafii"
+    },
+    "gregorian_hawl_rate": 0.025775,
+    "status": "pending",
+    "overrides": {
+      "EG": {
+        "base": "hanafi",
+        "nisab_gold_karat": {
+          "value": 24,
+          "source": "Pure gold per the four madhhabs (20 mithqal of pure gold)."
+        },
+        "worn_jewelry_zakatable": {
+          "value": false,
+          "source": "Dar al-Ifta Egypt fatwa 8848 (2025) dar-alifta.org/ar/fatwa/details/22484"
+        },
+        "optional_official_nisab": {
+          "karat": 21,
+          "default_enabled": false,
+          "body": "Dar al-Ifta Egypt fatwa 8848 (2025), 6231 (1984)",
+          "user_prompt": "ask_with_warning",
+          "warning": "The official body uses 21 karat, which contains about 74 g of pure gold, below the nisab of the four madhhabs. Enable only if you choose to follow it."
+        },
+        "unspecified_rulings": "hanafi"
+      },
+      "KW": {
+        "base": "maliki",
+        "hawl": {
+          "value": "joined_ends_only",
+          "meaning": "Acquired money joins the original hawl; nisab is checked at the start and end of the hawl only (Hanafi view).",
+          "source": "Kuwait Zakat House, Ahkam wa Fatawa al-Zakat 2019 (salaries and free professions); zakathouse.org.kw zakathouse_Detail.aspx?id=35"
+        }
+      },
+      "JO": {
+        "base": "shafii",
+        "acquired_money": {
+          "value": "joined",
+          "source": "Jordan Dar al-Ifta fatwa 2951: prefers the Hanafi view as easier on people. aliftaa.jo/fatwa/2951"
+        },
+        "nisab_drop_during_hawl": {
+          "value": "shafii",
+          "note": "The fatwa is silent; the base madhhab applies."
+        }
+      },
+      "MY": {
+        "base": "shafii",
+        "hawl": {
+          "value": "end_balance",
+          "meaning": "Zakat on the last balance at the end of the hawl; drops during the year are ignored.",
+          "source": "Lembaga Zakat Selangor, zakat.com.my/info-zakat/jenis-jenis-zakat/zakat-wang-simpanan: \"2.5% ke atas jumlah baki terakhir dalam tempoh setahun simpanan\"",
+          "scope": "Selangor"
+        }
+      },
+      "SA": {
+        "base": "hanbali",
+        "acquired_money": {
+          "value": "own_hawl_optional_advance",
+          "meaning": "Each acquired sum has its own hawl; the payer may pay all of it on the first sum's date as advance payment.",
+          "source": "ZATCA individual zakat guide, 2.2.5.1"
+        }
+      },
+      "SD": {
+        "base": "maliki",
+        "salary_at_receipt": {
+          "value": true,
+          "engine": "not_computed",
+          "meaning": "Salaries and free-profession profits are taxed at receipt without hawl (Zakat Act 2001, art. 35). The app only subtracts what was withheld."
+        }
+      },
+      "MA": {
+        "base": "maliki",
+        "wages_fatwa": {
+          "value": "monthly_or_yearly_after_minimum_wage",
+          "engine": "note_only",
+          "minimum_wage_mad": 3266,
+          "meaning": "The Supreme Scientific Council fatwa (Oct 2025) taxes wages monthly or yearly after deducting the minimum wage. The engine keeps the Maliki hawl on the tracked balance and shows this as a note.",
+          "source": "Fatwa text as published by medi1news.com/ar/article/369743 (habous.gov.ma link returns 404)"
+        }
+      }
+    },
+    "_hawl_doc": "See docs/zakat-hawl-research.md for the sources of hawl and acquired-money settings."
+  },
+  "app_choices": {
+    "alloy_purity": {
+      "value": "pure_metal_only",
+      "applies_to": [
+        "hanafi",
+        "maliki",
+        "shafii",
+        "hanbali"
+      ],
+      "reason": "Zakat is computed on the pure gold/silver content only (weight x karat/24, weight x fineness/1000). Shafii and Hanbali view, contemporary practice; the Hanafi majority-content and Maliki circulation tests are not measurable. A permitted choice, not a departure from the four madhhabs."
+    }
+  }
+}

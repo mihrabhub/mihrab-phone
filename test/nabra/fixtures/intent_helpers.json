@@ -1,0 +1,594 @@
+{
+ "cases": [
+  {
+   "fn": "normalize",
+   "in": "كرر كل آية 3 مرات",
+   "out": "كرر كل ايه 3 مرات"
+  },
+  {
+   "fn": "normalize",
+   "in": "كرر الآية 5 خمس مرات",
+   "out": "كرر الايه 5 خمس مرات"
+  },
+  {
+   "fn": "normalize",
+   "in": "كرر السورة مرتين",
+   "out": "كرر السوره مرتين"
+  },
+  {
+   "fn": "normalize",
+   "in": "كرر كل صفحة 3 مرات",
+   "out": "كرر كل صفحه 3 مرات"
+  },
+  {
+   "fn": "normalize",
+   "in": "كرر سورة الملك 3 مرات",
+   "out": "كرر سوره الملك 3 مرات"
+  },
+  {
+   "fn": "normalize",
+   "in": "كرر من الآية 1 إلى الآية 10 ثلاث مرات",
+   "out": "كرر من الايه 1 الي الايه 10 ثلاث مرات"
+  },
+  {
+   "fn": "normalize",
+   "in": "كرر كل ربع مرتين",
+   "out": "كرر كل ربع مرتين"
+  },
+  {
+   "fn": "normalize",
+   "in": "كرر الحزب مرتين",
+   "out": "كرر الحزب مرتين"
+  },
+  {
+   "fn": "normalize",
+   "in": "كرر الآية العاشرة عشر مرات",
+   "out": "كرر الايه العاشره عشر مرات"
+  },
+  {
+   "fn": "normalize",
+   "in": "أبطئ السرعة إلى 0.75",
+   "out": "ابطئ السرعه الي 0.75"
+  },
+  {
+   "fn": "normalize",
+   "in": "السرعة 1.25 لسورة النبأ",
+   "out": "السرعه 1.25 لسوره النبا"
+  },
+  {
+   "fn": "normalize",
+   "in": "توقف 5 ثواني بعد كل آية",
+   "out": "توقف 5 ثواني بعد كل ايه"
+  },
+  {
+   "fn": "normalize",
+   "in": "كرر كل آية",
+   "out": "كرر كل ايه"
+  },
+  {
+   "fn": "normalize",
+   "in": "كرر",
+   "out": "كرر"
+  },
+  {
+   "fn": "normalize",
+   "in": "كرر الآية 400 مرتين",
+   "out": "كرر الايه 400 مرتين"
+  },
+  {
+   "fn": "normalize",
+   "in": "كرر سورة الجمر مرتين",
+   "out": "كرر سوره الجمر مرتين"
+  },
+  {
+   "fn": "normalize",
+   "in": "كرر كل آية ثلاث مرات ثم السورة مرتين",
+   "out": "كرر كل ايه ثلاث مرات ثم السوره مرتين"
+  },
+  {
+   "fn": "normalize",
+   "in": "repeat each ayah 3 times",
+   "out": "repeat each ayah 3 times"
+  },
+  {
+   "fn": "normalize",
+   "in": "repeat surah al-mulk twice",
+   "out": "repeat surah al-mulk twice"
+  },
+  {
+   "fn": "normalize",
+   "in": "repeat ayah 5 in page 2 = 4",
+   "out": "repeat ayah 5 in page 2 = 4"
+  },
+  {
+   "fn": "normalize",
+   "in": "set speed to 1.5",
+   "out": "set speed to 1.5"
+  },
+  {
+   "fn": "normalize",
+   "in": "pause 2 seconds after each ayah",
+   "out": "pause 2 seconds after each ayah"
+  },
+  {
+   "fn": "normalize",
+   "in": "repeat every page twice",
+   "out": "repeat every page twice"
+  },
+  {
+   "fn": "normalize",
+   "in": "كرر الصفحة الثانية 4 مرات",
+   "out": "كرر الصفحه الثانيه 4 مرات"
+  },
+  {
+   "fn": "normalize",
+   "in": "كرر الآية الأولى من كل صفحة مرتين",
+   "out": "كرر الايه الاولي من كل صفحه مرتين"
+  },
+  {
+   "fn": "normalize",
+   "in": "إلغاء",
+   "out": "الغاء"
+  },
+  {
+   "fn": "normalize",
+   "in": "مرحبا",
+   "out": "مرحبا"
+  },
+  {
+   "fn": "normalize",
+   "in": "ما حكم النون الساكنة",
+   "out": "ما حكم النون الساكنه"
+  },
+  {
+   "fn": "normalize",
+   "in": "كرر آخر آية في السورة 7 مرات",
+   "out": "كرر اخر ايه في السوره 7 مرات"
+  },
+  {
+   "fn": "normalize",
+   "in": "كرر الآيات 3 4 5 مرتين",
+   "out": "كرر الايات 3 4 5 مرتين"
+  },
+  {
+   "fn": "normalize",
+   "in": "répète chaque verset 3 fois",
+   "out": "répète chaque verset 3 fois"
+  },
+  {
+   "fn": "normalize",
+   "in": "her ayeti 3 kez tekrarla",
+   "out": "her ayeti 3 kez tekrarla"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر كل آية 3 مرات",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر الآية 5 خمس مرات",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر السورة مرتين",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر كل صفحة 3 مرات",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر سورة الملك 3 مرات",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر من الآية 1 إلى الآية 10 ثلاث مرات",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر كل ربع مرتين",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر الحزب مرتين",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر الآية العاشرة عشر مرات",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "أبطئ السرعة إلى 0.75",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "السرعة 1.25 لسورة النبأ",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "توقف 5 ثواني بعد كل آية",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر كل آية",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر الآية 400 مرتين",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر سورة الجمر مرتين",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر كل آية ثلاث مرات ثم السورة مرتين",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "repeat each ayah 3 times",
+   "out": "en"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "repeat surah al-mulk twice",
+   "out": "en"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "repeat ayah 5 in page 2 = 4",
+   "out": "en"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "set speed to 1.5",
+   "out": "en"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "pause 2 seconds after each ayah",
+   "out": "en"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "repeat every page twice",
+   "out": "en"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر الصفحة الثانية 4 مرات",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر الآية الأولى من كل صفحة مرتين",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "إلغاء",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "مرحبا",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "ما حكم النون الساكنة",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر آخر آية في السورة 7 مرات",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "كرر الآيات 3 4 5 مرتين",
+   "out": "ar"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "répète chaque verset 3 fois",
+   "out": "fr"
+  },
+  {
+   "fn": "detectLanguage",
+   "in": "her ayeti 3 kez tekrarla",
+   "out": "tr"
+  },
+  {
+   "fn": "durations",
+   "in": "كرر كل آية 3 مرات",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "كرر الآية 5 خمس مرات",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "كرر السورة مرتين",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "كرر كل صفحة 3 مرات",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "كرر سورة الملك 3 مرات",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "كرر من الآية 1 إلى الآية 10 ثلاث مرات",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "كرر كل ربع مرتين",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "كرر الحزب مرتين",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "كرر الآية العاشرة عشر مرات",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "أبطئ السرعة إلى 0.75",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "السرعة 1.25 لسورة النبأ",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "توقف 5 ثواني بعد كل آية",
+   "out": [
+    "5"
+   ]
+  },
+  {
+   "fn": "durations",
+   "in": "كرر كل آية",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "كرر",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "كرر الآية 400 مرتين",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "كرر سورة الجمر مرتين",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "كرر كل آية ثلاث مرات ثم السورة مرتين",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "repeat each ayah 3 times",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "repeat surah al-mulk twice",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "repeat ayah 5 in page 2 = 4",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "set speed to 1.5",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "pause 2 seconds after each ayah",
+   "out": [
+    "2"
+   ]
+  },
+  {
+   "fn": "durations",
+   "in": "repeat every page twice",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "كرر الصفحة الثانية 4 مرات",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "كرر الآية الأولى من كل صفحة مرتين",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "إلغاء",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "مرحبا",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "ما حكم النون الساكنة",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "كرر آخر آية في السورة 7 مرات",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "كرر الآيات 3 4 5 مرتين",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "répète chaque verset 3 fois",
+   "out": []
+  },
+  {
+   "fn": "durations",
+   "in": "her ayeti 3 kez tekrarla",
+   "out": []
+  },
+  {
+   "fn": "readNumber",
+   "in": "3",
+   "out": 3
+  },
+  {
+   "fn": "readNumber",
+   "in": "ثلاث",
+   "out": 3
+  },
+  {
+   "fn": "readNumber",
+   "in": "ثلاثة",
+   "out": 3
+  },
+  {
+   "fn": "readNumber",
+   "in": "خمس مرات",
+   "out": 5
+  },
+  {
+   "fn": "readNumber",
+   "in": "مرتين",
+   "out": 2
+  },
+  {
+   "fn": "readNumber",
+   "in": "عشرين",
+   "out": null
+  },
+  {
+   "fn": "readNumber",
+   "in": "الأولى",
+   "out": 1
+  },
+  {
+   "fn": "readNumber",
+   "in": "العاشرة",
+   "out": 10
+  },
+  {
+   "fn": "readNumber",
+   "in": "twice",
+   "out": 2
+  },
+  {
+   "fn": "readNumber",
+   "in": "three",
+   "out": 3
+  },
+  {
+   "fn": "readNumber",
+   "in": "١٢",
+   "out": 12
+  },
+  {
+   "fn": "readNumber",
+   "in": "مئة",
+   "out": null
+  },
+  {
+   "fn": "readNumber",
+   "in": "trois",
+   "out": 3
+  },
+  {
+   "fn": "readNumber",
+   "in": "üç",
+   "out": 3
+  },
+  {
+   "fn": "resolveSurahName",
+   "in": "الملك",
+   "wird": "juz_30",
+   "out": 67
+  },
+  {
+   "fn": "resolveSurahName",
+   "in": "سورة البقرة",
+   "wird": "juz_30",
+   "out": 2
+  },
+  {
+   "fn": "resolveSurahName",
+   "in": "ال عمران",
+   "wird": "juz_30",
+   "out": 3
+  },
+  {
+   "fn": "resolveSurahName",
+   "in": "النبا",
+   "wird": "juz_30",
+   "out": 78
+  },
+  {
+   "fn": "resolveSurahName",
+   "in": "mulk",
+   "wird": "juz_30",
+   "out": null
+  },
+  {
+   "fn": "resolveSurahName",
+   "in": "al-baqarah",
+   "wird": "juz_30",
+   "out": null
+  }
+ ]
+}
