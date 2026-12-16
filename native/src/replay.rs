@@ -1,12 +1,10 @@
-//! The core's networked engines (YouTube lessons, phone local sync) call their platform synchronously
+//! The core's networked engine (phone local sync) calls their platform synchronously
 //! (`Fetch`, `Host`). Over FFI the platform answers asynchronously, so each operation runs as a replay:
 //! the operation is executed against the answers Flutter already has; every request it is missing is listed
 //! (`need`) and nothing is committed. Flutter performs them (HTTP, or the pinned TLS exchange with the
 //! desktop) and calls again with the answers, until the operation completes. Time and randomness are inputs,
 //! so a replay sends byte-identical requests.
-use mihrab_core::config::Platform;
 use mihrab_core::sync_phone::{FollowUps, Host, PhoneSync, Tick};
-use mihrab_core::youtube::{Fetch, Settings, YouTube, YtError};
 use serde_json::{json, Map, Value};
 use std::sync::Mutex;
 
@@ -24,72 +22,6 @@ fn answer(v: &Value) -> Option<Result<(u16, String), String>> {
         return Some(Err(e.to_string()));
     }
     Some(Ok((v["status"].as_u64().unwrap_or(0) as u16, v["body"].as_str().unwrap_or_default().to_string())))
-}
-
-// ------------------------------------------------------------------------------------------------------------
-// YouTube lessons
-
-struct ReplayFetch<'a> {
-    answers: &'a Value,
-    need: Vec<Value>,
-}
-
-impl Fetch for ReplayFetch<'_> {
-    fn get(&mut self, url: &str, accept: &str) -> Result<(u16, String), YtError> {
-        match answer(&self.answers[url]) {
-            Some(Ok(r)) => Ok(r),
-            Some(Err(e)) => Err(YtError { message: e, status: None, code: None }),
-            None => {
-                if !self.need.iter().any(|n| n["url"] == url) {
-                    self.need.push(json!({"url": url, "accept": accept}));
-                }
-                Err(YtError { message: NEED.into(), status: None, code: None })
-            }
-        }
-    }
-}
-
-fn yt_error(e: YtError) -> Value {
-    json!({"message": e.message, "status": e.status, "code": e.code})
-}
-
-/// `yt_run`: `op` (channels, add, remove, refresh, feed, lesson, another), `contexts`, `cache`, `saved`,
-/// `now` (ISO), `nowMs`, `answers` ({url: {status, body} | {error}}) and the op's arguments.
-/// Returns `{need}` or `{value | error, cacheWrite, configWrite}`.
-pub fn youtube(v: &Value) -> Result<Value, String> {
-    let platform = Platform::parse(v["platform"].as_str().unwrap_or("phone")).ok_or("Unknown platform")?;
-    let saved_cache = v.get("cache").filter(|c| !c.is_null()).cloned();
-    let mut yt = YouTube::new(platform, &v["contexts"], saved_cache, text(v, "now")?)?;
-    let mut settings = Settings { platform, saved: v.get("saved").filter(|s| !s.is_null()).cloned(), now_ms: v["nowMs"].as_i64().unwrap_or(0) };
-    let saved_before = settings.saved.clone();
-    let empty = json!({});
-    let mut fetch = ReplayFetch { answers: v.get("answers").unwrap_or(&empty), need: Vec::new() };
-    let context = v["context"].as_str().unwrap_or("all").to_string();
-    let result: Result<Value, YtError> = match text(v, "op")? {
-        "channels" => Ok(Value::Array(yt.channels(&settings.config()))),
-        "metadata" => Ok(yt.metadata().clone()),
-        "add" => yt.add_channel(&mut fetch, &mut settings, &v["args"]),
-        "remove" => yt.remove_channel(&mut settings, text(v, "key")?),
-        "refresh" => yt.refresh(&mut fetch, &settings, &context),
-        "feed" => yt.feed_state(&settings.config(), &context, Vec::new(), None),
-        "lesson" => yt.lesson_by_id(&settings.config(), text(v, "id")?),
-        "another" => yt.another_lesson(&settings.config(), &v["excluded"]),
-        other => return Err(format!("Unsupported lessons operation {other}")),
-    };
-    if !fetch.need.is_empty() {
-        return Ok(json!({"need": fetch.need}));
-    }
-    let config = settings.config();
-    let cache_write = yt.cache_document(&config).map_err(|e| e.message)?;
-    let config_write = if settings.saved != saved_before { settings.saved.clone() } else { None };
-    let mut out = Map::new();
-    match result {
-        Ok(value) => out.insert("value".into(), value),
-        Err(e) => out.insert("error".into(), yt_error(e)),
-    };
-    out.insert("cacheWrite".into(), cache_write.unwrap_or(Value::Null));
-    out.insert("configWrite".into(), config_write.unwrap_or(Value::Null));
-    Ok(Value::Object(out))
 }
 
 // ------------------------------------------------------------------------------------------------------------
@@ -264,23 +196,6 @@ pub fn sync(v: &Value) -> Result<Value, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
-
-    #[test]
-    fn lessons_list_the_feeds_they_need_then_complete() {
-        let contexts: Value = serde_json::from_str(&std::fs::read_to_string("../assets/data/youtube-contexts.json").unwrap()).unwrap();
-        let base = json!({"op": "refresh", "platform": "phone", "contexts": contexts, "now": "2026-12-01T10:00:00Z", "nowMs": 1_796_119_200_000i64});
-        let first = youtube(&base).unwrap();
-        let need = first["need"].as_array().cloned().unwrap_or_default();
-        let mut answers = Map::new();
-        for n in &need {
-            answers.insert(n["url"].as_str().unwrap().into(), json!({"error": "offline"}));
-        }
-        let mut again = base.clone();
-        again["answers"] = Value::Object(answers);
-        let done = youtube(&again).unwrap();
-        assert!(done.get("need").is_none(), "{done}");
-        assert!(done.get("value").is_some() || done.get("error").is_some());
-    }
 
     #[test]
     fn sync_loads_with_the_given_randomness_and_persists() {

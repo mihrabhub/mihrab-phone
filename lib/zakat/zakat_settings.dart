@@ -6,7 +6,6 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../core/app_state.dart';
-import '../core/hijri.dart';
 import '../i18n.dart';
 import '../theme.dart';
 import 'zakat_countries.dart';
@@ -21,35 +20,40 @@ String madhhabName(MihrabI18n i18n, Madhhab m) => switch (m) {
       Madhhab.hanbali => i18n.tr('الحنبلي', 'Hanbali'),
     };
 
-String zakatCountryName(MihrabI18n i18n, String c) => switch (c) {
-      'SA' => i18n.tr('السعودية', 'Saudi Arabia'),
-      'KW' => i18n.tr('الكويت', 'Kuwait'),
-      'AE' => i18n.tr('الإمارات', 'UAE'),
-      'QA' => i18n.tr('قطر', 'Qatar'),
-      'BH' => i18n.tr('البحرين', 'Bahrain'),
-      'EG' => i18n.tr('مصر', 'Egypt'),
-      'SD' => i18n.tr('السودان', 'Sudan'),
-      'MA' => i18n.tr('المغرب', 'Morocco'),
-      'DZ' => i18n.tr('الجزائر', 'Algeria'),
-      'TN' => i18n.tr('تونس', 'Tunisia'),
-      'LY' => i18n.tr('ليبيا', 'Libya'),
-      'MR' => i18n.tr('موريتانيا', 'Mauritania'),
-      'JO' => i18n.tr('الأردن', 'Jordan'),
-      'PS' => i18n.tr('فلسطين', 'Palestine'),
-      'LB' => i18n.tr('لبنان', 'Lebanon'),
-      'SY' => i18n.tr('سوريا', 'Syria'),
-      'YE' => i18n.tr('اليمن', 'Yemen'),
-      'SO' => i18n.tr('الصومال', 'Somalia'),
-      'TR' => i18n.tr('تركيا', 'Turkey'),
-      'PK' => i18n.tr('باكستان', 'Pakistan'),
-      'AF' => i18n.tr('أفغانستان', 'Afghanistan'),
-      'IN' => i18n.tr('الهند', 'India'),
-      'BD' => i18n.tr('بنغلاديش', 'Bangladesh'),
-      'MY' => i18n.tr('ماليزيا', 'Malaysia'),
-      'ID' => i18n.tr('إندونيسيا', 'Indonesia'),
-      'BN' => i18n.tr('بروناي', 'Brunei'),
-      _ => otherCountries[c] == null ? c : i18n.tr(otherCountries[c]!.$1, otherCountries[c]!.$2),
-    };
+String zakatCountryName(MihrabI18n i18n, String c) {
+  final ar = switch (c) {
+    'SA' => 'السعودية',
+    'KW' => 'الكويت',
+    'AE' => 'الإمارات',
+    'QA' => 'قطر',
+    'BH' => 'البحرين',
+    'EG' => 'مصر',
+    'SD' => 'السودان',
+    'MA' => 'المغرب',
+    'DZ' => 'الجزائر',
+    'TN' => 'تونس',
+    'LY' => 'ليبيا',
+    'MR' => 'موريتانيا',
+    'JO' => 'الأردن',
+    'PS' => 'فلسطين',
+    'LB' => 'لبنان',
+    'SY' => 'سوريا',
+    'YE' => 'اليمن',
+    'SO' => 'الصومال',
+    'TR' => 'تركيا',
+    'PK' => 'باكستان',
+    'AF' => 'أفغانستان',
+    'IN' => 'الهند',
+    'BD' => 'بنغلاديش',
+    'MY' => 'ماليزيا',
+    'ID' => 'إندونيسيا',
+    'BN' => 'بروناي',
+    _ => otherCountries[c]?.$1 ?? c,
+  };
+  if (i18n.language.code == 'ar') return ar;
+  final en = otherCountries[c]?.$2;
+  return i18n.countryName({'code': c, 'name': ar, if (en != null) 'aliases': [en]});
+}
 
 /// The reference shown for a country in automatic mode.
 String countryReferenceLabel(MihrabI18n i18n, String c) {
@@ -264,7 +268,7 @@ class _ZakatSettingsPageState extends State<ZakatSettingsPage> {
         _label(p, i18n.tr('يوم الزكاة', 'Zakat day')),
         _group(p, [
           _row(p, Icons.event_outlined, const Color(0xFF4F97E8), i18n.tr('يوم الزكاة', 'Zakat day'),
-              dm == null ? i18n.tr('حدّده', 'Set it') : '$dd ${hijriMonthNames[dm - 1]}', onTap: () => _pickDay(context, dm, dd)),
+              dm == null ? i18n.tr('حدّده', 'Set it') : '$dd ${i18n.hijriMonth(dm)}', onTap: () => _pickDay(context, dm, dd)),
           if (dm != null) ...[
             _row(p, Icons.notifications_none_rounded, const Color(0xFFE8675A), i18n.tr('التذكير', 'Reminder'), '',
                 trailing: Switch(value: remOn, activeThumbColor: p.accentPrimary, onChanged: (v) => _put({'rem': v}, reschedule: true))),
@@ -297,12 +301,12 @@ class _ZakatSettingsPageState extends State<ZakatSettingsPage> {
               child: Container(
                 width: w == 0 ? null : w,
                 alignment: Alignment.center,
-                padding: const EdgeInsets.symmetric(vertical: 9),
+                padding: const EdgeInsets.symmetric(vertical: 9, horizontal: 4),
                 decoration: BoxDecoration(
                   color: on ? p.accentPrimary : p.bgSurfaceElevated,
                   borderRadius: BorderRadius.circular(10),
                 ),
-                child: Text(t, style: TextStyle(color: on ? p.onAccent : p.textPrimary, fontSize: 13)),
+                child: FittedBox(fit: BoxFit.scaleDown, child: Text(t, style: TextStyle(color: on ? p.onAccent : p.textPrimary, fontSize: 13))),
               ),
             );
         return Container(
@@ -323,7 +327,7 @@ class _ZakatSettingsPageState extends State<ZakatSettingsPage> {
               mainAxisSpacing: 6,
               crossAxisSpacing: 6,
               childAspectRatio: 2.6,
-              children: [for (var m = 1; m <= 12; m++) cell(hijriMonthNames[m - 1], month == m, () => month = m)],
+              children: [for (var m = 1; m <= 12; m++) cell(i18n.hijriMonth(m), month == m, () => month = m)],
             ),
             const SizedBox(height: 12),
             GridView.count(

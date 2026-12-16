@@ -82,6 +82,7 @@ class MihrabI18n {
   static Map<String, dynamic>? _countryNames;
   static Map<String, dynamic>? _surahNames;
   static Map<String, dynamic>? _islamicNames;
+  static Map<String, dynamic>? _adhkarSections;
   static Map<String, int>? _surahArToNum;
 
   bool get isRtl => language.rtl;
@@ -660,6 +661,7 @@ class MihrabI18n {
     _countryNames ??= await loadJson('assets/geography/country-names.json');
     _surahNames ??= await loadJson('assets/locales/surah-names.json');
     _islamicNames ??= await loadJson('assets/locales/islamic-names.json');
+    _adhkarSections ??= await loadJson('assets/locales/adhkar-sections.json');
     if (_surahArToNum == null) {
       try {
         final list = jsonDecode(await rootBundle.loadString('assets/quran/hafs-surahs.json')) as List;
@@ -820,6 +822,28 @@ class MihrabI18n {
   String lessonFieldName(String id, String arFallback, String enFallback) {
     if (language.code == 'ar') return arFallback;
     return _lookupLang(_islamicNames?['lessonFields'] as Map?, id, enFallback);
+  }
+
+  /// Localized Adhkar section title, description, and tag from `adhkar-sections.json`.
+  String adhkarSectionTitle(String id, String arFallback, String enFallback) {
+    if (language.code == 'ar') return arFallback;
+    final entry = _adhkarSections?[id];
+    if (entry is Map) return _lookupLang(entry, 'title', enFallback);
+    return enFallback;
+  }
+
+  String adhkarSectionDesc(String id, String arFallback, String enFallback) {
+    if (language.code == 'ar') return arFallback;
+    final entry = _adhkarSections?[id];
+    if (entry is Map) return _lookupLang(entry, 'desc', enFallback);
+    return enFallback;
+  }
+
+  String adhkarSectionTag(String id, String arFallback, String enFallback) {
+    if (language.code == 'ar') return arFallback;
+    final entry = _adhkarSections?[id];
+    if (entry is Map) return _lookupLang(entry, 'tag', enFallback);
+    return enFallback;
   }
 
   /// Phonetic transliteration of a scholar's name (short or full).

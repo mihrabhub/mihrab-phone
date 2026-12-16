@@ -35,7 +35,7 @@ android {
     // The Play upload key, read from keystore.properties (storeFile, storePassword, keyAlias, keyPassword; the store
     // path relative to that file). Looked for here first, then in the Capacitor project that signed 1.0.0–1.0.4.
     // Without it the release build falls back to the debug key, which Play and the installed app will refuse.
-    val releaseKeys = listOf(rootProject.file("keystore.properties"), rootProject.file("../../mihrab-phone/android/keystore.properties"))
+    val releaseKeys = listOf(rootProject.file("keystore.properties"), rootProject.file("../../mihrab-legacy/mihrab-phone/android/keystore.properties"))
         .firstOrNull { it.exists() }
     signingConfigs {
         if (releaseKeys != null) {

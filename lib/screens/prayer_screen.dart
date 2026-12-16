@@ -338,6 +338,7 @@ class _PrayerScreenState extends State<PrayerScreen> with WidgetsBindingObserver
                                           overflow: TextOverflow.ellipsis,
                                           style: const TextStyle(
                                             fontFamily: kFontDisplay,
+                                            fontFamilyFallback: kFontFallback,
                                             color: Color(0xFFFFFFFF),
                                             fontSize: 27,
                                             fontWeight: FontWeight.w700,

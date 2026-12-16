@@ -180,30 +180,54 @@ class AdhkarScreenState extends State<AdhkarScreen> {
   }
 
   String _sectionTitle(MihrabI18n i18n, AdhkarSectionSpec s) =>
-      i18n.tr(s.titleAr, s.titleEn);
+      i18n.adhkarSectionTitle(s.id, s.titleAr, s.titleEn);
 
   String _sectionDesc(MihrabI18n i18n, AdhkarSectionSpec s) =>
-      i18n.language.code == 'ar' ? s.descAr : s.descEn;
+      i18n.adhkarSectionDesc(s.id, s.descAr, s.descEn);
 
   String _sectionTag(MihrabI18n i18n, AdhkarSectionSpec s) =>
-      i18n.language.code == 'ar' ? s.tagAr : s.tagEn;
+      i18n.adhkarSectionTag(s.id, s.tagAr, s.tagEn);
 
   String _formatDhikrCount(MihrabI18n i18n, int n) {
-    if (i18n.language.code == 'ar') {
-      if (n == 1) return 'ذكر واحد';
-      if (n == 2) return 'ذكران';
-      if (n >= 3 && n <= 10) return '$n أذكار';
-      return '$n ذكراً';
+    switch (i18n.language.code) {
+      case 'ar':
+        if (n == 1) return 'ذكر واحد';
+        if (n == 2) return 'ذكران';
+        if (n >= 3 && n <= 10) return '$n أذكار';
+        return '$n ذكراً';
+      case 'fr':
+        return n == 1 ? '1 dhikr' : '$n adhkâr';
+      case 'tr':
+        return '$n zikir';
+      case 'id':
+        return '$n zikir';
+      case 'ur':
+        return n == 1 ? '1 ذکر' : '$n اذکار';
+      case 'bn':
+        return '$nটি যিকির';
+      default:
+        return n == 1 ? '1 dhikr' : '$n adhkar';
     }
-    return n == 1 ? '1 dhikr' : '$n adhkar';
   }
 
   String _formatSectionCount(MihrabI18n i18n, int n) {
-    if (i18n.language.code == 'ar') {
-      if (n >= 3 && n <= 10) return '$n أقسام';
-      return '$n قسماً';
+    switch (i18n.language.code) {
+      case 'ar':
+        if (n >= 3 && n <= 10) return '$n أقسام';
+        return '$n قسماً';
+      case 'fr':
+        return '$n sections';
+      case 'tr':
+        return '$n bölüm';
+      case 'id':
+        return '$n bagian';
+      case 'ur':
+        return '$n ابواب';
+      case 'bn':
+        return '$nটি বিভাগ';
+      default:
+        return '$n sections';
     }
-    return '$n sections';
   }
 
   @override

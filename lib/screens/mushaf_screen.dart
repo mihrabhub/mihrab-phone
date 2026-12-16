@@ -218,7 +218,7 @@ class _MushafScreenState extends State<MushafScreen> with WidgetsBindingObserver
         builder: (_) => RecitationDownloadsDialog(
           paper: _palette(),
           edition: _riwaya,
-          surahName: (_, chapter) => '${_corpus?.surah(chapter)['name'] ?? chapter}',
+          surahName: (_, chapter) => MihrabI18n.of(context).surahName(chapter, '${_corpus?.surah(chapter)['name'] ?? chapter}'),
         ),
       ));
   int? _reciting;
@@ -730,7 +730,7 @@ class _MushafScreenState extends State<MushafScreen> with WidgetsBindingObserver
     final s = _corpus!.surahAt(index)!;
     final ayah = index - (s['start'] as int) + 1;
     return i18n.tParams('reader.verseReference', {
-      'surah': '${s['name']}',
+      'surah': i18n.surahName(s['number'] as int? ?? 1, '${s['name']}'),
       'ayah': i18n.language.code == 'ar' ? toArabicDigits(ayah) : '$ayah',
     }, '{surah}، الآية {ayah}');
   }
@@ -877,7 +877,7 @@ class _MushafScreenState extends State<MushafScreen> with WidgetsBindingObserver
             paper: _palette(),
             saving: saving != null,
             points: _points,
-            surahName: (n) => '${corpus.surah(n)['name'] ?? n}',
+            surahName: (n) => MihrabI18n.of(context).surahName(n, '${corpus.surah(n)['name'] ?? n}'),
             onRemove: (i) => _state.save({'quranPoints': _points..removeAt(i)}),
           ),
         ));
@@ -1606,7 +1606,11 @@ class _MushafScreenState extends State<MushafScreen> with WidgetsBindingObserver
     final range = _range, corpus = _corpus;
     _syncForcedVertical(MediaQuery.sizeOf(context));
     final ready = range != null && corpus != null && _pages != null && _controller != null;
-    final surahName = ready ? '${corpus.surahAt(_surahAnchor ?? _viewStart)?['name'] ?? ''}' : i18n.t('reader.surah', 'السورة');
+    final currentSurah = ready ? corpus.surahAt(_surahAnchor ?? _viewStart) : null;
+    final surahNameAr = '${currentSurah?['name'] ?? ''}';
+    final surahNameUi = ready && currentSurah != null
+        ? i18n.surahName(currentSurah['number'] as int? ?? 1, surahNameAr)
+        : i18n.t('reader.surah', 'السورة');
     final tone = toneOf(_theme, paper);
 
     Widget content;
@@ -1693,7 +1697,7 @@ class _MushafScreenState extends State<MushafScreen> with WidgetsBindingObserver
                           boxShadow: const [BoxShadow(color: Color(0x0F000000), blurRadius: 10, offset: Offset(0, 3))],
                         ),
                         child: Text(
-                          'سورة $surahName · ${toArabicDigits(corpus.surahAt(_surahAnchor ?? _viewStart)?['number'] as int? ?? 1)}',
+                          'سورة $surahNameAr · ${toArabicDigits(currentSurah?['number'] as int? ?? 1)}',
                           textDirection: TextDirection.rtl,
                           style: TextStyle(color: paper.accent, fontSize: 13.1, fontWeight: FontWeight.w700),
                         ),
@@ -1733,7 +1737,7 @@ class _MushafScreenState extends State<MushafScreen> with WidgetsBindingObserver
                   children: [
                     MushafTopBar(
                       paper: paper,
-                      surahName: surahName,
+                      surahName: surahNameUi,
                       viewMode: _vertical ? MushafViewMode.cards : MushafViewMode.page,
                       isNightPaper: _theme == MushafPaperTheme.night,
                       onExit: _leave,

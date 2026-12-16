@@ -9,7 +9,6 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../core/app_state.dart';
-import '../core/hijri.dart';
 import '../core/hijri_sync.dart';
 import '../i18n.dart';
 import '../theme.dart';
@@ -45,7 +44,7 @@ class _Summary {
     final cal = hijriCalendarOf(s);
     hijri = (DateTime d) {
       final h = cal.of(d);
-      return h == null ? '${d.day}/${d.month}/${d.year}' : '${h.day} ${hijriMonthNames[h.month - 1]} ${h.year}';
+      return h == null ? '${d.day}/${d.month}/${d.year}' : '${h.day} ${i18n.hijriMonth(h.month)} ${h.year}';
     };
   }
   late final String place, code;

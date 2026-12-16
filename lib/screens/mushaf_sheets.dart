@@ -126,7 +126,7 @@ class _ReaderIndexSheetState extends State<ReaderIndexSheet> {
             children: [
               Text(
                 title,
-                textDirection: TextDirection.rtl,
+                textDirection: i18n.textDirection,
                 style: TextStyle(
                   fontFamily: quran ? c.fontFamily : kFontUi,
                   fontSize: 17.6,
@@ -145,16 +145,18 @@ class _ReaderIndexSheetState extends State<ReaderIndexSheet> {
 
     if (widget.mode == 'surah') {
       for (final s in r.surahs) {
-        final name = '${s['name']}';
-        if (query.isNotEmpty && ![name, '${s['number']}'].any((n) => readerSearchText(n).contains(query))) continue;
+        final nameAr = '${s['name']}';
+        final num = s['number'] as int? ?? 1;
+        final name = i18n.surahName(num, nameAr);
+        if (query.isNotEmpty && ![name, nameAr, '$num'].any((n) => readerSearchText(n).contains(query))) continue;
         final target = (s['start'] as int) < r.start ? r.start : s['start'] as int;
         final page = r.pages[r.pageIndexAt(target)];
         add(
           name,
-          i18n.tParams('reader.indexDetails', {'surah': '${s['number']}', 'page': '${page.number}'},
+          i18n.tParams('reader.indexDetails', {'surah': '$num', 'page': '${page.number}'},
               'السورة {surah} · الصفحة {page}'),
           target,
-          active: s['number'] == widget.currentSurah,
+          active: num == widget.currentSurah,
         );
       }
     } else if (query.isNotEmpty) {
@@ -410,7 +412,16 @@ class _TranslationSheetState extends State<TranslationSheet> {
                       Text(i18n.t('reader.showVerseTranslation', 'ترجمة الآية'),
                           style: TextStyle(color: p.ink, fontSize: 15.4, fontWeight: FontWeight.w700)),
                       Text(
-                        surah == null ? '' : 'سورة ${surah['name']} · الآية ${toArabicDigits(ref!.ayah)}',
+                        surah == null
+                            ? ''
+                            : i18n.tParams(
+                                'reader.verseReference',
+                                {
+                                  'surah': i18n.surahName(ref!.surah, '${surah['name']}'),
+                                  'ayah': i18n.language.code == 'ar' ? toArabicDigits(ref.ayah) : '${ref.ayah}',
+                                },
+                                '{surah}، الآية {ayah}',
+                              ),
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(color: p.accent, fontSize: 12.5, fontWeight: FontWeight.w600),

@@ -309,7 +309,7 @@ class _AboutMihrabDialogState extends State<_AboutMihrabDialog> {
               _SvgActionChip(
                 svg: MihrabIcons.shieldCheck,
                 label: i18n.t('ui.23a13bc51d58f3f0', i18n.tr('سياسة الخصوصية', 'Privacy Policy')),
-                onTap: () => _handleLink(context, 'https://mihrabhub.github.io/mihrab-phone/privacy/'),
+                onTap: () => _handleLink(context, 'https://mihrabhub.com/privacy/'),
               ),
             ],
           ),

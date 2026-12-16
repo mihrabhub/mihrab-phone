@@ -79,7 +79,7 @@ class WirdTodayPanel extends StatelessWidget {
                     style: TextStyle(color: p.textSecondary, fontSize: 13)),
                 const SizedBox(height: 6),
                 Text(keep ? (kA == 1 && kB == 30 ? i18n.tr('المصحف كاملًا', 'The whole Quran') : i18n.tf('الأجزاء {kA}–{kB}', 'Juz {kA}–{kB}', {'kA': kA, 'kB': kB})) : title,
-                    style: TextStyle(fontFamily: kFontDisplay, fontSize: 26, height: 1.3, color: p.textPrimary)),
+                    style: TextStyle(fontFamily: kFontDisplay, fontFamilyFallback: kFontFallback, fontSize: 26, height: 1.3, color: p.textPrimary)),
                 const SizedBox(height: 2),
                 keep
                     ? Text(i18n.tr('خطة التعاهد', 'Keeping plan'), style: TextStyle(color: p.textSecondary, fontSize: 13.5))
@@ -95,7 +95,7 @@ class WirdTodayPanel extends StatelessWidget {
               child: CustomPaint(
                 painter: _RingPainter(pct.toDouble(), p.accentPrimary, p.borderSubtle.withValues(alpha: .6)),
                 child: Center(
-                  child: Text('${(pct * 100).round()}٪', style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: p.textPrimary)),
+                  child: Text('${(pct * 100).round()}${i18n.language.code == 'ar' ? '٪' : '%'}', style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: p.textPrimary)),
                 ),
               ),
             ),
@@ -190,7 +190,6 @@ class _WeekStrip extends StatelessWidget {
     final i18n = MihrabI18n.of(context);
     final today = appNow();
     const ar = ['الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت', 'الأحد'];
-    const en = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
     final isAr = i18n.language.code == 'ar';
     return Column(children: [
       Row(children: [
@@ -531,7 +530,7 @@ class _KhatmaMap extends StatelessWidget {
             Text(i18n.tr('رحلة الختمة', 'Khatma journey'), style: TextStyle(color: p.textSecondary, fontSize: 13)),
             const SizedBox(height: 8),
             Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
-              Text(i18n.tf('الجزء {juz}', 'Juz {juz}', {'juz': juz}), style: TextStyle(fontFamily: kFontDisplay, fontSize: 30, height: 1.2, color: p.textPrimary)),
+              Text(i18n.tf('الجزء {juz}', 'Juz {juz}', {'juz': juz}), style: TextStyle(fontFamily: kFontDisplay, fontFamilyFallback: kFontFallback, fontSize: 30, height: 1.2, color: p.textPrimary)),
               const SizedBox(width: 10),
               Padding(
                 padding: const EdgeInsets.only(bottom: 6),
@@ -681,7 +680,6 @@ class _TaahudWeek extends StatelessWidget {
     final now = appNow();
     final monday = DateTime(now.year, now.month, now.day - (now.weekday - 1));
     const ar = ['الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت', 'الأحد'];
-    const en = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
     return MihrabCardPanel(
       padding: const EdgeInsets.all(18),
       radius: 22,
@@ -705,7 +703,7 @@ class _TaahudWeek extends StatelessWidget {
               ),
               child: Row(children: [
                 Expanded(
-                  child: Text(i18n.language.code == 'ar' ? ar[k] : en[k],
+                  child: Text(i18n.language.code == 'ar' ? ar[k] : i18n.weekdayShort(d.weekday),
                       style: TextStyle(color: today ? p.onAccent : p.textPrimary, fontWeight: today ? FontWeight.w700 : FontWeight.w500)),
                 ),
                 Text(a == 1 && b == 30 ? i18n.tr('المصحف كاملًا', 'Whole Quran') : i18n.tf('الأجزاء {a}–{b}', 'Juz {a}–{b}', {'a': a, 'b': b}),

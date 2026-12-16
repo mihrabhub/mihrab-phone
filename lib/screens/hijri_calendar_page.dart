@@ -73,7 +73,7 @@ class _HijriCalendarPageState extends State<HijriCalendarPage> {
         _ => i18n.tr('العشاء', 'Isha'),
       };
 
-  String _title() => '${hijriMonthNames[month - 1]} $year';
+  String _title(MihrabI18n i18n) => '${i18n.hijriMonth(month)} $year';
 
   String _two(int n) => n.toString().padLeft(2, '0');
   String _fileName(ExportFormat f) => 'mihrab-calendar-$year-${_two(month)}.${f.ext}';
@@ -90,17 +90,16 @@ class _HijriCalendarPageState extends State<HijriCalendarPage> {
       return csvBytes([
         [i18n.tr('التاريخ الهجري', 'Hijri date'), i18n.tr('التاريخ الميلادي', 'Gregorian date'), i18n.tr('اليوم', 'Day'), for (final id in _ids) _names(i18n, id)],
         for (final r in rows)
-          ['${r.hijri} ${_title()}', greg(r.date), days[r.date.weekday - 1], for (final id in _ids) r.times[id] ?? ''],
+          ['${r.hijri} ${_title(i18n)}', greg(r.date), days[r.date.weekday - 1], for (final id in _ids) r.times[id] ?? ''],
       ]);
     }
-    final place = '${widget.state.location['city'] ?? ''}';
-    final months = i18n.tr('يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر', 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec').split(' ');
+    final place = i18n.cityName(widget.state.location);
     final range = rows.isEmpty
         ? ''
-        : '${rows.first.date.day} ${months[rows.first.date.month - 1]} – ${rows.last.date.day} ${months[rows.last.date.month - 1]} ${rows.last.date.year}';
+        : '${rows.first.date.day} ${i18n.gregMonthShort(rows.first.date.month)} – ${rows.last.date.day} ${i18n.gregMonthShort(rows.last.date.month)} ${rows.last.date.year}';
     final sheet = CalendarSheet(
       direction: i18n.textDirection,
-      title: '${i18n.tr('مواقيت الصلاة', 'Prayer times')} · ${_title()}',
+      title: '${i18n.tr('مواقيت الصلاة', 'Prayer times')} · ${_title(i18n)}',
       subtitle: [range, if (place.isNotEmpty) place].join('  ·  '),
       columns: [i18n.tr('هـ', 'AH'), i18n.tr('م', 'AD'), i18n.tr('اليوم', 'Day'), for (final id in _ids) _names(i18n, id)],
       rows: [
@@ -137,7 +136,6 @@ class _HijriCalendarPageState extends State<HijriCalendarPage> {
     final p = MihrabPalette.of(context);
     final i18n = MihrabI18n.of(context);
     final rows = _rows();
-    final months = i18n.tr('يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر', 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec').split(' ');
     final head = TextStyle(color: p.textSecondary, fontSize: 11, fontWeight: FontWeight.w600);
     Widget cell(String t, {TextStyle? style, int flex = 1}) => Expanded(
           flex: flex,
@@ -160,9 +158,9 @@ class _HijriCalendarPageState extends State<HijriCalendarPage> {
           IconButton(onPressed: _index > 0 ? () => _move(-1) : null, icon: Icon(Icons.chevron_left_rounded, color: p.accentPrimary, size: 30)),
           Expanded(
             child: Column(children: [
-              Text(_title(), style: TextStyle(color: p.textPrimary, fontSize: 18, fontWeight: FontWeight.w700)),
+              Text(_title(i18n), style: TextStyle(color: p.textPrimary, fontSize: 18, fontWeight: FontWeight.w700)),
               if (rows.isNotEmpty)
-                Text('${rows.first.date.day} ${months[rows.first.date.month - 1]} – ${rows.last.date.day} ${months[rows.last.date.month - 1]} ${rows.last.date.year}',
+                Text('${rows.first.date.day} ${i18n.gregMonthShort(rows.first.date.month)} – ${rows.last.date.day} ${i18n.gregMonthShort(rows.last.date.month)} ${rows.last.date.year}',
                     style: TextStyle(color: p.textSecondary, fontSize: 12.5)),
             ]),
           ),

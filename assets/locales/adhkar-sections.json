@@ -1,0 +1,574 @@
+{
+  "morning": {
+    "title": {
+      "en": "Morning Adhkar",
+      "fr": "Invocations du matin",
+      "tr": "Sabah zikirleri",
+      "id": "Dzikir pagi",
+      "ur": "صبح کے اذکار",
+      "bn": "সকালের যিকির"
+    },
+    "desc": {
+      "en": "Recited after Fajr until sunrise for protection and blessing throughout the day.",
+      "fr": "À réciter après le fajr jusqu’au lever du soleil, pour la protection et la bénédiction du jour.",
+      "tr": "Korunma ve gün boyu bereket için sabah namazından güneş doğana kadar okunur.",
+      "id": "Dibaca setelah Subuh hingga matahari terbit untuk perlindungan dan keberkahan sepanjang hari.",
+      "ur": "حفاظت اور دن بھر کی برکت کے لیے فجر کے بعد طلوعِ آفتاب تک پڑھے جاتے ہیں۔",
+      "bn": "সুরক্ষা ও সারাদিনের বরকতের জন্য ফজরের পর সূর্যোদয় পর্যন্ত পড়া হয়।"
+    },
+    "tag": {
+      "en": "After Fajr",
+      "fr": "Après le fajr",
+      "tr": "Sabah namazından sonra",
+      "id": "Setelah Subuh",
+      "ur": "فجر کے بعد",
+      "bn": "ফজরের পর"
+    }
+  },
+  "evening": {
+    "title": {
+      "en": "Evening Adhkar",
+      "fr": "Invocations du soir",
+      "tr": "Akşam zikirleri",
+      "id": "Dzikir petang",
+      "ur": "شام کے اذکار",
+      "bn": "সন্ধ্যার যিকির"
+    },
+    "desc": {
+      "en": "Recited after Asr until sunset for calm, protection, and peace into the night.",
+      "fr": "À réciter après l’asr jusqu’au coucher du soleil pour la sérénité et la protection.",
+      "tr": "Huzur ve korunma için ikindi namazından güneş batana kadar okunur.",
+      "id": "Dibaca setelah Asar hingga matahari terbenam untuk ketenangan dan perlindungan.",
+      "ur": "سکون اور حفاظت کے لیے عصر کے بعد غروبِ آفتاب تک پڑھے جاتے ہیں۔",
+      "bn": "শান্তি ও সুরক্ষার জন্য আসরের পর সূর্যাস্ত পর্যন্ত পড়া হয়।"
+    },
+    "tag": {
+      "en": "After Asr",
+      "fr": "Après l’asr",
+      "tr": "İkindi namazından sonra",
+      "id": "Setelah Asar",
+      "ur": "عصر کے بعد",
+      "bn": "আসরের পর"
+    }
+  },
+  "sleep": {
+    "title": {
+      "en": "Sleep & Waking",
+      "fr": "Sommeil et réveil",
+      "tr": "Uyku ve uyanma",
+      "id": "Tidur dan bangun",
+      "ur": "سونا اور بیدار ہونا",
+      "bn": "ঘুম ও জাগরণ"
+    },
+    "desc": {
+      "en": "Remembrances before sleep, upon waking, at night, and after unsettling dreams.",
+      "fr": "Invocations avant de dormir, au réveil, lors des réveils nocturnes et après un rêve troublant.",
+      "tr": "Uyumadan önce, uyanınca, gece kalkınca ve rahatsız edici rüyalar sonrası zikirler.",
+      "id": "Dzikir sebelum tidur, saat bangun, terjaga malam, dan setelah mimpi buruk.",
+      "ur": "سونے سے پہلے، بیدار ہونے پر، رات میں جاگنے اور پریشان کن خواب کے بعد کے اذکار۔",
+      "bn": "ঘুমের আগে, জাগার সময়, রাতে জেগে উঠলে এবং অস্বস্তিকর স্বপ্নের পরের যিকির।"
+    },
+    "tag": {
+      "en": "4 occasions",
+      "fr": "4 occasions",
+      "tr": "4 durum",
+      "id": "4 kesempatan",
+      "ur": "۴ مواقع",
+      "bn": "৪টি উপলক্ষ"
+    }
+  },
+  "witr": {
+    "title": {
+      "en": "Witr & Night Prayer",
+      "fr": "Witr et prière nocturne",
+      "tr": "Vitir ve gece namazı",
+      "id": "Witir dan salat malam",
+      "ur": "وتر اور تہجد",
+      "bn": "বিতর ও রাতের নামাজ"
+    },
+    "desc": {
+      "en": "The Qunut supplication in Witr and remembrances after its closing Salam.",
+      "fr": "L’invocation du qunût dans le witr et les formules après son salut final.",
+      "tr": "Vitir namazındaki kunut duası ve selamdan sonraki zikirler.",
+      "id": "Doa qunut dalam Witir dan dzikir setelah salam.",
+      "ur": "وتر کی دعائے قنوت اور سلام کے بعد کے اذکار۔",
+      "bn": "বিতরের কুনুতের দোয়া ও সালামের পরের যিকির।"
+    },
+    "tag": {
+      "en": "2 occasions",
+      "fr": "2 occasions",
+      "tr": "2 durum",
+      "id": "2 kesempatan",
+      "ur": "۲ مواقع",
+      "bn": "২টি উপলক্ষ"
+    }
+  },
+  "prayer": {
+    "title": {
+      "en": "Prayer Adhkar",
+      "fr": "Invocations de la prière",
+      "tr": "Namaz zikirleri",
+      "id": "Dzikir salat",
+      "ur": "نماز کے اذکار",
+      "bn": "নামাজের যিকির"
+    },
+    "desc": {
+      "en": "Opening supplication, bowing, rising, prostration, Tashahhud, and before Salam.",
+      "fr": "Invocations d’ouverture, de l’inclinaison, du relèvement, de la prosternation, du tashahhud et avant le salut.",
+      "tr": "Başlangıç duası, rükû, doğrulma, secde, teşehhüd ve selam öncesi zikirler.",
+      "id": "Doa pembuka, rukuk, bangkit, sujud, tasyahud, dan sebelum salam.",
+      "ur": "دعائے استفتاح، رکوع، اٹھنے، سجدے، تشہد اور سلام سے پہلے کے اذکار۔",
+      "bn": "শুরুর দোয়া, রুকু, ওঠা, সিজদা, তাশাহহুদ ও সালামের আগের যিকির।"
+    },
+    "tag": {
+      "en": "9 occasions",
+      "fr": "9 occasions",
+      "tr": "9 durum",
+      "id": "9 kesempatan",
+      "ur": "۹ مواقع",
+      "bn": "৯টি উপলক্ষ"
+    }
+  },
+  "afterPrayer": {
+    "title": {
+      "en": "After Prayer",
+      "fr": "Après la prière",
+      "tr": "Namazdan sonra",
+      "id": "Setelah salat",
+      "ur": "نماز کے بعد",
+      "bn": "নামাজের পর"
+    },
+    "desc": {
+      "en": "Prescribed remembrances after the Salam of obligatory prayers.",
+      "fr": "Invocations prescrites après le salut final des prières obligatoires.",
+      "tr": "Farz namazların selamından sonra okunan zikirler.",
+      "id": "Dzikir yang dianjurkan setelah salam salat wajib.",
+      "ur": "فرض نمازوں کے سلام کے بعد کے مسنون اذکار۔",
+      "bn": "ফরজ নামাজের সালামের পরের মাসনুন যিকির।"
+    },
+    "tag": {
+      "en": "After Salam",
+      "fr": "Après le salut",
+      "tr": "Selamdan sonra",
+      "id": "Setelah salam",
+      "ur": "سلام کے بعد",
+      "bn": "সালামের পর"
+    }
+  },
+  "tasbih": {
+    "title": {
+      "en": "Seeking Forgiveness & Tasbih",
+      "fr": "Pardon et glorification",
+      "tr": "İstiğfar ve tesbih",
+      "id": "Istigfar dan tasbih",
+      "ur": "استغفار اور تسبیح",
+      "bn": "ইস্তিগফার ও তাসবিহ"
+    },
+    "desc": {
+      "en": "Prophetic formulas for seeking forgiveness, repentance, and praising Allah.",
+      "fr": "Formules prophétiques de demande de pardon, de repentir et de glorification d’Allah.",
+      "tr": "Allah’tan bağışlanma dileme, tövbe ve O’nu tesbih etme duaları.",
+      "id": "Lafaz Nabi untuk memohon ampun, bertobat, dan mengagungkan Allah.",
+      "ur": "مغفرت، توبہ اور اللہ کی تسبیح و تحمید کے مسنون کلمات۔",
+      "bn": "ক্ষমা প্রার্থনা, তওবা ও আল্লাহর মহিমা বর্ণনার নবীজি-শিক্ষিত দোয়া।"
+    },
+    "tag": {
+      "en": "2 occasions",
+      "fr": "2 occasions",
+      "tr": "2 durum",
+      "id": "2 kesempatan",
+      "ur": "۲ مواقع",
+      "bn": "২টি উপলক্ষ"
+    }
+  },
+  "dua": {
+    "title": {
+      "en": "Prophetic Supplications",
+      "fr": "Invocations prophétiques",
+      "tr": "Peygamber duaları",
+      "id": "Doa-doa Nabi",
+      "ur": "مسنون دعائیں",
+      "bn": "নবীজি-শিক্ষিত দোয়া"
+    },
+    "desc": {
+      "en": "Prophetic supplications for guidance, debt relief, ease, and well-being.",
+      "fr": "Invocations prophétiques pour être guidé, alléger ses dettes et obtenir facilité et bien-être.",
+      "tr": "İstihare, borçtan kurtulma, işlerin kolaylaşması ve afiyet için dualar.",
+      "id": "Doa Nabi untuk petunjuk, melunasi utang, kemudahan, dan kesehatan.",
+      "ur": "استخارہ، قرض سے نجات، آسانی اور عافیت کی مسنون دعائیں۔",
+      "bn": "ইস্তিখারা, ঋণমুক্তি, সহজতা ও সুস্থতার জন্য নবীজি-শিক্ষিত দোয়া।"
+    },
+    "tag": {
+      "en": "11 occasions",
+      "fr": "11 occasions",
+      "tr": "11 durum",
+      "id": "11 kesempatan",
+      "ur": "۱۱ مواقع",
+      "bn": "১১টি উপলক্ষ"
+    }
+  },
+  "healing": {
+    "title": {
+      "en": "Illness & Ruqyah",
+      "fr": "Maladie et roqya",
+      "tr": "Hastalık ve rukye",
+      "id": "Sakit dan ruqyah",
+      "ur": "بیماری اور رقیہ",
+      "bn": "অসুস্থতা ও রুকইয়াহ"
+    },
+    "desc": {
+      "en": "Visiting the sick, ruqyah for pain, and seeking protection for family.",
+      "fr": "Visite aux malades, roqya contre la douleur et protection de la famille.",
+      "tr": "Hastayı ziyaret, ağrı için rukye ve aile için korunma duaları.",
+      "id": "Doa menjenguk orang sakit, ruqyah untuk nyeri, dan perlindungan keluarga.",
+      "ur": "مریض کی عیادت، درد کی رقیہ اور اہلِ خانہ کی حفاظت کے اذکار۔",
+      "bn": "রোগী দেখতে যাওয়া, ব্যথার রুকইয়াহ ও পরিবারের সুরক্ষার দোয়া।"
+    },
+    "tag": {
+      "en": "6 occasions",
+      "fr": "6 occasions",
+      "tr": "6 durum",
+      "id": "6 kesempatan",
+      "ur": "۶ مواقع",
+      "bn": "৬টি উপলক্ষ"
+    }
+  },
+  "wudu": {
+    "title": {
+      "en": "Wudu & Restroom",
+      "fr": "Ablutions et toilettes",
+      "tr": "Abdest ve tuvalet",
+      "id": "Wudu dan kamar kecil",
+      "ur": "وضو اور بیت الخلا",
+      "bn": "অজু ও শৌচাগার"
+    },
+    "desc": {
+      "en": "Supplications for entering and leaving the restroom, and before and after Wudu.",
+      "fr": "Invocations en entrant et sortant des toilettes, ainsi qu’avant et après les ablutions.",
+      "tr": "Tuvalete girerken çıkarken, abdest öncesi ve sonrası okunan dualar.",
+      "id": "Doa saat masuk dan keluar kamar kecil, serta sebelum dan sesudah wudu.",
+      "ur": "بیت الخلا میں داخلے اور نکلنے، اور وضو سے پہلے اور بعد کے اذکار۔",
+      "bn": "শৌচাগারে প্রবেশ ও বের হওয়া এবং অজুর আগে-পরে পড়ার দোয়া।"
+    },
+    "tag": {
+      "en": "4 occasions",
+      "fr": "4 occasions",
+      "tr": "4 durum",
+      "id": "4 kesempatan",
+      "ur": "۴ مواقع",
+      "bn": "৪টি উপলক্ষ"
+    }
+  },
+  "mosque": {
+    "title": {
+      "en": "Mosque & Adhan",
+      "fr": "Mosquée et adhan",
+      "tr": "Cami ve ezan",
+      "id": "Masjid dan azan",
+      "ur": "مسجد اور اذان",
+      "bn": "মসজিদ ও আজান"
+    },
+    "desc": {
+      "en": "Going to, entering, and leaving the mosque, and responding to the call to prayer.",
+      "fr": "Invocations en allant à la mosquée, en y entrant et en sortant, et en réponse à l’adhan.",
+      "tr": "Camiye giderken, girip çıkarken ve ezana karşılık verirken okunanlar.",
+      "id": "Doa saat menuju, masuk, dan keluar masjid serta menjawab azan.",
+      "ur": "مسجد جانے، داخل ہونے، نکلنے اور اذان کا جواب دینے کے اذکار۔",
+      "bn": "মসজিদে যাওয়া, প্রবেশ ও বের হওয়া এবং আজানের জবাবের দোয়া।"
+    },
+    "tag": {
+      "en": "4 occasions",
+      "fr": "4 occasions",
+      "tr": "4 durum",
+      "id": "4 kesempatan",
+      "ur": "۴ مواقع",
+      "bn": "৪টি উপলক্ষ"
+    }
+  },
+  "home": {
+    "title": {
+      "en": "Home & Clothing",
+      "fr": "Maison et vêtements",
+      "tr": "Ev ve giyim",
+      "id": "Rumah dan pakaian",
+      "ur": "گھر اور لباس",
+      "bn": "বাড়ি ও পোশাক"
+    },
+    "desc": {
+      "en": "Leaving and entering home, wearing new garments, and removing clothes.",
+      "fr": "Invocations en entrant et sortant de chez soi, en portant un vêtement neuf et en se déshabillant.",
+      "tr": "Eve girip çıkarken, yeni giysi giyerken ve çıkarırken okunanlar.",
+      "id": "Doa saat masuk dan keluar rumah, mengenakan pakaian baru, dan melepas pakaian.",
+      "ur": "گھر میں داخلے اور نکلنے، نیا لباس پہننے اور اتارنے کے اذکار۔",
+      "bn": "বাড়িতে প্রবেশ ও বের হওয়া, নতুন পোশাক পরা ও খোলার দোয়া।"
+    },
+    "tag": {
+      "en": "6 occasions",
+      "fr": "6 occasions",
+      "tr": "6 durum",
+      "id": "6 kesempatan",
+      "ur": "۶ مواقع",
+      "bn": "৬টি উপলক্ষ"
+    }
+  },
+  "food": {
+    "title": {
+      "en": "Food & Fasting",
+      "fr": "Repas et jeûne",
+      "tr": "Yemek ve oruç",
+      "id": "Makanan dan puasa",
+      "ur": "کھانا اور روزہ",
+      "bn": "খাবার ও রোজা"
+    },
+    "desc": {
+      "en": "Before and after meals, blessing the host, and breaking the fast.",
+      "fr": "Invocations avant et après le repas, pour l’hôte et à la rupture du jeûne.",
+      "tr": "Yemekten önce ve sonra, ev sahibi için ve oruç açarken okunan dualar.",
+      "id": "Doa sebelum dan sesudah makan, untuk tuan rumah, dan saat berbuka.",
+      "ur": "کھانے سے پہلے اور بعد، میزبان کے لیے اور افطار کے اذکار۔",
+      "bn": "খাওয়ার আগে-পরে, মেজবানের জন্য এবং ইফতারের দোয়া।"
+    },
+    "tag": {
+      "en": "9 occasions",
+      "fr": "9 occasions",
+      "tr": "9 durum",
+      "id": "9 kesempatan",
+      "ur": "۹ مواقع",
+      "bn": "৯টি উপলক্ষ"
+    }
+  },
+  "travel": {
+    "title": {
+      "en": "Travel & Riding",
+      "fr": "Voyage et monture",
+      "tr": "Yolculuk ve binek",
+      "id": "Perjalanan dan kendaraan",
+      "ur": "سفر اور سواری",
+      "bn": "সফর ও বাহন"
+    },
+    "desc": {
+      "en": "Riding, setting out, entering a town, returning, and bidding farewell to travelers.",
+      "fr": "Invocations en montant, au départ, à l’arrivée en ville, au retour et pour saluer un voyageur.",
+      "tr": "Binerken, yola çıkarken, şehre girerken, dönerken ve yolcuyla vedalaşırken okunanlar.",
+      "id": "Doa saat berkendara, memulai perjalanan, memasuki kota, pulang, dan melepas musafir.",
+      "ur": "سواری، سفر کے آغاز، شہر میں داخلے، واپسی اور مسافر کو رخصت کرنے کے اذکار۔",
+      "bn": "আরোহণ, যাত্রা শুরু, শহরে প্রবেশ, ফিরে আসা ও যাত্রীকে বিদায়ের দোয়া।"
+    },
+    "tag": {
+      "en": "10 occasions",
+      "fr": "10 occasions",
+      "tr": "10 durum",
+      "id": "10 kesempatan",
+      "ur": "۱۰ مواقع",
+      "bn": "১০টি উপলক্ষ"
+    }
+  },
+  "hajj": {
+    "title": {
+      "en": "Hajj & Umrah",
+      "fr": "Hajj et omra",
+      "tr": "Hac ve umre",
+      "id": "Haji dan umrah",
+      "ur": "حج اور عمرہ",
+      "bn": "হজ ও উমরা"
+    },
+    "desc": {
+      "en": "Talbiyah, Takbir at the Black Stone, and supplications at Arafah, Safa, Marwah, and Mash’ar.",
+      "fr": "Talbiya, takbir près de la Pierre noire et invocations à Arafat, Safa, Marwa et Mouzdalifa.",
+      "tr": "Telbiye, Hacerülesved yanında tekbir ve Arafat, Safa, Merve ile Meş’ar duaları.",
+      "id": "Talbiyah, takbir di Hajar Aswad, serta doa di Arafah, Safa, Marwah, dan Masy’ar.",
+      "ur": "تلبیہ، حجرِ اسود کے پاس تکبیر اور عرفات، صفا، مروہ اور مشعر کی دعائیں۔",
+      "bn": "তালবিয়া, হাজরে আসওয়াদের কাছে তাকবির এবং আরাফাত, সাফা, মারওয়া ও মাশআরের দোয়া।"
+    },
+    "tag": {
+      "en": "7 occasions",
+      "fr": "7 occasions",
+      "tr": "7 durum",
+      "id": "7 kesempatan",
+      "ur": "۷ مواقع",
+      "bn": "৭টি উপলক্ষ"
+    }
+  },
+  "distress": {
+    "title": {
+      "en": "Worry, Grief & Fear",
+      "fr": "Souci, peine et peur",
+      "tr": "Kaygı, keder ve korku",
+      "id": "Cemas, sedih, dan takut",
+      "ur": "فکر، غم اور خوف",
+      "bn": "দুশ্চিন্তা, দুঃখ ও ভয়"
+    },
+    "desc": {
+      "en": "Supplications for relief from anxiety, sorrow, distress, anger, fear, and affliction.",
+      "fr": "Invocations pour apaiser l’anxiété, la tristesse, la détresse, la colère, la peur et l’épreuve.",
+      "tr": "Kaygı, üzüntü, sıkıntı, öfke, korku ve musibetten kurtuluş duaları.",
+      "id": "Doa untuk meredakan cemas, sedih, kesusahan, marah, takut, dan musibah.",
+      "ur": "فکر، غم، پریشانی، غصے، خوف اور مصیبت سے نجات کی دعائیں۔",
+      "bn": "দুশ্চিন্তা, দুঃখ, কষ্ট, রাগ, ভয় ও বিপদ থেকে মুক্তির দোয়া।"
+    },
+    "tag": {
+      "en": "11 occasions",
+      "fr": "11 occasions",
+      "tr": "11 durum",
+      "id": "11 kesempatan",
+      "ur": "۱۱ مواقع",
+      "bn": "১১টি উপলক্ষ"
+    }
+  },
+  "faith": {
+    "title": {
+      "en": "Guarding Faith",
+      "fr": "Préserver sa foi",
+      "tr": "İmanı koruma",
+      "id": "Menjaga iman",
+      "ur": "ایمان کی حفاظت",
+      "bn": "ঈমানের সুরক্ষা"
+    },
+    "desc": {
+      "en": "Warding off whispers and doubt, seeking steadfastness, and refuge from shirk.",
+      "fr": "Repousser les suggestions et le doute, demander la fermeté et se préserver du polythéisme.",
+      "tr": "Vesvese ve şüpheden korunma, imanda sebat ve şirkten sığınma duaları.",
+      "id": "Doa untuk mengusir bisikan dan keraguan, memohon keteguhan, serta berlindung dari syirik.",
+      "ur": "وسوسوں اور شک سے بچنے، ثابت قدمی اور شرک سے پناہ کی دعائیں۔",
+      "bn": "কুমন্ত্রণা ও সন্দেহ থেকে বাঁচা, অবিচলতা চাওয়া এবং শিরক থেকে আশ্রয়ের দোয়া।"
+    },
+    "tag": {
+      "en": "6 occasions",
+      "fr": "6 occasions",
+      "tr": "6 durum",
+      "id": "6 kesempatan",
+      "ur": "۶ مواقع",
+      "bn": "৬টি উপলক্ষ"
+    }
+  },
+  "family": {
+    "title": {
+      "en": "Marriage & Family",
+      "fr": "Mariage et famille",
+      "tr": "Evlilik ve aile",
+      "id": "Pernikahan dan keluarga",
+      "ur": "شادی اور خاندان",
+      "bn": "বিয়ে ও পরিবার"
+    },
+    "desc": {
+      "en": "Blessings for newlyweds, family supplications, newborn congratulations, and children.",
+      "fr": "Bénédictions aux mariés, invocations familiales, félicitations pour une naissance et protection des enfants.",
+      "tr": "Yeni evlilere dua, aile duaları, yenidoğan tebrikleri ve çocuklar için dualar.",
+      "id": "Doa untuk pengantin, keluarga, ucapan selamat atas kelahiran, dan anak-anak.",
+      "ur": "نوبیاہتا جوڑے، اہلِ خانہ، نومولود کی مبارک باد اور بچوں کے اذکار۔",
+      "bn": "নবদম্পতির জন্য দোয়া, পারিবারিক দোয়া, নবজাতকের শুভেচ্ছা ও শিশুদের দোয়া।"
+    },
+    "tag": {
+      "en": "5 occasions",
+      "fr": "5 occasions",
+      "tr": "5 durum",
+      "id": "5 kesempatan",
+      "ur": "۵ مواقع",
+      "bn": "৫টি উপলক্ষ"
+    }
+  },
+  "money": {
+    "title": {
+      "en": "Debt & Market",
+      "fr": "Dette et marché",
+      "tr": "Borç ve çarşı",
+      "id": "Utang dan pasar",
+      "ur": "قرض اور بازار",
+      "bn": "ঋণ ও বাজার"
+    },
+    "desc": {
+      "en": "Settling debt, entering the marketplace, praying for a creditor, and seeking provision.",
+      "fr": "Régler ses dettes, entrer au marché, invoquer pour un créancier et demander la subsistance.",
+      "tr": "Borç ödeme, çarşıya girme, alacaklı için dua ve rızık bereketi.",
+      "id": "Doa untuk melunasi utang, masuk pasar, pemberi pinjaman, dan memohon rezeki.",
+      "ur": "قرض کی ادائیگی، بازار میں داخلے، قرض دینے والے کے لیے اور رزق کی دعائیں۔",
+      "bn": "ঋণ পরিশোধ, বাজারে প্রবেশ, ঋণদাতার জন্য ও রিজিকের দোয়া।"
+    },
+    "tag": {
+      "en": "4 occasions",
+      "fr": "4 occasions",
+      "tr": "4 durum",
+      "id": "4 kesempatan",
+      "ur": "۴ مواقع",
+      "bn": "৪টি উপলক্ষ"
+    }
+  },
+  "graves": {
+    "title": {
+      "en": "Funerals & Graves",
+      "fr": "Funérailles et tombes",
+      "tr": "Cenazeler ve kabirler",
+      "id": "Jenazah dan kubur",
+      "ur": "جنازے اور قبریں",
+      "bn": "জানাজা ও কবর"
+    },
+    "desc": {
+      "en": "Supplications for the dying and funeral prayer, condolences, burial, and visiting graves.",
+      "fr": "Invocations auprès du mourant et pour la prière funéraire, les condoléances, l’enterrement et la visite des tombes.",
+      "tr": "Can çekene, cenaze namazında, taziyede, defin sırasında ve kabir ziyaretinde okunanlar.",
+      "id": "Doa untuk orang yang sekarat, salat jenazah, takziah, pemakaman, dan ziarah kubur.",
+      "ur": "محتضر، نمازِ جنازہ، تعزیت، تدفین اور قبروں کی زیارت کے اذکار۔",
+      "bn": "মুমূর্ষু ব্যক্তি, জানাজার নামাজ, শোকবার্তা, দাফন ও কবর জিয়ারতের দোয়া।"
+    },
+    "tag": {
+      "en": "8 occasions",
+      "fr": "8 occasions",
+      "tr": "8 durum",
+      "id": "8 kesempatan",
+      "ur": "۸ مواقع",
+      "bn": "৮টি উপলক্ষ"
+    }
+  },
+  "social": {
+    "title": {
+      "en": "Gatherings & People",
+      "fr": "Réunions et relations",
+      "tr": "Toplantılar ve insanlar",
+      "id": "Pertemuan dan sesama",
+      "ur": "مجالس اور لوگوں سے میل جول",
+      "bn": "সমাবেশ ও মানুষের সঙ্গে আচরণ"
+    },
+    "desc": {
+      "en": "Gathering expiation, sneezing etiquette, gratitude, and everyday encounters.",
+      "fr": "Invocation de clôture d’une réunion, règles liées à l’éternuement, gratitude et rencontres.",
+      "tr": "Meclis duası, hapşırana cevap, teşekkür ve günlük karşılaşmalara dair zikirler.",
+      "id": "Doa penutup majelis, adab bersin, ungkapan terima kasih, dan pertemuan sehari-hari.",
+      "ur": "مجلس کا کفارہ، چھینک کا جواب، شکریہ اور روزمرہ ملاقاتوں کے اذکار۔",
+      "bn": "মজলিসের কাফফারা, হাঁচির আদব, কৃতজ্ঞতা ও দৈনন্দিন সাক্ষাতের দোয়া।"
+    },
+    "tag": {
+      "en": "14 occasions",
+      "fr": "14 occasions",
+      "tr": "14 durum",
+      "id": "14 kesempatan",
+      "ur": "۱۴ مواقع",
+      "bn": "১৪টি উপলক্ষ"
+    }
+  },
+  "nature": {
+    "title": {
+      "en": "Rain & Nature",
+      "fr": "Pluie et nature",
+      "tr": "Yağmur ve doğa",
+      "id": "Hujan dan alam",
+      "ur": "بارش اور فطرت",
+      "bn": "বৃষ্টি ও প্রকৃতি"
+    },
+    "desc": {
+      "en": "Supplications for wind, thunder, rain, seeking rain, the crescent moon, and nature’s signs.",
+      "fr": "Invocations pour le vent, le tonnerre, la pluie, la demande de pluie, le croissant et les signes de la nature.",
+      "tr": "Rüzgâr, gök gürültüsü, yağmur, yağmur duası, hilal ve doğa olaylarına dair zikirler.",
+      "id": "Doa untuk angin, petir, hujan, meminta hujan, melihat hilal, dan tanda-tanda alam.",
+      "ur": "ہوا، گرج، بارش، طلبِ باراں، چاند دیکھنے اور قدرت کے آثار کے اذکار۔",
+      "bn": "বাতাস, বজ্র, বৃষ্টি, বৃষ্টির প্রার্থনা, চাঁদ দেখা ও প্রকৃতির নিদর্শনের দোয়া।"
+    },
+    "tag": {
+      "en": "9 occasions",
+      "fr": "9 occasions",
+      "tr": "9 durum",
+      "id": "9 kesempatan",
+      "ur": "۹ مواقع",
+      "bn": "৯টি উপলক্ষ"
+    }
+  }
+}

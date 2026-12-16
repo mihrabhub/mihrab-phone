@@ -1544,8 +1544,8 @@ class MethodSheet extends StatelessWidget {
                       }
                     },
                     tabs: [
-                      Tab(text: i18n.tr('تلقائي', 'Auto')),
-                      Tab(text: i18n.t('method.tabManual', 'الطرق الموثقة')),
+                      Tab(child: FittedBox(fit: BoxFit.scaleDown, child: Text(i18n.tr('تلقائي', 'Auto')))),
+                      Tab(child: FittedBox(fit: BoxFit.scaleDown, child: Text(i18n.t('method.tabManual', 'الطرق الموثقة')))),
                     ],
                   ),
                 ),

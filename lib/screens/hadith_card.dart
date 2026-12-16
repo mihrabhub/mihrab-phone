@@ -1479,9 +1479,9 @@ class _HadithImagePreviewDialogState extends State<_HadithImagePreviewDialog> {
       };
       return sp.poster(_sharhData!, _show, r, onFits: (ok) => _onFits(ratio, ok));
     }
-    final gradeVal = _detailOrMissing(widget.grade, i18n);
-    final rawiVal = _detailOrMissing(widget.rawi, i18n);
-    final bookVal = _detailOrMissing(widget.book, i18n);
+    final gradeVal = _detailOrMissing(i18n.hadithGrade(widget.grade), i18n);
+    final rawiVal = _detailOrMissing(i18n.narratorName(widget.rawi), i18n);
+    final bookVal = _detailOrMissing(i18n.hadithBook(widget.book), i18n);
     final page = widget.pageNumber.trim();
     final hasPage = page.isNotEmpty && page != '-';
     final bookFull = hasPage ? '$bookVal (${i18n.tr('رقم', 'No.')} $page)' : bookVal;

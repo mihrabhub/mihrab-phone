@@ -26,7 +26,6 @@ pub unsafe extern "C" fn mihrab_execute(request: *const c_char) -> *mut c_char {
         Err(e) => return respond(serde_json::json!({"ok": false, "error": format!("invalid JSON: {e}")})),
     };
     let result = match parsed["action"].as_str() {
-        Some("yt_run") => replay::youtube(&parsed),
         Some("sync_run") => replay::sync(&parsed),
         _ => mihrab_core::api::dispatch(&parsed),
     };

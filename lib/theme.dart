@@ -7,6 +7,7 @@ import 'perf/performance_mode.dart';
 
 const String kFontUi = 'IBMPlexSansArabic';
 const String kFontDisplay = 'Amiri';
+const List<String> kFontFallback = [kFontUi, 'Nirmala UI', 'Noto Sans Bengali', 'Segoe UI'];
 const String kFontQuran = 'Hafs';
 
 class MihrabThemeSpec {
@@ -115,8 +116,6 @@ class MihrabPalette extends ThemeExtension<MihrabPalette> {
   Color get border => borderSubtle;
 
   String get _modeKey => isDark ? 'dark' : 'light';
-  String get pagePatternAsset => 'assets/patterns/$themeId-$_modeKey-page.svg';
-  String get cardPatternAsset => 'assets/patterns/$themeId-$_modeKey-card.svg';
   String get bookPatternAsset => 'assets/patterns/$themeId-$_modeKey-book.svg';
 
   LinearGradient get accentGradient => LinearGradient(
@@ -795,6 +794,7 @@ TextStyle mihrabDisplayStyle(
 }) {
   return TextStyle(
     fontFamily: kFontDisplay,
+    fontFamilyFallback: kFontFallback,
     fontSize: fontSize,
     fontWeight: fontWeight,
     color: color ?? MihrabPalette.of(context).textPrimary,
@@ -831,6 +831,7 @@ ThemeData mihrabTheme(
 
   final baseText = (dark ? Typography.whiteMountainView : Typography.blackMountainView).apply(
     fontFamily: kFontUi,
+    fontFamilyFallback: kFontFallback,
     bodyColor: p.textPrimary,
     displayColor: p.textPrimary,
   );
@@ -839,6 +840,7 @@ ThemeData mihrabTheme(
     useMaterial3: true,
     brightness: brightness,
     fontFamily: kFontUi,
+    fontFamilyFallback: kFontFallback,
     textTheme: baseText,
     colorScheme: scheme,
     scaffoldBackgroundColor: p.bgPrimary,
@@ -852,6 +854,7 @@ ThemeData mihrabTheme(
       centerTitle: false,
       titleTextStyle: TextStyle(
         fontFamily: kFontUi,
+        fontFamilyFallback: kFontFallback,
         color: p.textPrimary,
         fontSize: 17,
         fontWeight: FontWeight.w700,
@@ -908,7 +911,7 @@ ThemeData mihrabTheme(
       style: FilledButton.styleFrom(
         backgroundColor: p.accentPrimary,
         foregroundColor: p.onAccent,
-        textStyle: const TextStyle(fontFamily: kFontUi, fontWeight: FontWeight.w700, fontSize: 13),
+        textStyle: const TextStyle(fontFamily: kFontUi, fontFamilyFallback: kFontFallback, fontWeight: FontWeight.w700, fontSize: 13),
         padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 11),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
       ),
@@ -917,7 +920,7 @@ ThemeData mihrabTheme(
       style: OutlinedButton.styleFrom(
         foregroundColor: p.textPrimary,
         backgroundColor: p.bgSecondary,
-        textStyle: const TextStyle(fontFamily: kFontUi, fontWeight: FontWeight.w600, fontSize: 12),
+        textStyle: const TextStyle(fontFamily: kFontUi, fontFamilyFallback: kFontFallback, fontWeight: FontWeight.w600, fontSize: 12),
         side: BorderSide(color: p.borderSubtle),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
       ),

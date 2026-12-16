@@ -69,3 +69,14 @@ docs/zakat-fiqh.*
 
 # Rust build output
 /native/target*/
+
+# Local-only: store screenshots and preview captures (never published)
+/test/store_capture_test.dart
+/test/visual_capture_test.dart
+/test/calendar_sheet_capture_test.dart
+/test/net_dialog_preview_test.dart
+/test/report_log_preview_test.dart
+*.jks
+*.keystore
+keystore.properties
+key.properties
