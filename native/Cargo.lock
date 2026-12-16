@@ -454,7 +454,9 @@ dependencies = [
 
 [[package]]
 name = "mihrab-prayer"
-version = "1.0.8"
+version = "1.0.9"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "dd49ddf823259541164842aa0b429fbbf8d688f5e5cb2195a9cef56a9cb36257"
 dependencies = [
  "chrono",
  "chrono-tz",

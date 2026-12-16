@@ -11,7 +11,8 @@ name = "mihrab_native"
 crate-type = ["cdylib"]
 
 [dependencies]
-mihrab-core = { path = "../../mihrab-core" }
+# Fetched from GitHub so a fresh clone builds; a local checkout can override it in .cargo/config.toml.
+mihrab-core = { git = "https://github.com/mihrabhub/mihrab-core", branch = "main" }
 # QR reading for device linking, phone only (vendored, see vendor/README.md): (MIT OR Apache-2.0) AND ISC.
 rqrr = { path = "vendor/rqrr-0.11.0", default-features = false }
 serde_json = "1"

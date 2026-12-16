@@ -80,3 +80,4 @@ docs/zakat-fiqh.*
 *.keystore
 keystore.properties
 key.properties
+/native/.cargo/
