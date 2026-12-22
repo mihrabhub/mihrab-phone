@@ -65,6 +65,16 @@ flutter pub get
 flutter build apk --release
 ```
 
+## Credits
+
+Much of the Islamic content in Mihrab comes from these three free services. May Allah reward everyone who works on them:
+
+- **[IslamHouse.com](https://islamhouse.com)**: the scholars' audio lessons and most of the Arabic books in the library.
+- **[HadeethEnc.com](https://hadeethenc.com)**: the hadiths and their explanations, both those built into the app and those fetched on request.
+- **[QuranEnc.com](https://quranenc.com)**: the translations of the meanings of the Quran in English, French, Turkish, Indonesian, Urdu, and Bengali. The app names each translation's author and version.
+
+Other data, fonts, and libraries are listed in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
+
 ## License & Rights
 
 This project is released under the **[Mihrab Waqf Source-Available License v2.0](LICENSE)** ([النسخة العربية](LICENSE_AR.md)):
