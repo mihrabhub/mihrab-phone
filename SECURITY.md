@@ -21,7 +21,26 @@ MihrabHub's primary security model is **attack-surface and third-party dependenc
 
 If you discover a security issue in Mihrab or any MihrabHub repository:
 
-- Email: **privacy@mihrabhub.com**
+- Email: **security@mihrabhub.com** (please encrypt sensitive vulnerability reports using our PGP public key from [security-pgp-key.asc](./security-pgp-key.asc)).
 - Or use the in-app **Report** screen and select **Technical Bug**.
 
 Please avoid posting sensitive exploit details in public issues until we have reviewed and addressed the report.
+
+### Encrypting Your Report with PGP
+
+Download the public key from [security-pgp-key.asc](./security-pgp-key.asc) and verify its fingerprint before encrypting:
+
+- **Fingerprint:** `37A6 D1BE 8BA3 16C9 4E4E E456 78EA 6A14 7C75 446A` (`37A6D1BE8BA316C94E4EE45678EA6A147C75446A`)
+
+```bash
+# Import the MihrabHub Security public key
+gpg --import security-pgp-key.asc
+
+# Verify the fingerprint
+gpg --fingerprint security@mihrabhub.com
+
+# Encrypt a report file in ASCII-armored format
+gpg --encrypt --armor -r security@mihrabhub.com report.txt
+```
+
+Then attach `report.txt.asc` or paste its contents into your email.
